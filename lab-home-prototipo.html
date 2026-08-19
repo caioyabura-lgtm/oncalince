@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Protótipo cartográfico 3D do Laboratório de Co-realização Audiovisual entre Brasil e Portugal.">
+  <meta name="theme-color" content="#17120f">
+  <title>Protótipo 01 · Atlas 3D · Laboratório de Co-realização</title>
+  <link rel="stylesheet" href="lab-home-prototipo.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.161.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main>
+  <section class="prototype-shell" aria-label="Abertura cartográfica interativa">
+    <canvas id="lab-earth" aria-label="Planeta Terra tridimensional interativo, centrado no Atlântico, com os núcleos do Laboratório no Brasil e em Portugal"></canvas>
+
+    <header class="identity-block">
+      <div class="identity-mark" aria-hidden="true"><span></span></div>
+      <div>
+        <p class="edition">Atlas de co-realização · protótipo 01</p>
+        <h1>Laboratório<br>de Co-realização<br><em>Audiovisual</em></h1>
+        <p class="locations">Belo Horizonte · Goiânia · Anápolis · Lisboa</p>
+        <p class="statement">Pesquisa, experimentação e produção audiovisual em rede.</p>
+      </div>
+    </header>
+
+    <div class="system-status" aria-label="Estado do instrumento">
+      <span><i></i> Instrumento ativo</span>
+      <span>WebGL · Three.js</span>
+      <a href="instrucao_site.html">Manual ↗</a>
+    </div>
+
+    <aside class="atlas-labels" aria-label="Referências cartográficas">
+      <span class="atlantic-label">Atlântico</span>
+      <span class="coordinate coordinate-n">38°43′N</span>
+      <span class="coordinate coordinate-w">09°08′W</span>
+      <span class="axis-label">BR ↔ PT</span>
+      <span class="scale-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+    </aside>
+
+    <div class="interaction-guide">
+      <span class="mouse-symbol" aria-hidden="true"></span>
+      <p>Arraste para observar<br>Role para aproximar</p>
+    </div>
+
+    <div class="process-legend" aria-label="Percurso do projeto">
+      <span>Processo 01—04</span>
+      <p>laboratório <i>→</i> obras ultracurtas <i>→</i> curta <i>→</i> longa</p>
+    </div>
+
+    <div class="data-note">
+      <span>Camada 01</span>
+      <p>Cartografia vetorial provisória</p>
+    </div>
+
+    <div id="node-tooltip" class="node-tooltip" role="status" aria-live="polite">
+      <span class="tooltip-coordinate"></span>
+      <strong></strong>
+      <p></p>
+    </div>
+
+    <div class="loading-state" aria-live="polite">
+      <span></span>
+      <p>Construindo instrumento cartográfico</p>
+    </div>
+
+    <noscript>
+      <p class="webgl-message">Este protótipo precisa de JavaScript para construir o planeta tridimensional.</p>
+    </noscript>
+  </section>
+
+  <section class="prototype-caption" aria-labelledby="caption-title">
+    <p class="caption-index">01 · Território em rede</p>
+    <h2 id="caption-title">O Atlântico como<br><em>espaço de encontro.</em></h2>
+    <div class="caption-copy">
+      <p>Uma abertura horizontal que apresenta o laboratório pela geografia de suas relações: quatro núcleos, dois países e um processo audiovisual compartilhado.</p>
+      <a href="instrucao_site.html">Consultar sistema visual ↗</a>
+    </div>
+  </section>
+  </main>
+  <script type="module" src="lab-earth.js"></script>
+</body>
+</html>

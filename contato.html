@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Entre em contato com o Laboratório de Co-realização Audiovisual.">
+  <meta name="theme-color" content="#033A64">
+  <title>Contato · Laboratório de Co-realização</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="contato.css">
+</head>
+<body class="contact-page">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Laboratório de Co-realização — página inicial">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Laboratório<br>de Co-realização</span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">Menu</button>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="quem-somos.html">Quem somos</a>
+        <a href="nucleos.html">Núcleos</a>
+        <a href="producao.html">Produção</a>
+        <a href="regulamento.html">Regulamento</a>
+        <a href="contato.html" aria-current="page" class="nav-cta">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contact-stage">
+    <section class="contact-intro" aria-labelledby="contact-title">
+      <div class="contact-orbit" aria-hidden="true"></div>
+      <div class="contact-heading">
+        <p class="contact-kicker">Rede aberta · Brasil ↔ Portugal</p>
+        <h1 id="contact-title">Uma conversa<br>começa <em>aqui.</em></h1>
+        <p class="contact-lede">Parcerias, participação, circulação, pesquisa, curadoria ou um convite institucional.</p>
+      </div>
+
+      <dl class="contact-meta">
+        <div><dt>E-mail</dt><dd><a href="mailto:projeto@cooperativa.art">projeto@cooperativa.art</a></dd></div>
+        <div><dt>Base</dt><dd>Belo Horizonte · Brasil</dd></div>
+        <div><dt>Rede</dt><dd>BH · Goiânia · Anápolis · Lisboa</dd></div>
+      </dl>
+
+      <div class="contact-status"><i aria-hidden="true"></i> Conversas e parcerias abertas</div>
+    </section>
+
+    <section class="contact-form-panel" aria-labelledby="form-title">
+      <div class="form-heading"><p>Mensagem direta</p><span>01—04</span></div>
+      <h2 id="form-title">Conte um pouco<br>sobre a proposta.</h2>
+
+      <form class="contact-form" action="mailto:projeto@cooperativa.art" method="post" enctype="text/plain">
+        <label for="nome"><span>01 · Nome</span><input id="nome" name="nome" type="text" autocomplete="name" placeholder="Como podemos chamar você?" required></label>
+        <label for="email"><span>02 · E-mail</span><input id="email" name="email" type="email" autocomplete="email" placeholder="voce@exemplo.com" required></label>
+        <label class="subject-field" for="assunto"><span>03 · Assunto</span><input id="assunto" name="assunto" type="text" placeholder="Parceria, pesquisa, circulação…" required></label>
+        <label class="message-field" for="mensagem"><span>04 · Mensagem</span><textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem" required></textarea></label>
+        <button class="contact-submit" type="submit"><span>Enviar mensagem</span><strong aria-hidden="true">↗</strong></button>
+      </form>
+
+      <p class="form-note">
+        <span>Ao enviar, seu aplicativo de e-mail será aberto. Nenhum dado é armazenado nesta página.</span>
+        <a href="https://www.instagram.com/fablab.acousmonium/" target="_blank" rel="noopener noreferrer" aria-label="Fablab Acousmonium no Instagram, abre em nova aba">@fablab.acousmonium ↗</a>
+      </p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

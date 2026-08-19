@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Manual operacional e estético do site do Laboratório de Co-realização Audiovisual.">
+  <title>Manual do site · Laboratório de Co-realização</title>
+  <link rel="stylesheet" href="styles-instrucao.css">
+</head>
+<body>
+  <header class="manual-header">
+    <a class="manual-brand" href="#topo">
+      <span class="manual-mark" aria-hidden="true"></span>
+      <span>Manual<br>do site</span>
+    </a>
+    <nav aria-label="Seções do manual">
+      <a href="#identidade">Identidade</a>
+      <a href="#paleta">Paleta</a>
+      <a href="#componentes">Componentes</a>
+      <a href="#operacao">Operação</a>
+    </nav>
+    <a class="view-site" href="proposta-arquitetonica.html">Ver o site ↗</a>
+  </header>
+
+  <main id="topo">
+    <section class="manual-hero">
+      <div class="hero-grid">
+        <div>
+          <p class="overline">Sistema visual · versão 1.0 · agosto 2026</p>
+          <h1>Instrução<br><em>operacional</em><br>& estética.</h1>
+        </div>
+        <div class="hero-summary">
+          <p>Este documento orienta a criação, atualização e publicação das páginas do Laboratório de Co-realização Audiovisual.</p>
+          <dl>
+            <div><dt>Objetivo</dt><dd>Consistência visual e manutenção simples</dd></div>
+            <div><dt>Escopo</dt><dd>Conteúdo, cores, componentes e publicação</dd></div>
+            <div><dt>Referência</dt><dd>Proposta arquitetônica do site</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="spectrum" aria-label="Cores centrais do sistema">
+        <span style="--color:#FC9000"></span>
+        <span style="--color:#61DF00"></span>
+        <span style="--color:#E30041"></span>
+        <span style="--color:#065EA2"></span>
+      </div>
+    </section>
+
+    <section id="identidade" class="manual-section identity">
+      <div class="section-label"><span>01</span><p>Direção de identidade</p></div>
+      <div class="section-content">
+        <h2>Uma instituição viva,<br>rigorosa e <em>atravessável.</em></h2>
+        <p class="intro">A interface traduz a arquitetura modernista em organização digital: planos horizontais, curvas pontuais, grandes vazios, ritmo estrutural e convivência entre paisagem e matéria.</p>
+        <div class="principles">
+          <article><span>01</span><h3>Estrutura antes do ornamento</h3><p>Hierarquia, alinhamento e espaço em branco devem sustentar a composição.</p></article>
+          <article><span>02</span><h3>Cor com função</h3><p>Cada família cromática possui um papel. Evite trocar funções apenas por variedade.</p></article>
+          <article><span>03</span><h3>Escala cinematográfica</h3><p>Títulos amplos e imagens imersivas convivem com textos curtos e precisos.</p></article>
+          <article><span>04</span><h3>Movimento contido</h3><p>Animações devem orientar a leitura, nunca competir com o conteúdo.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="paleta" class="manual-section palette-section">
+      <div class="section-label"><span>02</span><p>Paleta oficial</p></div>
+      <div class="section-content">
+        <h2>Quatro famílias.<br><em>Quatro funções.</em></h2>
+        <p class="intro">Os valores abaixo são a referência oficial. Clique em qualquer amostra para copiar o código hexadecimal.</p>
+
+        <div class="palette-group">
+          <header><div><span>A</span><h3>Primária · orientação</h3></div><p>Laranja sinaliza capítulos, índices, destaques editoriais e estados de foco.</p></header>
+          <div class="swatches">
+            <button class="swatch" data-copy="#FFAB3B" style="--swatch:#FFAB3B;--text:#15202B"><b>#FFAB3B</b><small>300 · luz</small></button>
+            <button class="swatch" data-copy="#FF9200" style="--swatch:#FF9200;--text:#15202B"><b>#FF9200</b><small>400</small></button>
+            <button class="swatch wide" data-copy="#FC9000" style="--swatch:#FC9000;--text:#15202B"><b>#FC9000</b><small>500 · base</small></button>
+            <button class="swatch" data-copy="#CA7400" style="--swatch:#CA7400;--text:#15202B"><b>#CA7400</b><small>700</small></button>
+            <button class="swatch" data-copy="#9C5900" style="--swatch:#9C5900;--text:#FFFFFF"><b>#9C5900</b><small>900 · escuro</small></button>
+          </div>
+        </div>
+
+        <div class="palette-group">
+          <header><div><span>B</span><h3>Secundária 01 · processo</h3></div><p>Verde identifica etapas ativas, disponibilidade, confirmação e progresso.</p></header>
+          <div class="swatches">
+            <button class="swatch" data-copy="#86ED37" style="--swatch:#86ED37;--text:#15202B"><b>#86ED37</b><small>300 · luz</small></button>
+            <button class="swatch" data-copy="#67EE00" style="--swatch:#67EE00;--text:#15202B"><b>#67EE00</b><small>400</small></button>
+            <button class="swatch wide" data-copy="#61DF00" style="--swatch:#61DF00;--text:#15202B"><b>#61DF00</b><small>500 · base</small></button>
+            <button class="swatch" data-copy="#4EB300" style="--swatch:#4EB300;--text:#15202B"><b>#4EB300</b><small>700</small></button>
+            <button class="swatch" data-copy="#3C8A00" style="--swatch:#3C8A00;--text:#000000"><b>#3C8A00</b><small>900 · escuro</small></button>
+          </div>
+        </div>
+
+        <div class="palette-group">
+          <header><div><span>C</span><h3>Secundária 02 · ação</h3></div><p>Rosa concentra chamadas, inscrições, contato e comunicações urgentes.</p></header>
+          <div class="swatches">
+            <button class="swatch" data-copy="#EF386C" style="--swatch:#EF386C;--text:#000000"><b>#EF386C</b><small>300 · luz</small></button>
+            <button class="swatch" data-copy="#F00045" style="--swatch:#F00045;--text:#000000"><b>#F00045</b><small>400</small></button>
+            <button class="swatch wide" data-copy="#E30041" style="--swatch:#E30041;--text:#FFFFFF"><b>#E30041</b><small>500 · base</small></button>
+            <button class="swatch" data-copy="#B60034" style="--swatch:#B60034;--text:#FFFFFF"><b>#B60034</b><small>700</small></button>
+            <button class="swatch" data-copy="#8C0028" style="--swatch:#8C0028;--text:#FFFFFF"><b>#8C0028</b><small>900 · escuro</small></button>
+          </div>
+        </div>
+
+        <div class="palette-group">
+          <header><div><span>D</span><h3>Complementar · instituição</h3></div><p>Azul estrutura navegação, fundos institucionais, links, mapas e informação técnica.</p></header>
+          <div class="swatches">
+            <button class="swatch" data-copy="#3889C8" style="--swatch:#3889C8;--text:#000000"><b>#3889C8</b><small>300 · luz</small></button>
+            <button class="swatch" data-copy="#0D77C8" style="--swatch:#0D77C8;--text:#FFFFFF"><b>#0D77C8</b><small>400</small></button>
+            <button class="swatch wide" data-copy="#065EA2" style="--swatch:#065EA2;--text:#FFFFFF"><b>#065EA2</b><small>500 · base</small></button>
+            <button class="swatch" data-copy="#044B82" style="--swatch:#044B82;--text:#FFFFFF"><b>#044B82</b><small>700</small></button>
+            <button class="swatch" data-copy="#033A64" style="--swatch:#033A64;--text:#FFFFFF"><b>#033A64</b><small>900 · escuro</small></button>
+          </div>
+        </div>
+
+        <div class="color-rules">
+          <article><h3>Proporção recomendada</h3><div class="ratio-bar"><span></span><span></span><span></span><span></span></div><p>60% superfícies claras · 25% azul · 10% laranja · 5% rosa e verde.</p></article>
+          <article><h3>Contraste</h3><p>Use texto escuro sobre laranjas e verdes. Use branco sobre azul 400–900, rosa 500–900 e laranja 900. Nas amostras 300/400 de rosa e 300 de azul, prefira preto.</p></article>
+          <article><h3>Neutros utilitários</h3><p><code>#FFF8ED</code> para papel, <code>#FFFDF8</code> para superfície e <code>#15202B</code> para texto. São apoios, não novas cores de marca.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tipografia" class="manual-section typography">
+      <div class="section-label"><span>03</span><p>Tipografia e composição</p></div>
+      <div class="section-content">
+        <div class="type-specimen"><p class="overline">Título institucional</p><strong>Cinema<br>em comum.</strong><span>Arial Narrow / Helvetica Neue · peso 600 · caixa alta<br>Georgia itálica para a inflexão humana</span></div>
+        <div class="layout-rules">
+          <article><b>12</b><h3>Colunas</h3><p>Grade principal em desktop. Em telas menores, reduzir para seis e duas colunas.</p></article>
+          <article><b>120</b><h3>Margem máxima</h3><p>Use margens fluidas entre 24 e 120 px, conforme a largura da tela.</p></article>
+          <article><b>1.5</b><h3>Entrelinha</h3><p>Corpo de texto em 150%; títulos entre 82% e 100%, conforme o tamanho.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="componentes" class="manual-section components">
+      <div class="section-label"><span>04</span><p>Componentes</p></div>
+      <div class="section-content">
+        <h2>Elementos que se<br><em>repetem.</em></h2>
+        <div class="component-grid">
+          <article class="component-card">
+            <p class="overline">Ações</p>
+            <div class="button-demo"><a class="button primary" href="#operacao">Ação principal ↗</a><a class="button secondary" href="#paleta">Ação secundária</a></div>
+            <p>Uma ação rosa por área visível. Ações secundárias usam contorno azul.</p>
+          </article>
+          <article class="component-card dark-card">
+            <p class="overline">Estado</p>
+            <span class="status"><i></i> Inscrições abertas</span>
+            <p>Verde indica condição positiva ou processo ativo; nunca funciona como decoração isolada.</p>
+          </article>
+          <article class="component-card orange-card">
+            <p class="overline">Navegação editorial</p>
+            <strong class="chapter">02</strong>
+            <h3>Método de trabalho</h3>
+            <p>O laranja ajuda a localizar capítulos, datas, números e informação de apoio.</p>
+          </article>
+          <article class="component-card image-rule">
+            <p class="overline">Imagem</p>
+            <div class="image-placeholder"><span>16:9</span></div>
+            <p>Priorizar arquitetura, território, processo e relações. Evitar banco de imagens genérico.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="conteudo" class="manual-section content-rules">
+      <div class="section-label"><span>05</span><p>Conteúdo e acesso</p></div>
+      <div class="section-content two-columns">
+        <div><h2>Clareza também<br>é <em>cuidado.</em></h2><p class="intro">A linguagem deve ser direta, acolhedora e precisa. O projeto é complexo; a navegação não precisa ser.</p></div>
+        <div class="do-dont">
+          <article><span>Fazer</span><ul><li>Usar títulos curtos e verbos ativos.</li><li>Explicar siglas na primeira ocorrência.</li><li>Fornecer texto alternativo descritivo.</li><li>Manter foco visível e navegação por teclado.</li><li>Revisar nomes, datas e créditos.</li></ul></article>
+          <article><span>Evitar</span><ul><li>Parágrafos longos sem subtítulos.</li><li>Texto inserido dentro de imagens.</li><li>Cor como único indicador de estado.</li><li>Animações automáticas intensas.</li><li>Links vagos como “clique aqui”.</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="operacao" class="manual-section operation">
+      <div class="section-label"><span>06</span><p>Operação do site</p></div>
+      <div class="section-content">
+        <h2>Publicar com<br><em>segurança.</em></h2>
+        <div class="file-map">
+          <h3>Mapa dos arquivos</h3>
+          <dl>
+            <div><dt><code>proposta-arquitetonica.html</code></dt><dd>Página principal da nova proposta</dd></div>
+            <div><dt><code>styles-arquitetura.css</code></dt><dd>Tokens, layout, cores e responsividade do site</dd></div>
+            <div><dt><code>instrucao_site.html</code></dt><dd>Este manual operacional e estético</dd></div>
+            <div><dt><code>styles-instrucao.css</code></dt><dd>Apresentação exclusiva deste manual</dd></div>
+            <div><dt><code>script.js</code></dt><dd>Menu responsivo e comportamentos compartilhados</dd></div>
+            <div><dt><code>assets/pavilhao-atlas.png</code></dt><dd>Imagem principal da proposta arquitetônica</dd></div>
+          </dl>
+        </div>
+        <ol class="workflow">
+          <li><span>01</span><div><h3>Duplicar e preservar</h3><p>Antes de uma alteração estrutural, crie uma cópia versionada do arquivo que será modificado.</p></div></li>
+          <li><span>02</span><div><h3>Atualizar conteúdo</h3><p>Edite textos no HTML. Não substitua classes ou identificadores sem verificar seus usos no CSS e no JavaScript.</p></div></li>
+          <li><span>03</span><div><h3>Tratar imagens</h3><p>Salve em <code>assets/</code>, use nomes descritivos, proporção adequada e texto alternativo. Evite sobrescrever a matriz.</p></div></li>
+          <li><span>04</span><div><h3>Aplicar o sistema</h3><p>Use as variáveis cromáticas já definidas. Não introduza novos hexadecimais sem atualizar este manual.</p></div></li>
+          <li><span>05</span><div><h3>Testar</h3><p>Verifique 1440 px, 768 px e 390 px; teste links, formulário, teclado, contraste, acentos e carregamento das imagens.</p></div></li>
+          <li><span>06</span><div><h3>Publicar e registrar</h3><p>Registre data, responsável e resumo da alteração. Após publicar, faça uma última conferência no endereço final.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="release-checklist">
+      <div><p class="overline">Checklist final</p><h2>Pronto para<br><em>publicar?</em></h2></div>
+      <ul>
+        <li>Conteúdo e créditos revisados</li>
+        <li>Hierarquia de títulos preservada</li>
+        <li>Paleta aplicada por função</li>
+        <li>Contraste e foco verificados</li>
+        <li>Imagens otimizadas e descritas</li>
+        <li>Links testados em desktop e mobile</li>
+      </ul>
+      <a href="proposta-arquitetonica.html">Abrir proposta atual ↗</a>
+    </section>
+  </main>
+
+  <footer class="manual-footer">
+    <span>Laboratório de Co-realização Audiovisual</span>
+    <span>Manual operacional e estético · v1.0</span>
+    <a href="#topo">Voltar ao topo ↑</a>
+  </footer>
+  <div class="copy-notice" role="status" aria-live="polite"></div>
+  <script src="instrucao-site.js"></script>
+</body>
+</html>
