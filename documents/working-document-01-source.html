@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONÇA LINCE · Coprodução Internacional</title>
+<style>
+:root{--bg:#f5f0e6;--ink:#151816;--muted:#686b65;--line:rgba(21,24,22,.16);--accent:#d46b24;--dark:#111917;--panel:rgba(245,240,230,.94)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-snap-type:y mandatory}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.16em}.slide{min-height:100vh;scroll-snap-align:start;padding:6vw;display:flex;flex-direction:column;justify-content:space-between;border-bottom:1px solid var(--line)}.kicker{font-size:.75rem;text-transform:uppercase;letter-spacing:.16em;color:var(--muted)}h1{font-size:clamp(3.4rem,9vw,9rem);line-height:.84;letter-spacing:-.065em;margin:1rem 0;max-width:1100px}h2{font-size:clamp(2.4rem,6vw,6rem);line-height:.92;letter-spacing:-.055em;margin:1rem 0 2rem;max-width:1100px}h3{font-size:1rem;text-transform:uppercase;letter-spacing:.1em}p{max-width:850px;font-size:clamp(1.05rem,1.7vw,1.45rem);line-height:1.55}.lead{font-size:clamp(1.3rem,2.5vw,2.1rem);line-height:1.35;max-width:1000px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.card{border-top:1px solid var(--line);padding:1.2rem 0}.big-number{font-size:clamp(3rem,8vw,7rem);line-height:1;letter-spacing:-.06em}.tag{display:inline-block;border:1px solid var(--line);padding:.5rem .7rem;margin:.2rem;font-size:.75rem;text-transform:uppercase;letter-spacing:.08em}.quote{max-width:1000px;font-family:Georgia,serif;font-size:clamp(1.6rem,3.4vw,3.4rem);line-height:1.2}.footer{display:flex;justify-content:space-between;gap:2rem;padding-top:2rem;font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}.warning{font-size:.75rem;color:var(--muted)}.link-list{display:grid;grid-template-columns:1fr;gap:.7rem;max-width:1000px;margin-top:1.5rem}.link-button{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:1rem 0;border-top:1px solid var(--line);font-size:clamp(1rem,1.6vw,1.25rem)}.link-button span:last-child{color:var(--muted);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;white-space:nowrap}.lang-switcher{position:fixed;z-index:9999;top:1rem;right:1rem;display:flex;gap:.35rem;padding:.35rem;border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(8px)}.lang-switcher button{appearance:none;border:0;background:transparent;color:var(--ink);padding:.55rem .65rem;cursor:pointer;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em}.lang-switcher button.active{background:var(--ink);color:var(--bg)}.form-map{margin-top:1rem;display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;max-width:1100px}.form-map .card{min-height:180px}.small{font-size:.9rem;color:var(--muted)}@media(max-width:900px){.form-map{grid-template-columns:repeat(2,1fr)}}@media(max-width:750px){.grid,.grid-3,.form-map{grid-template-columns:1fr}.slide{padding:2rem}.lang-switcher{top:.5rem;right:.5rem}}@media print{html{scroll-snap-type:none}.slide{page-break-after:always;min-height:100vh}.lang-switcher{display:none}}
+</style>
+<style>
+.document-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.5rem;max-width:1100px}.document-card{display:flex;flex-direction:column;min-height:230px;padding:1.2rem;border:1px solid var(--line);background:rgba(255,255,255,.22);color:var(--ink);text-decoration:none;transition:transform .2s ease,background .2s ease,border-color .2s ease}.document-card:hover,.document-card:focus-visible{transform:translateY(-3px);background:rgba(255,255,255,.48);border-color:var(--accent);outline:none}.doc-meta{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center}.doc-badge{display:inline-flex;padding:.3rem .48rem;border:1px solid var(--line);font-size:.64rem;font-weight:700;text-transform:uppercase;letter-spacing:.09em}.doc-badge.official{background:var(--ink);border-color:var(--ink);color:var(--bg)}.document-card h3{margin:.9rem 0 .55rem}.document-card p{font-size:clamp(.92rem,1.25vw,1.05rem);line-height:1.45;margin:.2rem 0 .9rem}.doc-file{display:block;color:var(--muted);font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.68rem;overflow-wrap:anywhere}.doc-open{margin-top:auto;padding-top:1rem;color:var(--accent);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em}.source-note{max-width:1100px;margin-top:1.2rem;padding:1rem 1.15rem;border-left:3px solid var(--accent);background:rgba(255,255,255,.2)}.source-note p{margin:0;font-size:.88rem;line-height:1.5;color:var(--muted)}.requirements-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;max-width:1120px}.requirement-card{border-top:1px solid var(--line);padding:1rem 0}.requirement-card h3{margin:.15rem 0 .55rem}.requirement-card p{font-size:clamp(.94rem,1.25vw,1.08rem);line-height:1.45;margin:0}.outline-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;max-width:1150px}.outline-card{border-top:3px solid var(--accent);padding:1rem 0}.outline-card ul{margin:.8rem 0 0;padding-left:1.15rem}.outline-card li{margin:.45rem 0;font-size:clamp(.9rem,1.12vw,1.02rem);line-height:1.4}.online-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;max-width:1000px;margin-top:1.5rem}.online-grid .link-button{border:1px solid var(--line);padding:1.2rem}.slide.dense h2{font-size:clamp(2.2rem,5.2vw,5.4rem);margin-bottom:1.4rem}.slide.dense .lead{font-size:clamp(1.12rem,1.9vw,1.55rem)}@media(max-width:950px){.document-grid,.requirements-grid,.outline-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.outline-card:last-child{grid-column:1/-1}}@media(max-width:750px){html{scroll-snap-type:y proximity}.document-grid,.requirements-grid,.outline-grid,.online-grid{grid-template-columns:1fr}.outline-card:last-child{grid-column:auto}.document-card{min-height:0}.slide.dense{padding-top:4.5rem}.source-note{margin-bottom:1rem}}
+</style>
+</head>
+<body>
+<nav class="lang-switcher" aria-label="Seletor de idiomas" data-i18n-aria-label="language_selector"><button type="button" data-lang="pt" class="active" aria-pressed="true">PT</button><button type="button" data-lang="en" aria-pressed="false">EN</button><button type="button" data-lang="de" aria-pressed="false">DE</button></nav>
+<section class="slide"><div><div class="kicker" data-i18n="s01_kicker">01 · Documento de trabalho</div><h1>ONÇA<br>LINCE</h1><p class="lead" data-i18n="s01_lead">Laboratório de Co-realização Internacional</p><p data-i18n="s01_text">Proposta preliminar para avaliação de viabilidade — International Coproduction Fund · Goethe-Institut</p></div><div class="footer"><span data-i18n="s01_date">31 agosto 2026</span><span data-i18n="s01_countries">Brasil · Portugal · Alemanha</span></div></section>
+<section class="slide"><div><div class="kicker" data-i18n="s02_kicker">02 · Objeto da reunião</div><h2 data-i18n="s02_title">O que precisamos decidir?</h2><p class="lead" data-i18n="s02_lead">Avaliar se existe base artística, técnica, produtiva e institucional suficiente para avançar com a candidatura.</p><div class="grid"><div class="card"><h3 data-i18n="s02_c1_t">Proposição artística</h3><p data-i18n="s02_c1_b">Definir a experiência performativa que orientará a coprodução.</p></div><div class="card"><h3 data-i18n="s02_c2_t">Brasil + Portugal</h3><p data-i18n="s02_c2_b">Identificar competências e recursos que já podemos oferecer.</p></div><div class="card"><h3 data-i18n="s02_c3_t">Alemanha</h3><p data-i18n="s02_c3_b">Definir quais competências permanecem abertas à cocriação.</p></div><div class="card"><h3 data-i18n="s02_c4_t">Viabilidade</h3><p data-i18n="s02_c4_b">Escopo, circulação, equipe, recursos e condições de produção.</p></div></div></div><p class="lead" data-i18n="s02_decision">AVANÇAR · AVANÇAR COM CONDICIONANTES · REFORMULAR · NÃO AVANÇAR</p></section>
+<section class="slide dense">
+  <div>
+    <div class="kicker" data-i18n="s03_kicker">03 · A ficha de inscrição como mapa</div>
+    <h2 data-i18n="s03_title">Como o formulário lê o projeto</h2>
+    <p class="lead" data-i18n="s03_lead">Quatro conjuntos de perguntas transformam a ficha oficial em pauta estratégica para a reunião.</p>
+    <div class="form-map">
+      <div class="card">
+        <h3 data-i18n="s03_c1_t">01 · Criação conjunta</h3>
+        <p data-i18n="s03_c1_b">A ideia foi desenvolvida em diálogo entre os coprodutores?<br>Todos participam artisticamente da criação?</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="s03_c2_t">02 · Parceiros de coprodução</h3>
+        <p data-i18n="s03_c2_b">Quem será o proponente?<br>Quem será o coprodutor alemão?<br>Quem serão os demais coprodutores?</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="s03_c3_t">03 · Realização</h3>
+        <p data-i18n="s03_c3_b">Onde a obra será pesquisada, produzida, ensaiada e apresentada?<br>Qual é o cronograma?<br>Quem participa?</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="s03_c4_t">04 · Responsabilidade financeira</h3>
+        <p data-i18n="s03_c4_b">Como serão distribuídos os custos?<br>Quais recursos próprios, recursos de terceiros e contribuições em espécie podem ser comprovados?</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="slide"><div><div class="kicker" data-i18n="s04_kicker">04 · O que precisamos comprovar</div><h2 data-i18n="s04_title">Não basta ter uma boa ideia.</h2><p class="lead" data-i18n="s04_lead">Os parceiros precisam estar artisticamente envolvidos, planejar um processo criativo conjunto e demonstrar compromisso com a viabilidade financeira e produtiva.</p><div class="grid"><div class="card"><h3 data-i18n="s04_c1_t">Criação</h3><p data-i18n="s04_c1_b">Quem efetivamente cria o quê?</p></div><div class="card"><h3 data-i18n="s04_c2_t">Coprodução</h3><p data-i18n="s04_c2_b">Qual é a contribuição artística e produtiva de Brasil, Portugal e Alemanha?</p></div><div class="card"><h3 data-i18n="s04_c3_t">Circulação</h3><p data-i18n="s04_c3_b">Onde a nova obra será produzida, ensaiada e apresentada?</p></div><div class="card"><h3 data-i18n="s04_c4_t">Compromisso</h3><p data-i18n="s04_c4_b">Que recursos, espaços, trabalho, equipamentos ou valores cada parceiro poderá formalizar?</p></div></div></div><p class="quote" data-i18n="s04_quote">A parceria precisa alterar a obra — não apenas viabilizar sua circulação.</p></section>
+<section class="slide"><div><div class="kicker" data-i18n="s05_kicker">05 · O formulário que teremos de preencher</div><h2 data-i18n="s05_title">A candidatura em quatro blocos.</h2><div class="grid"><div class="card"><h3 data-i18n="s05_c1_t">Projeto</h3><p data-i18n="s05_c1_b">Título da produção e do projeto · resumo de ~150 palavras · resumo em alemão · descrição detalhada de até 1.500 palavras · local, período, número de apresentações e duração.</p></div><div class="card"><h3 data-i18n="s05_c2_t">Arte e produção</h3><p data-i18n="s05_c2_b">Disciplinas artísticas · três fases de cronograma · locais e datas · perfis dos coprodutores · lista de participantes e funções.</p></div><div class="card"><h3 data-i18n="s05_c3_t">Finanças</h3><p data-i18n="s05_c3_b">Cachês · viagens · produção · outros custos · recursos próprios · terceiros · valor solicitado ao Goethe.</p></div><div class="card"><h3 data-i18n="s05_c4_t">Documentos</h3><p data-i18n="s05_c4_b">Confirmação do Goethe local · plano financeiro · estimativas de viagem · confirmações dos coprodutores · cartas de apoio e apresentação.</p></div></div></div><p class="warning" data-i18n="s05_note">A ficha funciona como roteiro da reunião: cada decisão tomada hoje reduz uma lacuna da candidatura.</p></section>
+<section class="slide"><div><div class="kicker" data-i18n="s06_kicker">06 · O projeto</div><h2 data-i18n="s06_title">O que é o ONÇA LINCE?</h2><p class="lead" data-i18n="s06_lead">Uma plataforma de co-realização internacional que articula criação, tecnologia, pesquisa, formação e produção.</p><div class="grid"><div class="card"><h3 data-i18n="s06_c1_t">Projeto Master</h3><p data-i18n="s06_c1_b">Campo de realização de obras, performances, experiências e processos de produção.</p></div><div class="card"><h3 data-i18n="s06_c2_t">Núcleo de Fomento</h3><p data-i18n="s06_c2_b">Pesquisa, formação, laboratórios, publicações, desenvolvimento tecnológico e articulação institucional.</p></div></div></div><p class="quote" data-i18n="s06_quote">A realização produz conhecimento.<br>O conhecimento amplia a capacidade de realizar.</p></section>
+<section class="slide"><div><div class="kicker" data-i18n="s07_kicker">07 · Proposição artística</div><h2 data-i18n="s07_title">Concerto multicanal + videoarte</h2><p class="lead" data-i18n="s07_lead">Concerto de música contemporânea desenvolvido como coprodução internacional, integrando espacialização sonora, imagem em movimento e tecnologias do espetáculo.</p><div><span class="tag" data-i18n="tag_music">Música contemporânea</span><span class="tag" data-i18n="tag_sound">Som multicanal</span><span class="tag" data-i18n="tag_video">Videoarte</span><span class="tag" data-i18n="tag_3d">Animação 3D</span><span class="tag" data-i18n="tag_electronics">Eletrônica criativa</span><span class="tag" data-i18n="tag_stage">Tecnologias do espetáculo</span></div></div><p class="quote" data-i18n="s07_quote">Música → espaço → imagem → corpo → percepção</p></section>
+<section class="slide"><div><div class="kicker" data-i18n="s08_kicker">08 · Núcleo já articulado</div><h2 data-i18n="s08_title">Brasil + Portugal</h2><div class="grid-3"><div class="card"><h3>Caio Rodrigues</h3><p data-i18n="s08_caio_role">Criação e Produção Executiva · artista multimídia</p><p data-i18n="s08_caio_desc">Animação 3D, eletrônica criativa, gestão, arte gráfica e design do sistema multicanal.</p></div><div class="card"><h3>Pedro Sebastião</h3><p data-i18n="s08_pedro_role">Direção Técnica</p><p data-i18n="s08_pedro_desc">Planejamento, coordenação técnica, filmagem, equipamentos e operação multicanal.</p></div><div class="card"><h3>André Simões</h3><p data-i18n="s08_andre_role">Composição e Curadoria Musical</p><p data-i18n="s08_andre_desc">Composição, repertório, pensamento musical e interlocução com músicos e criadores.</p></div></div></div><p class="lead" data-i18n="s08_question">O que devemos manter aberto para que os parceiros alemães ingressem como verdadeiros cocriadores?</p></section>
+<section class="slide"><div><div class="kicker" data-i18n="s09_kicker">09 · Escopo e dimensionamento preliminar</div><h2 data-i18n="s09_title">Hipótese de trabalho</h2><p class="lead" data-i18n="s09_lead">Concerto de 1h15, música contemporânea + espacialização multicanal + videoarte, criado internacionalmente e concebido para circulação em Brasil, Portugal e Alemanha.</p><div class="grid"><div class="card"><h3 data-i18n="s09_c1_t">Precisamos decidir</h3><p data-i18n="s09_c1_b">Formação musical · instrumentação · repertório · ensaios · configuração multicanal.</p></div><div class="card"><h3 data-i18n="s09_c2_t">Produção</h3><p data-i18n="s09_c2_b">Projeção/LED · iluminação · equipamentos · equipes locais e viajantes · prototipagem.</p></div><div class="card"><h3 data-i18n="s09_c3_t">Circulação-base</h3><p data-i18n="s09_c3_b">Uma apresentação em cada país como núcleo mínimo.</p></div><div class="card"><h3 data-i18n="s09_c4_t">Expansão</h3><p data-i18n="s09_c4_b">Qualquer apresentação adicional fica condicionada a recursos e parceiros.</p></div></div></div></section>
+<section class="slide"><div><div class="kicker" data-i18n="s10_kicker">10 · Conceito transversal</div><h2 data-i18n="s10_title">RE PARE NATURE<br>+ Saúde Mental</h2><p class="lead" data-i18n="s10_lead">Dois campos de investigação atravessam a criação sem transformar o concerto numa ilustração temática.</p><div class="grid"><div class="card"><h3>RE PARE NATURE</h3><p data-i18n="s10_c1_b">Reparar como observar e como recompor relações entre corpo, tecnologia, território, ambiente e sistemas vivos.</p></div><div class="card"><h3 data-i18n="s10_c2_t">Saúde Mental</h3><p data-i18n="s10_c2_b">Percepção, memória, atenção, pertencimento, cuidado e experiência sensorial — em perspectiva artística, cultural e social.</p></div></div></div></section>
+<section class="slide"><div><div class="kicker" data-i18n="s11_kicker">11 · Contrapartida tecnológica · Fab Lab Acousmonium</div><h2 data-i18n="s11_title">Plataforma de Gestão ONÇA LINCE</h2><p class="lead" data-i18n="s11_lead">Infraestrutura digital para organizar pessoas, documentos, decisões e memória da coprodução internacional.</p><div class="grid"><div class="card"><h3 data-i18n="s11_c1_t">Ambientes de liderança</h3><p data-i18n="s11_c1_b">Produção Executiva · Produção · Comunicação · Arte · Som · Técnica · Gabinete Internacional.</p></div><div class="card"><h3 data-i18n="s11_c2_t">Memória</h3><p data-i18n="s11_c2_b">Histórico de participação, reuniões, acordos, decisões, documentos e entregas.</p></div><div class="card"><h3 data-i18n="s11_c3_t">Gestão</h3><p data-i18n="s11_c3_b">Estado atual, pendências, documentos, decisões e acompanhamento das áreas.</p></div><div class="card"><h3 data-i18n="s11_c4_t">Valor preliminar</h3><div class="big-number">R$ 36 mil</div><p data-i18n="s11_c4_b">Contrapartida proposta · elegibilidade e comprovação a validar.</p></div></div></div><p class="quote" data-i18n="s11_quote">Cada liderança recebe não apenas uma função, mas a memória necessária para exercê-la.</p></section>
+<section class="slide"><div><div class="kicker" data-i18n="s12_kicker">12 · Estrutura financeira</div><h2 data-i18n="s12_title">Orçamento-base</h2><div class="grid"><div class="card"><div class="big-number">€40 mil</div><h3 data-i18n="s12_c1_t">Custo-base de referência</h3></div><div class="card"><div class="big-number">€30 mil</div><h3 data-i18n="s12_c2_t">Fomento solicitado</h3><p data-i18n="s12_c2_b">Hipótese de 75% do orçamento.</p></div><div class="card"><div class="big-number">≥ €10 mil</div><h3 data-i18n="s12_c3_t">Recursos fora do fundo</h3><p data-i18n="s12_c3_b">Recursos próprios, terceiros e/ou aportes em espécie elegíveis e verificáveis.</p></div><div class="card"><h3 data-i18n="s12_c4_t">Princípio</h3><p data-i18n="s12_c4_b">Trabalhar com um escopo-base conservador. Expansões dependem de novos recursos e parceiros.</p></div></div></div><p class="warning" data-i18n="s12_note">Valores de trabalho. Elegibilidade, composição e comprovação das contrapartidas devem ser verificadas antes da candidatura.</p></section>
+<section class="slide"><div><div class="kicker" data-i18n="s13_kicker">13 · Missão coletiva</div><h2 data-i18n="s13_title">Como estruturamos os 25%?</h2><p class="lead" data-i18n="s13_lead">A contrapartida não precisa ser responsabilidade de uma única pessoa ou instituição.</p><div class="grid"><div class="card"><h3 data-i18n="s13_c1_t">Brasil</h3><p data-i18n="s13_c1_b">Plataforma · laboratórios · tecnologia · produção · comunicação · equipamentos · articulação institucional.</p></div><div class="card"><h3 data-i18n="s13_c2_t">Portugal</h3><p data-i18n="s13_c2_b">Competências técnicas e artísticas · equipamentos · espaços · parceiros · recursos e apoios locais.</p></div><div class="card"><h3 data-i18n="s13_c3_t">Alemanha</h3><p data-i18n="s13_c3_b">Cocriação artística · estrutura local · apresentação · coprodução · recursos próprios ou de terceiros.</p></div><div class="card"><h3 data-i18n="s13_c4_t">Bilheteria e receitas próprias</h3><p data-i18n="s13_c4_b">O formulário cita bilheteria e contribuições de parceiros como exemplos de recursos próprios. Devem ser estimadas e apresentadas de forma coerente e verificável.</p></div></div></div><p class="lead" data-i18n="s13_quote">A reunião deve distribuir responsabilidades para transformar os €10 mil em uma missão compartilhada.</p></section>
+<section class="slide"><div><div class="kicker" data-i18n="s14_kicker">14 · Resultado esperado</div><h2 data-i18n="s14_title">O que precisa sair desta reunião?</h2><div class="grid"><div class="card"><h3>01</h3><p data-i18n="s14_c1">Decisão sobre avançar ou não com a candidatura.</p></div><div class="card"><h3>02</h3><p data-i18n="s14_c2">Escopo artístico mínimo validado.</p></div><div class="card"><h3>03</h3><p data-i18n="s14_c3">Lista das competências que Brasil e Portugal oferecem à cocriação alemã.</p></div><div class="card"><h3>04</h3><p data-i18n="s14_c4">Lista das competências e parceiros que precisamos buscar na Alemanha.</p></div><div class="card"><h3>05</h3><p data-i18n="s14_c5">Distribuição inicial da missão de estruturação da contrapartida.</p></div><div class="card"><h3>06</h3><p data-i18n="s14_c6">Próximos responsáveis, documentos e prazos.</p></div></div></div><p class="quote" data-i18n="s14_quote">Entregar uma candidatura consistente já constitui um primeiro indicador de sucesso.</p></section>
+<section class="slide dense" id="official-documents">
+  <div>
+    <div class="kicker" data-i18n="docs_kicker">15 · Documentação de referência</div>
+    <h2 data-i18n="docs_title">Documentos oficiais da candidatura</h2>
+    <p class="lead" data-i18n="docs_lead">Arquivos locais para consulta durante a preparação da candidatura.</p>
+    <div class="document-grid">
+      <a class="document-card" href="./application-guidelines-v1.pdf" target="_blank" rel="noopener">
+        <div class="doc-meta"><span class="doc-badge official" data-i18n="official_badge">Documento oficial</span><span class="doc-badge">PDF</span></div>
+        <h3 data-i18n="docs_guidelines_title">Application Guidelines</h3>
+        <p data-i18n="docs_guidelines_desc">Diretrizes gerais do International Coproduction Fund: elegibilidade, procedimento, orçamento, documentos, viagens, cartas de coprodução e prestação final.</p>
+        <code class="doc-file">application-guidelines-v1.pdf</code>
+        <span class="doc-open" data-i18n="open_document">Abrir documento ↗</span>
+      </a>
+      <a class="document-card" href="./blank-application-form_ikf_2026.pdf" target="_blank" rel="noopener">
+        <div class="doc-meta"><span class="doc-badge official" data-i18n="official_badge">Documento oficial</span><span class="doc-badge">PDF</span></div>
+        <h3 data-i18n="docs_form_title">Blank Application Form</h3>
+        <p data-i18n="docs_form_desc">Ficha-modelo da candidatura. Mostra todos os campos que deverão ser preenchidos: elegibilidade, coprodutores, descrição, disciplinas, cronograma, apresentações, participantes e orçamento.</p>
+        <code class="doc-file">blank-application-form_ikf_2026.pdf</code>
+        <span class="doc-open" data-i18n="open_document">Abrir documento ↗</span>
+      </a>
+      <a class="document-card" href="./guideline_project-description_20171.pdf" target="_blank" rel="noopener">
+        <div class="doc-meta"><span class="doc-badge official" data-i18n="official_badge">Documento oficial</span><span class="doc-badge">PDF</span></div>
+        <h3 data-i18n="docs_project_title">Project Description Guideline</h3>
+        <p data-i18n="docs_project_desc">Roteiro específico para escrever a descrição artística do projeto, incluindo conceito, cooperação internacional, metodologia intercultural, equipe, relevância e impacto.</p>
+        <code class="doc-file">guideline_project-description_20171.pdf</code>
+        <span class="doc-open" data-i18n="open_document">Abrir documento ↗</span>
+      </a>
+      <a class="document-card" href="./template_finance-v20262027.xlsx" target="_blank" rel="noopener">
+        <div class="doc-meta"><span class="doc-badge official" data-i18n="official_badge">Documento oficial</span><span class="doc-badge">XLSX</span></div>
+        <h3 data-i18n="docs_finance_title">Finance Plan Template</h3>
+        <p data-i18n="docs_finance_desc">Planilha para detalhar despesas, receitas, contribuições em espécie, fontes de financiamento e valor solicitado em euros.</p>
+        <code class="doc-file">template_finance-v20262027.xlsx</code>
+        <span class="doc-open" data-i18n="open_file">Abrir arquivo ↗</span>
+      </a>
+    </div>
+    <aside class="source-note"><p data-i18n="docs_source_note">As informações apresentadas nesta análise foram organizadas a partir dos documentos oficiais do International Coproduction Fund disponibilizados nesta pasta. Em caso de divergência, prevalecem os documentos e a página oficial do Goethe-Institut.</p></aside>
+  </div>
+</section>
+<section class="slide dense" id="ikf-requirements">
+  <div>
+    <div class="kicker" data-i18n="elig_kicker">16 · Exigências reais do IKF</div>
+    <h2 data-i18n="elig_title">Elegibilidade e criação conjunta</h2>
+    <p class="lead" data-i18n="elig_lead">A candidatura precisa demonstrar uma coprodução performativa nova, colaborativa e efetivamente internacional.</p>
+    <div class="requirements-grid">
+      <div class="requirement-card"><h3 data-i18n="elig_c1_t">Foco performativo</h3><p data-i18n="elig_c1_b">Música, teatro, dança e/ou performance. Artes visuais podem integrar a produção, mas não substituem seu elemento performativo.</p></div>
+      <div class="requirement-card"><h3 data-i18n="elig_c2_t">Proponente elegível</h3><p data-i18n="elig_c2_b">O proponente deve estar fora da Alemanha, Áustria e Suíça. Para pessoa física, os documentos exigem residência e atuação há pelo menos três anos no país indicado e inserção comprovada na cena local.</p></div>
+      <div class="requirement-card"><h3 data-i18n="elig_c3_t">Parceiro alemão</h3><p data-i18n="elig_c3_b">A candidatura deve incluir coprodução com parceiro sediado na Alemanha e uma criação nova desenvolvida em diálogo.</p></div>
+      <div class="requirement-card"><h3 data-i18n="elig_c4_t">Responsabilidade artística</h3><p data-i18n="elig_c4_b">Todos os coprodutores precisam participar artisticamente da criação e compartilhar responsabilidade pela viabilidade do projeto.</p></div>
+      <div class="requirement-card"><h3 data-i18n="elig_c5_t">Apresentações</h3><p data-i18n="elig_c5_b">Pelo menos uma apresentação deve ocorrer fora da Alemanha. Uma apresentação na Alemanha é opcional. Projetos que sejam apenas turnê não são elegíveis.</p></div>
+      <div class="requirement-card"><h3 data-i18n="elig_c6_t">Idioma e contato prévio</h3><p data-i18n="elig_c6_b">A aplicação é apresentada em inglês, com resumo adicional em alemão. O contato prévio com o Goethe-Institut local é obrigatório e deve ser comprovado.</p></div>
+    </div>
+  </div>
+  <p class="warning" data-i18n="elig_warning">Projetos já iniciados no momento da candidatura são inelegíveis. Não assinar contratos nem comprar voos antes da aprovação, salvo autorização formal de “early start of measure”.</p>
+</section>
+
+<section class="slide dense" id="application-package">
+  <div>
+    <div class="kicker" data-i18n="pack_kicker">17 · Financiamento e anexos</div>
+    <h2 data-i18n="pack_title">O dossiê precisa ser verificável</h2>
+    <p class="lead" data-i18n="pack_lead">Valores, parceiros, viagens, participantes e compromissos devem aparecer de forma coerente no formulário e nos anexos.</p>
+    <div class="requirements-grid">
+      <div class="requirement-card"><h3 data-i18n="pack_c1_t">Faixa de financiamento</h3><p data-i18n="pack_c1_b">Pedido entre €15.000 e €30.000. O Goethe pode financiar no máximo 75% do custo total; os demais custos podem combinar recursos próprios, recursos de terceiros e/ou aportes em espécie.</p></div>
+      <div class="requirement-card"><h3 data-i18n="pack_c2_t">Materiais e perfis</h3><p data-i18n="pack_c2_b">Máximo de 12 links de áudio/vídeo, perfis dos coprodutores e lista de participantes com funções e países de residência ou atuação.</p></div>
+      <div class="requirement-card"><h3 data-i18n="pack_c3_t">Plano financeiro</h3><p data-i18n="pack_c3_b">Plano financeiro detalhado em euros, com custos, fontes, status dos recursos e duas cotações para as viagens previstas.</p></div>
+      <div class="requirement-card"><h3 data-i18n="pack_c4_t">Cartas dos coprodutores</h3><p data-i18n="pack_c4_b">Cartas de confirmação de todos os coprodutores, explicitando papéis, contribuições, recursos e envolvimento artístico.</p></div>
+      <div class="requirement-card"><h3 data-i18n="pack_c5_t">Outras confirmações</h3><p data-i18n="pack_c5_b">Cartas de espaços, festivais, apoiadores ou financiadores. Quando o compromisso ainda não for definitivo, os documentos admitem carta de intenção.</p></div>
+      <div class="requirement-card"><h3 data-i18n="pack_c6_t">Documentação final</h3><p data-i18n="pack_c6_b">Após o projeto, deve ser entregue documentação audiovisual de aproximadamente cinco minutos, concebida como registro do processo e não como trailer.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide dense" id="project-description">
+  <div>
+    <div class="kicker" data-i18n="pd_kicker">18 · Project Description</div>
+    <h2 data-i18n="pd_title">Estrutura da descrição artística</h2>
+    <p class="lead" data-i18n="pd_lead">A guideline organiza a descrição do projeto em três campos complementares.</p>
+    <div class="outline-grid">
+      <article class="outline-card">
+        <h3 data-i18n="pd_art_title">Artistic Concept</h3>
+        <ul>
+          <li data-i18n="pd_art_1">origem da ideia;</li>
+          <li data-i18n="pd_art_2">pergunta motivadora;</li>
+          <li data-i18n="pd_art_3">por que a cooperação internacional é artisticamente necessária;</li>
+          <li data-i18n="pd_art_4">metodologia do processo intercultural;</li>
+          <li data-i18n="pd_art_5">linguagens performativas;</li>
+          <li data-i18n="pd_art_6">valor artístico;</li>
+          <li data-i18n="pd_art_7">objetivos e atividades.</li>
+        </ul>
+      </article>
+      <article class="outline-card">
+        <h3 data-i18n="pd_team_title">Team</h3>
+        <ul>
+          <li data-i18n="pd_team_1">como surgiu a colaboração;</li>
+          <li data-i18n="pd_team_2">quem são os coprodutores;</li>
+          <li data-i18n="pd_team_3">função e contribuição de cada um;</li>
+          <li data-i18n="pd_team_4">demais participantes;</li>
+          <li data-i18n="pd_team_5">experiências anteriores de trabalho intercultural.</li>
+        </ul>
+      </article>
+      <article class="outline-card">
+        <h3 data-i18n="pd_impact_title">Relevance &amp; Impact</h3>
+        <ul>
+          <li data-i18n="pd_impact_1">relevância artística e social;</li>
+          <li data-i18n="pd_impact_2">impacto na cena artística local;</li>
+          <li data-i18n="pd_impact_3">intercâmbio cultural;</li>
+          <li data-i18n="pd_impact_4">valor agregado para cada parceiro.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="online-resources">
+  <div>
+    <div class="kicker" data-i18n="online_kicker">19 · Referências complementares</div>
+    <h2 data-i18n="online_title">Recursos online</h2>
+    <p class="lead" data-i18n="online_lead">Consulte a página oficial para informações atualizadas e use o portal para preparar e enviar a aplicação.</p>
+    <div class="online-grid">
+      <a class="link-button" href="https://www.goethe.de/en/kul/foe/int.html" target="_blank" rel="noopener"><strong data-i18n="link_call">International Coproduction Fund · página oficial</strong><span data-i18n="open_online">abrir ↗</span></a>
+      <a class="link-button" href="https://portal.gap.goethe.de/en-US/" target="_blank" rel="noopener"><strong data-i18n="link_portal">Goethe Application Portal · inscrição</strong><span data-i18n="open_online">abrir ↗</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="slide">
+  <div>
+    <div class="kicker" data-i18n="s15_kicker">20 · Próximo movimento</div>
+    <h2 data-i18n="s15_title">Da reunião à coprodução</h2>
+    <p class="lead" data-i18n="s15_lead">Reunião de trabalho → consolidação da proposta → avaliação com interlocutores → formação da parceria alemã → candidatura.</p>
+    <p data-i18n="s15_text">O objetivo desta etapa não é fechar todas as respostas, mas sair com uma estrutura suficientemente clara para iniciar uma verdadeira negociação de coprodução.</p>
+  </div>
+  <div class="footer"><span>ONÇA LINCE</span><span data-i18n="s15_footer">Documento de trabalho · 31.08.2026</span></div>
+</section>
+
+<script>
+const translations={
+pt:{s01_kicker:"01 · Documento de trabalho",s01_lead:"Laboratório de Co-realização Internacional",s01_text:"Proposta preliminar para avaliação de viabilidade — International Coproduction Fund · Goethe-Institut",s01_date:"31 agosto 2026",s01_countries:"Brasil · Portugal · Alemanha",s02_kicker:"02 · Objeto da reunião",s02_title:"O que precisamos decidir?",s02_lead:"Avaliar se existe base artística, técnica, produtiva e institucional suficiente para avançar com a candidatura.",s02_c1_t:"Proposição artística",s02_c1_b:"Definir a experiência performativa que orientará a coprodução.",s02_c2_t:"Brasil + Portugal",s02_c2_b:"Identificar competências e recursos que já podemos oferecer.",s02_c3_t:"Alemanha",s02_c3_b:"Definir quais competências permanecem abertas à cocriação.",s02_c4_t:"Viabilidade",s02_c4_b:"Escopo, circulação, equipe, recursos e condições de produção.",s02_decision:"AVANÇAR · AVANÇAR COM CONDICIONANTES · REFORMULAR · NÃO AVANÇAR",s03_kicker:"03 · A ficha de inscrição como mapa",s03_title:"Como o Goethe vai ler a candidatura?",s03_lead:"A candidatura não pergunta apenas “qual é o espetáculo?”. Ela verifica se existe uma coprodução internacional real, viável e documentável.",s03_c1_t:"01 · Criação conjunta",s03_c1_b:"A ideia deve ser desenvolvida em diálogo e os coprodutores devem participar do processo artístico.",s03_c2_t:"02 · Coprodutores",s03_c2_b:"É preciso identificar proponente, coprodutor alemão e demais parceiros de coprodução.",s03_c3_t:"03 · Realização",s03_c3_b:"O formulário pede narrativa artística, fases de trabalho, locais, ensaios, apresentações e participantes.",s03_c4_t:"04 · Responsabilidade",s03_c4_b:"O fundo cobre até 75%. O restante deve ser demonstrado por recursos próprios, terceiros e/ou aportes em espécie.",s04_kicker:"04 · O que precisamos comprovar",s04_title:"Não basta ter uma boa ideia.",s04_lead:"Os parceiros precisam estar artisticamente envolvidos, planejar um processo criativo conjunto e demonstrar compromisso com a viabilidade financeira e produtiva.",s04_c1_t:"Criação",s04_c1_b:"Quem efetivamente cria o quê?",s04_c2_t:"Coprodução",s04_c2_b:"Qual é a contribuição artística e produtiva de Brasil, Portugal e Alemanha?",s04_c3_t:"Circulação",s04_c3_b:"Onde a nova obra será produzida, ensaiada e apresentada?",s04_c4_t:"Compromisso",s04_c4_b:"Que recursos, espaços, trabalho, equipamentos ou valores cada parceiro poderá formalizar?",s04_quote:"A parceria precisa alterar a obra — não apenas viabilizar sua circulação.",s05_kicker:"05 · O formulário que teremos de preencher",s05_title:"A candidatura em quatro blocos.",s05_c1_t:"Projeto",s05_c1_b:"Título da produção e do projeto · resumo de ~150 palavras · resumo em alemão · descrição detalhada de até 1.500 palavras · local, período, número de apresentações e duração.",s05_c2_t:"Arte e produção",s05_c2_b:"Disciplinas artísticas · três fases de cronograma · locais e datas · perfis dos coprodutores · lista de participantes e funções.",s05_c3_t:"Finanças",s05_c3_b:"Cachês · viagens · produção · outros custos · recursos próprios · terceiros · valor solicitado ao Goethe.",s05_c4_t:"Documentos",s05_c4_b:"Confirmação do Goethe local · plano financeiro · estimativas de viagem · confirmações dos coprodutores · cartas de apoio e apresentação.",s05_note:"A ficha funciona como roteiro da reunião: cada decisão tomada hoje reduz uma lacuna da candidatura.",s06_kicker:"06 · O projeto",s06_title:"O que é o ONÇA LINCE?",s06_lead:"Uma plataforma de co-realização internacional que articula criação, tecnologia, pesquisa, formação e produção.",s06_c1_t:"Projeto Master",s06_c1_b:"Campo de realização de obras, performances, experiências e processos de produção.",s06_c2_t:"Núcleo de Fomento",s06_c2_b:"Pesquisa, formação, laboratórios, publicações, desenvolvimento tecnológico e articulação institucional.",s06_quote:"A realização produz conhecimento.<br>O conhecimento amplia a capacidade de realizar.",s07_kicker:"07 · Proposição artística",s07_title:"Concerto multicanal + videoarte",s07_lead:"Concerto de música contemporânea desenvolvido como coprodução internacional, integrando espacialização sonora, imagem em movimento e tecnologias do espetáculo.",tag_music:"Música contemporânea",tag_sound:"Som multicanal",tag_video:"Videoarte",tag_3d:"Animação 3D",tag_electronics:"Eletrônica criativa",tag_stage:"Tecnologias do espetáculo",s07_quote:"Música → espaço → imagem → corpo → percepção",s08_kicker:"08 · Núcleo já articulado",s08_title:"Brasil + Portugal",s08_caio_role:"Criação e Produção Executiva · artista multimídia",s08_caio_desc:"Animação 3D, eletrônica criativa, gestão, arte gráfica e design do sistema multicanal.",s08_pedro_role:"Direção Técnica",s08_pedro_desc:"Planejamento, coordenação técnica, filmagem, equipamentos e operação multicanal.",s08_andre_role:"Composição e Curadoria Musical",s08_andre_desc:"Composição, repertório, pensamento musical e interlocução com músicos e criadores.",s08_question:"O que devemos manter aberto para que os parceiros alemães ingressem como verdadeiros cocriadores?",s09_kicker:"09 · Escopo e dimensionamento preliminar",s09_title:"Hipótese de trabalho",s09_lead:"Concerto de 1h15, música contemporânea + espacialização multicanal + videoarte, criado internacionalmente e concebido para circulação em Brasil, Portugal e Alemanha.",s09_c1_t:"Precisamos decidir",s09_c1_b:"Formação musical · instrumentação · repertório · ensaios · configuração multicanal.",s09_c2_t:"Produção",s09_c2_b:"Projeção/LED · iluminação · equipamentos · equipes locais e viajantes · prototipagem.",s09_c3_t:"Circulação-base",s09_c3_b:"Uma apresentação em cada país como núcleo mínimo.",s09_c4_t:"Expansão",s09_c4_b:"Qualquer apresentação adicional fica condicionada a recursos e parceiros.",s10_kicker:"10 · Conceito transversal",s10_title:"RE PARE NATURE<br>+ Saúde Mental",s10_lead:"Dois campos de investigação atravessam a criação sem transformar o concerto numa ilustração temática.",s10_c1_b:"Reparar como observar e como recompor relações entre corpo, tecnologia, território, ambiente e sistemas vivos.",s10_c2_t:"Saúde Mental",s10_c2_b:"Percepção, memória, atenção, pertencimento, cuidado e experiência sensorial — em perspectiva artística, cultural e social.",s11_kicker:"11 · Contrapartida tecnológica · Fab Lab Acousmonium",s11_title:"Plataforma de Gestão ONÇA LINCE",s11_lead:"Infraestrutura digital para organizar pessoas, documentos, decisões e memória da coprodução internacional.",s11_c1_t:"Ambientes de liderança",s11_c1_b:"Produção Executiva · Produção · Comunicação · Arte · Som · Técnica · Gabinete Internacional.",s11_c2_t:"Memória",s11_c2_b:"Histórico de participação, reuniões, acordos, decisões, documentos e entregas.",s11_c3_t:"Gestão",s11_c3_b:"Estado atual, pendências, documentos, decisões e acompanhamento das áreas.",s11_c4_t:"Valor preliminar",s11_c4_b:"Contrapartida proposta · elegibilidade e comprovação a validar.",s11_quote:"Cada liderança recebe não apenas uma função, mas a memória necessária para exercê-la.",s12_kicker:"12 · Estrutura financeira",s12_title:"Orçamento-base",s12_c1_t:"Custo-base de referência",s12_c2_t:"Fomento solicitado",s12_c2_b:"Hipótese de 75% do orçamento.",s12_c3_t:"Recursos fora do fundo",s12_c3_b:"Recursos próprios, terceiros e/ou aportes em espécie elegíveis e verificáveis.",s12_c4_t:"Princípio",s12_c4_b:"Trabalhar com um escopo-base conservador. Expansões dependem de novos recursos e parceiros.",s12_note:"Valores de trabalho. Elegibilidade, composição e comprovação das contrapartidas devem ser verificadas antes da candidatura.",s13_kicker:"13 · Missão coletiva",s13_title:"Como estruturamos os 25%?",s13_lead:"A contrapartida não precisa ser responsabilidade de uma única pessoa ou instituição.",s13_c1_t:"Brasil",s13_c1_b:"Plataforma · laboratórios · tecnologia · produção · comunicação · equipamentos · articulação institucional.",s13_c2_t:"Portugal",s13_c2_b:"Competências técnicas e artísticas · equipamentos · espaços · parceiros · recursos e apoios locais.",s13_c3_t:"Alemanha",s13_c3_b:"Cocriação artística · estrutura local · apresentação · coprodução · recursos próprios ou de terceiros.",s13_c4_t:"Bilheteria e receitas próprias",s13_c4_b:"O formulário cita bilheteria e contribuições de parceiros como exemplos de recursos próprios. Devem ser estimadas e apresentadas de forma coerente e verificável.",s13_quote:"A reunião deve distribuir responsabilidades para transformar os €10 mil em uma missão compartilhada.",s14_kicker:"14 · Resultado esperado",s14_title:"O que precisa sair desta reunião?",s14_c1:"Decisão sobre avançar ou não com a candidatura.",s14_c2:"Escopo artístico mínimo validado.",s14_c3:"Lista das competências que Brasil e Portugal oferecem à cocriação alemã.",s14_c4:"Lista das competências e parceiros que precisamos buscar na Alemanha.",s14_c5:"Distribuição inicial da missão de estruturação da contrapartida.",s14_c6:"Próximos responsáveis, documentos e prazos.",s14_quote:"Entregar uma candidatura consistente já constitui um primeiro indicador de sucesso.",s15_kicker:"15 · Próximo movimento",s15_title:"Da reunião à coprodução",s15_lead:"Reunião de trabalho → consolidação da proposta → avaliação com interlocutores → formação da parceria alemã → candidatura.",s15_text:"O objetivo desta etapa não é fechar todas as respostas, mas sair com uma estrutura suficientemente clara para iniciar uma verdadeira negociação de coprodução.",link_call:"International Coproduction Fund · página oficial",link_portal:"Goethe Application Portal · inscrição",link_guidelines:"Application Guidelines · orientações",link_form:"Blank Application Form 2026 · ficha-modelo",open_link:"abrir ↗",s15_footer:"Documento de trabalho · 31.08.2026"},
+en:{s01_kicker:"01 · Working document",s01_lead:"International Co-Production Laboratory",s01_text:"Preliminary proposal for feasibility assessment — International Coproduction Fund · Goethe-Institut",s01_date:"31 August 2026",s01_countries:"Brazil · Portugal · Germany",s02_kicker:"02 · Purpose of the meeting",s02_title:"What do we need to decide?",s02_lead:"Assess whether there is sufficient artistic, technical, production and institutional capacity to move forward with the application.",s02_c1_t:"Artistic proposition",s02_c1_b:"Define the performative experience that will guide the co-production.",s02_c2_t:"Brazil + Portugal",s02_c2_b:"Identify the skills and resources we can already offer.",s02_c3_t:"Germany",s02_c3_b:"Define which areas should remain open for genuine co-creation.",s02_c4_t:"Feasibility",s02_c4_b:"Scope, circulation, team, resources and production conditions.",s02_decision:"MOVE FORWARD · MOVE FORWARD WITH CONDITIONS · REFORMULATE · DO NOT MOVE FORWARD",s03_kicker:"03 · The application form as a map",s03_title:"How will Goethe read the application?",s03_lead:"The application does not only ask “what is the performance?”. It checks whether there is a real, feasible and documentable international co-production.",s03_c1_t:"01 · Joint creation",s03_c1_b:"The idea must be developed through dialogue, and the co-producers must participate in the artistic process.",s03_c2_t:"02 · Co-producers",s03_c2_b:"The applicant, the German co-producer and the other co-production partners must be clearly identified.",s03_c3_t:"03 · Realisation",s03_c3_b:"The form asks for the artistic narrative, work phases, locations, rehearsals, performances and participants.",s03_c4_t:"04 · Responsibility",s03_c4_b:"The fund may cover up to 75%. The remainder must be demonstrated through own resources, third-party funding and/or in-kind contributions.",s04_kicker:"04 · What we need to demonstrate",s04_title:"A good idea is not enough.",s04_lead:"Partners must be artistically involved, plan a joint creative process and demonstrate commitment to the financial and production feasibility of the project.",s04_c1_t:"Creation",s04_c1_b:"Who actually creates what?",s04_c2_t:"Co-production",s04_c2_b:"What is the artistic and production contribution of Brazil, Portugal and Germany?",s04_c3_t:"Circulation",s04_c3_b:"Where will the new work be produced, rehearsed and presented?",s04_c4_t:"Commitment",s04_c4_b:"Which resources, spaces, work, equipment or financial amounts can each partner formalise?",s04_quote:"The partnership must change the work — not merely make its circulation possible.",s05_kicker:"05 · The form we will have to complete",s05_title:"The application in four blocks.",s05_c1_t:"Project",s05_c1_b:"Production title and project title · ~150-word summary · German summary · detailed description of up to 1,500 words · location, period, number of performances and duration.",s05_c2_t:"Art and production",s05_c2_b:"Artistic disciplines · three schedule phases · places and dates · co-producer profiles · list of participants and functions.",s05_c3_t:"Finances",s05_c3_b:"Fees · travel · production · other costs · own resources · third-party funding · amount requested from Goethe.",s05_c4_t:"Documents",s05_c4_b:"Confirmation from the local Goethe-Institut · financial plan · travel estimates · confirmations from co-producers · letters of support and presentation.",s05_note:"The form functions as a meeting roadmap: every decision made today closes a gap in the application.",s06_kicker:"06 · The project",s06_title:"What is ONÇA LINCE?",s06_lead:"An international co-realisation platform connecting creation, technology, research, training and production.",s06_c1_t:"Master Project",s06_c1_b:"A field for the realisation of works, performances, experiences and production processes.",s06_c2_t:"Development Hub",s06_c2_b:"Research, training, laboratories, publications, technological development and institutional articulation.",s06_quote:"Realisation produces knowledge.<br>Knowledge expands the capacity to realise.",s07_kicker:"07 · Artistic proposition",s07_title:"Multichannel concert + video art",s07_lead:"A contemporary music concert developed as an international co-production, integrating spatialised sound, moving image and stage technologies.",tag_music:"Contemporary music",tag_sound:"Multichannel sound",tag_video:"Video art",tag_3d:"3D animation",tag_electronics:"Creative electronics",tag_stage:"Stage technologies",s07_quote:"Music → space → image → body → perception",s08_kicker:"08 · Core team already articulated",s08_title:"Brazil + Portugal",s08_caio_role:"Creation and Executive Production · multimedia artist",s08_caio_desc:"3D animation, creative electronics, management, graphic art and multichannel system design.",s08_pedro_role:"Technical Direction",s08_pedro_desc:"Planning, technical coordination, filming, equipment and multichannel operation.",s08_andre_role:"Composition and Musical Curation",s08_andre_desc:"Composition, repertoire, musical thinking and dialogue with musicians and creators.",s08_question:"What should remain open so that the German partners can enter as genuine co-creators?",s09_kicker:"09 · Preliminary scope and scale",s09_title:"Working hypothesis",s09_lead:"A 75-minute concert combining contemporary music, multichannel spatialisation and video art, created internationally and conceived for circulation in Brazil, Portugal and Germany.",s09_c1_t:"We need to decide",s09_c1_b:"Musical formation · instrumentation · repertoire · rehearsals · multichannel configuration.",s09_c2_t:"Production",s09_c2_b:"Projection/LED · lighting · equipment · local and travelling teams · prototyping.",s09_c3_t:"Base circulation",s09_c3_b:"One performance in each country as the minimum core.",s09_c4_t:"Expansion",s09_c4_b:"Any additional performance depends on further resources and partners.",s10_kicker:"10 · Transversal concept",s10_title:"RE PARE NATURE<br>+ Mental Health",s10_lead:"Two fields of investigation run through the creation without turning the concert into a thematic illustration.",s10_c1_b:"Repair as both observing and rebuilding relationships between body, technology, territory, environment and living systems.",s10_c2_t:"Mental Health",s10_c2_b:"Perception, memory, attention, belonging, care and sensory experience — from artistic, cultural and social perspectives.",s11_kicker:"11 · Technological contribution · Fab Lab Acousmonium",s11_title:"ONÇA LINCE Management Platform",s11_lead:"Digital infrastructure for organising people, documents, decisions and the memory of the international co-production.",s11_c1_t:"Leadership environments",s11_c1_b:"Executive Production · Production · Communication · Art · Sound · Technical · International Office.",s11_c2_t:"Memory",s11_c2_b:"History of participation, meetings, agreements, decisions, documents and deliverables.",s11_c3_t:"Management",s11_c3_b:"Current status, pending issues, documents, decisions and monitoring of each area.",s11_c4_t:"Preliminary value",s11_c4_b:"Proposed contribution · eligibility and evidence to be validated.",s11_quote:"Each leadership role receives not only a function, but the memory needed to perform it.",s12_kicker:"12 · Financial structure",s12_title:"Base budget",s12_c1_t:"Reference base cost",s12_c2_t:"Funding requested",s12_c2_b:"Working hypothesis: 75% of the budget.",s12_c3_t:"Resources outside the fund",s12_c3_b:"Eligible and verifiable own resources, third-party funding and/or in-kind contributions.",s12_c4_t:"Principle",s12_c4_b:"Work with a conservative base scope. Expansion depends on new resources and partners.",s12_note:"Working figures. Eligibility, composition and evidence of contributions must be verified before submission.",s13_kicker:"13 · Collective mission",s13_title:"How do we structure the 25%?",s13_lead:"The co-financing does not need to be the responsibility of a single person or institution.",s13_c1_t:"Brazil",s13_c1_b:"Platform · laboratories · technology · production · communication · equipment · institutional articulation.",s13_c2_t:"Portugal",s13_c2_b:"Technical and artistic skills · equipment · spaces · partners · resources and local support.",s13_c3_t:"Germany",s13_c3_b:"Artistic co-creation · local structure · performance · co-production · own or third-party resources.",s13_c4_t:"Box office and own income",s13_c4_b:"The form explicitly cites box office and partner contributions as examples of own resources. They should be estimated and presented coherently and verifiably.",s13_quote:"The meeting should distribute responsibilities so that the €10,000 becomes a shared mission.",s14_kicker:"14 · Expected outcome",s14_title:"What must come out of this meeting?",s14_c1:"A decision on whether to proceed with the application.",s14_c2:"A validated minimum artistic scope.",s14_c3:"A list of the skills Brazil and Portugal can offer to German co-creation.",s14_c4:"A list of the skills and partners we need to seek in Germany.",s14_c5:"An initial distribution of responsibility for structuring the co-financing.",s14_c6:"Next responsible people, documents and deadlines.",s14_quote:"Submitting a consistent application is already a first indicator of success.",s15_kicker:"15 · Next movement",s15_title:"From the meeting to co-production",s15_lead:"Working meeting → proposal consolidation → review with interlocutors → formation of the German partnership → application.",s15_text:"The goal at this stage is not to close every question, but to leave with a structure clear enough to begin a genuine co-production negotiation.",link_call:"International Coproduction Fund · official page",link_portal:"Goethe Application Portal · application",link_guidelines:"Application Guidelines",link_form:"Blank Application Form 2026",open_link:"open ↗",s15_footer:"Working document · 31.08.2026"},
+de:{s01_kicker:"01 · Arbeitsdokument",s01_lead:"Labor für internationale Koproduktion",s01_text:"Vorläufiger Vorschlag zur Prüfung der Machbarkeit — International Coproduction Fund · Goethe-Institut",s01_date:"31. August 2026",s01_countries:"Brasilien · Portugal · Deutschland",s02_kicker:"02 · Ziel der Sitzung",s02_title:"Was müssen wir entscheiden?",s02_lead:"Prüfen, ob eine ausreichende künstlerische, technische, produktionelle und institutionelle Grundlage für eine Bewerbung vorhanden ist.",s02_c1_t:"Künstlerischer Ansatz",s02_c1_b:"Die performative Erfahrung definieren, die die Koproduktion leiten soll.",s02_c2_t:"Brasilien + Portugal",s02_c2_b:"Kompetenzen und Ressourcen identifizieren, die wir bereits einbringen können.",s02_c3_t:"Deutschland",s02_c3_b:"Festlegen, welche Bereiche für echte Koproduktion und Ko-Kreation offenbleiben.",s02_c4_t:"Machbarkeit",s02_c4_b:"Umfang, Zirkulation, Team, Ressourcen und Produktionsbedingungen.",s02_decision:"WEITERMACHEN · MIT BEDINGUNGEN WEITERMACHEN · NEU FORMULIEREN · NICHT WEITERMACHEN",s03_kicker:"03 · Das Antragsformular als Landkarte",s03_title:"Wie wird das Goethe-Institut den Antrag lesen?",s03_lead:"Der Antrag fragt nicht nur: „Was ist die Aufführung?“. Er prüft, ob eine reale, machbare und dokumentierbare internationale Koproduktion vorliegt.",s03_c1_t:"01 · Gemeinsame Kreation",s03_c1_b:"Die Idee muss im Dialog entwickelt werden, und die Koproduktionspartner müssen am künstlerischen Prozess beteiligt sein.",s03_c2_t:"02 · Koproduktionspartner",s03_c2_b:"Antragsteller, deutscher Koproduktionspartner und weitere Partner müssen klar benannt werden.",s03_c3_t:"03 · Realisierung",s03_c3_b:"Das Formular fragt nach künstlerischem Konzept, Arbeitsphasen, Orten, Proben, Aufführungen und Beteiligten.",s03_c4_t:"04 · Verantwortung",s03_c4_b:"Der Fonds kann bis zu 75 % abdecken. Der Rest muss durch Eigenmittel, Drittmittel und/oder Sachleistungen nachgewiesen werden.",s04_kicker:"04 · Was wir nachweisen müssen",s04_title:"Eine gute Idee allein reicht nicht.",s04_lead:"Die Partner müssen künstlerisch beteiligt sein, einen gemeinsamen kreativen Prozess planen und Verantwortung für die finanzielle und produktionelle Machbarkeit übernehmen.",s04_c1_t:"Kreation",s04_c1_b:"Wer schafft tatsächlich was?",s04_c2_t:"Koproduktion",s04_c2_b:"Welchen künstlerischen und produktionellen Beitrag leisten Brasilien, Portugal und Deutschland?",s04_c3_t:"Zirkulation",s04_c3_b:"Wo wird das neue Werk produziert, geprobt und aufgeführt?",s04_c4_t:"Verbindlichkeit",s04_c4_b:"Welche Ressourcen, Räume, Arbeitsleistungen, Geräte oder Geldbeträge kann jeder Partner formalisieren?",s04_quote:"Die Partnerschaft muss das Werk verändern — nicht nur seine Zirkulation ermöglichen.",s05_kicker:"05 · Das Formular, das wir ausfüllen müssen",s05_title:"Der Antrag in vier Blöcken.",s05_c1_t:"Projekt",s05_c1_b:"Titel der Produktion und des Projekts · Kurzbeschreibung mit ca. 150 Wörtern · deutsche Kurzbeschreibung · ausführliche Projektbeschreibung bis 1.500 Wörter · Ort, Zeitraum, Anzahl der Aufführungen und Dauer.",s05_c2_t:"Kunst und Produktion",s05_c2_b:"Künstlerische Disziplinen · drei Projektphasen · Orte und Termine · Profile der Koproduktionspartner · Liste der Beteiligten und Funktionen.",s05_c3_t:"Finanzen",s05_c3_b:"Honorare · Reisen · Produktion · weitere Kosten · Eigenmittel · Drittmittel · beim Goethe-Institut beantragter Betrag.",s05_c4_t:"Dokumente",s05_c4_b:"Bestätigung des lokalen Goethe-Instituts · Finanzplan · Reisekostenschätzungen · Bestätigungen der Koproduktionspartner · Unterstützungs- und Präsentationsschreiben.",s05_note:"Das Formular dient als Fahrplan für die Sitzung: Jede Entscheidung heute schließt eine Lücke im Antrag.",s06_kicker:"06 · Das Projekt",s06_title:"Was ist ONÇA LINCE?",s06_lead:"Eine internationale Plattform für gemeinsame Realisierung, die Kreation, Technologie, Forschung, Bildung und Produktion miteinander verbindet.",s06_c1_t:"Masterprojekt",s06_c1_b:"Ein Feld für die Realisierung von Werken, Performances, Erfahrungen und Produktionsprozessen.",s06_c2_t:"Förder- und Entwicklungsbereich",s06_c2_b:"Forschung, Bildung, Labore, Publikationen, technologische Entwicklung und institutionelle Vernetzung.",s06_quote:"Realisierung erzeugt Wissen.<br>Wissen erweitert die Fähigkeit zu realisieren.",s07_kicker:"07 · Künstlerischer Ansatz",s07_title:"Mehrkanal-Konzert + Videokunst",s07_lead:"Ein Konzert zeitgenössischer Musik, entwickelt als internationale Koproduktion, mit räumlichem Klang, Bewegtbild und Bühnentechnologien.",tag_music:"Zeitgenössische Musik",tag_sound:"Mehrkanal-Klang",tag_video:"Videokunst",tag_3d:"3D-Animation",tag_electronics:"Kreative Elektronik",tag_stage:"Bühnentechnologien",s07_quote:"Musik → Raum → Bild → Körper → Wahrnehmung",s08_kicker:"08 · Bereits artikulierter Kern",s08_title:"Brasilien + Portugal",s08_caio_role:"Kreation und Executive Production · Multimedia-Künstler",s08_caio_desc:"3D-Animation, kreative Elektronik, Management, Grafik und Design des Mehrkanalsystems.",s08_pedro_role:"Technische Leitung",s08_pedro_desc:"Planung, technische Koordination, Filmaufnahmen, Equipment und Mehrkanalbetrieb.",s08_andre_role:"Komposition und musikalische Kuration",s08_andre_desc:"Komposition, Repertoire, musikalisches Denken und Austausch mit Musiker:innen und Kreativen.",s08_question:"Was sollten wir offenlassen, damit die deutschen Partner als echte Ko-Kreator:innen einsteigen können?",s09_kicker:"09 · Vorläufiger Umfang und Dimensionierung",s09_title:"Arbeitshypothese",s09_lead:"Ein 75-minütiges Konzert mit zeitgenössischer Musik, Mehrkanal-Räumlichkeit und Videokunst, international entwickelt und für Aufführungen in Brasilien, Portugal und Deutschland konzipiert.",s09_c1_t:"Wir müssen entscheiden",s09_c1_b:"Musikalische Besetzung · Instrumentierung · Repertoire · Proben · Mehrkanalkonfiguration.",s09_c2_t:"Produktion",s09_c2_b:"Projektion/LED · Licht · Equipment · lokale und reisende Teams · Prototyping.",s09_c3_t:"Basis-Zirkulation",s09_c3_b:"Mindestens eine Aufführung in jedem Land als Kernmodell.",s09_c4_t:"Erweiterung",s09_c4_b:"Weitere Aufführungen sind von zusätzlichen Ressourcen und Partnern abhängig.",s10_kicker:"10 · Übergreifendes Konzept",s10_title:"RE PARE NATURE<br>+ Psychische Gesundheit",s10_lead:"Zwei Untersuchungsfelder durchziehen die Kreation, ohne das Konzert in eine thematische Illustration zu verwandeln.",s10_c1_b:"„Repair“ als Beobachten und als Wiederherstellen von Beziehungen zwischen Körper, Technologie, Territorium, Umwelt und lebenden Systemen.",s10_c2_t:"Psychische Gesundheit",s10_c2_b:"Wahrnehmung, Erinnerung, Aufmerksamkeit, Zugehörigkeit, Fürsorge und sinnliche Erfahrung — aus künstlerischer, kultureller und sozialer Perspektive.",s11_kicker:"11 · Technologischer Eigenbeitrag · Fab Lab Acousmonium",s11_title:"ONÇA LINCE Management-Plattform",s11_lead:"Digitale Infrastruktur zur Organisation von Personen, Dokumenten, Entscheidungen und der Erinnerung der internationalen Koproduktion.",s11_c1_t:"Leitungsbereiche",s11_c1_b:"Executive Production · Produktion · Kommunikation · Kunst · Klang · Technik · International Office.",s11_c2_t:"Dokumentation",s11_c2_b:"Verlauf von Beteiligung, Sitzungen, Vereinbarungen, Entscheidungen, Dokumenten und Ergebnissen.",s11_c3_t:"Management",s11_c3_b:"Aktueller Stand, offene Punkte, Dokumente, Entscheidungen und Begleitung der Bereiche.",s11_c4_t:"Vorläufiger Wert",s11_c4_b:"Vorgeschlagener Eigenbeitrag · Förderfähigkeit und Nachweis sind zu prüfen.",s11_quote:"Jede Leitungsfunktion erhält nicht nur eine Aufgabe, sondern auch das Gedächtnis, das sie zur Ausübung braucht.",s12_kicker:"12 · Finanzstruktur",s12_title:"Basisbudget",s12_c1_t:"Referenzkosten",s12_c2_t:"Beantragte Förderung",s12_c2_b:"Arbeitshypothese: 75 % des Budgets.",s12_c3_t:"Mittel außerhalb des Fonds",s12_c3_b:"Förderfähige und nachweisbare Eigenmittel, Drittmittel und/oder Sachleistungen.",s12_c4_t:"Prinzip",s12_c4_b:"Mit einem konservativen Basisscope arbeiten. Erweiterungen hängen von weiteren Mitteln und Partnern ab.",s12_note:"Arbeitswerte. Förderfähigkeit, Zusammensetzung und Nachweis der Eigenbeiträge müssen vor der Antragstellung geprüft werden.",s13_kicker:"13 · Gemeinsame Aufgabe",s13_title:"Wie strukturieren wir die 25 %?",s13_lead:"Die Kofinanzierung muss nicht von einer einzigen Person oder Institution getragen werden.",s13_c1_t:"Brasilien",s13_c1_b:"Plattform · Labore · Technologie · Produktion · Kommunikation · Equipment · institutionelle Vernetzung.",s13_c2_t:"Portugal",s13_c2_b:"Technische und künstlerische Kompetenzen · Equipment · Räume · Partner · Mittel und lokale Unterstützung.",s13_c3_t:"Deutschland",s13_c3_b:"Künstlerische Ko-Kreation · lokale Struktur · Aufführung · Koproduktion · Eigen- oder Drittmittel.",s13_c4_t:"Ticketverkauf und Eigenmittel",s13_c4_b:"Das Formular nennt Eintrittseinnahmen und Beiträge von Partnern ausdrücklich als Beispiele für Eigenmittel. Sie sollten plausibel und nachweisbar geschätzt und dargestellt werden.",s13_quote:"Die Sitzung soll Verantwortlichkeiten verteilen, damit die 10.000 € zu einer gemeinsamen Aufgabe werden.",s14_kicker:"14 · Erwartetes Ergebnis",s14_title:"Was muss aus dieser Sitzung hervorgehen?",s14_c1:"Entscheidung darüber, ob die Bewerbung weiterverfolgt wird.",s14_c2:"Validierter künstlerischer Mindestumfang.",s14_c3:"Liste der Kompetenzen, die Brasilien und Portugal in die deutsche Ko-Kreation einbringen können.",s14_c4:"Liste der Kompetenzen und Partner, die wir in Deutschland suchen müssen.",s14_c5:"Erste Verteilung der Verantwortung für die Strukturierung der Kofinanzierung.",s14_c6:"Nächste Verantwortliche, Dokumente und Fristen.",s14_quote:"Die Einreichung eines konsistenten Antrags ist bereits ein erster Erfolgsindikator.",s15_kicker:"15 · Nächster Schritt",s15_title:"Von der Sitzung zur Koproduktion",s15_lead:"Arbeitssitzung → Konsolidierung des Vorschlags → Abstimmung mit Gesprächspartnern → Aufbau der deutschen Partnerschaft → Antrag.",s15_text:"Ziel dieser Phase ist nicht, alle Fragen endgültig zu beantworten, sondern mit einer ausreichend klaren Struktur in eine echte Koproduktionsverhandlung zu gehen.",link_call:"International Coproduction Fund · offizielle Seite",link_portal:"Goethe Application Portal · Antrag",link_guidelines:"Application Guidelines · Richtlinien",link_form:"Blank Application Form 2026 · Musterformular",open_link:"öffnen ↗",s15_footer:"Arbeitsdokument · 31.08.2026"}
+};
+Object.assign(translations.pt,{
+document_title:"ONÇA LINCE · Coprodução Internacional",
+language_selector:"Seletor de idiomas",
+s03_kicker:"03 · A ficha de inscrição como mapa",
+s03_title:"Como o formulário lê o projeto",
+s03_lead:"Quatro conjuntos de perguntas transformam a ficha oficial em pauta estratégica para a reunião.",
+s03_c1_t:"01 · Criação conjunta",
+s03_c1_b:"A ideia foi desenvolvida em diálogo entre os coprodutores?<br>Todos participam artisticamente da criação?",
+s03_c2_t:"02 · Parceiros de coprodução",
+s03_c2_b:"Quem será o proponente?<br>Quem será o coprodutor alemão?<br>Quem serão os demais coprodutores?",
+s03_c3_t:"03 · Realização",
+s03_c3_b:"Onde a obra será pesquisada, produzida, ensaiada e apresentada?<br>Qual é o cronograma?<br>Quem participa?",
+s03_c4_t:"04 · Responsabilidade financeira",
+s03_c4_b:"Como serão distribuídos os custos?<br>Quais recursos próprios, recursos de terceiros e contribuições em espécie podem ser comprovados?",
+docs_kicker:"15 · Documentação de referência",
+docs_title:"Documentos oficiais da candidatura",
+docs_lead:"Arquivos locais para consulta durante a preparação da candidatura.",
+official_badge:"Documento oficial",
+docs_guidelines_title:"Application Guidelines",
+docs_guidelines_desc:"Diretrizes gerais do International Coproduction Fund: elegibilidade, procedimento, orçamento, documentos, viagens, cartas de coprodução e prestação final.",
+docs_form_title:"Blank Application Form",
+docs_form_desc:"Ficha-modelo da candidatura. Mostra todos os campos que deverão ser preenchidos: elegibilidade, coprodutores, descrição, disciplinas, cronograma, apresentações, participantes e orçamento.",
+docs_project_title:"Project Description Guideline",
+docs_project_desc:"Roteiro específico para escrever a descrição artística do projeto, incluindo conceito, cooperação internacional, metodologia intercultural, equipe, relevância e impacto.",
+docs_finance_title:"Finance Plan Template",
+docs_finance_desc:"Planilha para detalhar despesas, receitas, contribuições em espécie, fontes de financiamento e valor solicitado em euros.",
+open_document:"Abrir documento ↗",
+open_file:"Abrir arquivo ↗",
+docs_source_note:"As informações apresentadas nesta análise foram organizadas a partir dos documentos oficiais do International Coproduction Fund disponibilizados nesta pasta. Em caso de divergência, prevalecem os documentos e a página oficial do Goethe-Institut.",
+elig_kicker:"16 · Exigências reais do IKF",
+elig_title:"Elegibilidade e criação conjunta",
+elig_lead:"A candidatura precisa demonstrar uma coprodução performativa nova, colaborativa e efetivamente internacional.",
+elig_c1_t:"Foco performativo",
+elig_c1_b:"Música, teatro, dança e/ou performance. Artes visuais podem integrar a produção, mas não substituem seu elemento performativo.",
+elig_c2_t:"Proponente elegível",
+elig_c2_b:"O proponente deve estar fora da Alemanha, Áustria e Suíça. Para pessoa física, os documentos exigem residência e atuação há pelo menos três anos no país indicado e inserção comprovada na cena local.",
+elig_c3_t:"Parceiro alemão",
+elig_c3_b:"A candidatura deve incluir coprodução com parceiro sediado na Alemanha e uma criação nova desenvolvida em diálogo.",
+elig_c4_t:"Responsabilidade artística",
+elig_c4_b:"Todos os coprodutores precisam participar artisticamente da criação e compartilhar responsabilidade pela viabilidade do projeto.",
+elig_c5_t:"Apresentações",
+elig_c5_b:"Pelo menos uma apresentação deve ocorrer fora da Alemanha. Uma apresentação na Alemanha é opcional. Projetos que sejam apenas turnê não são elegíveis.",
+elig_c6_t:"Idioma e contato prévio",
+elig_c6_b:"A aplicação é apresentada em inglês, com resumo adicional em alemão. O contato prévio com o Goethe-Institut local é obrigatório e deve ser comprovado.",
+elig_warning:"Projetos já iniciados no momento da candidatura são inelegíveis. Não assinar contratos nem comprar voos antes da aprovação, salvo autorização formal de “early start of measure”.",
+pack_kicker:"17 · Financiamento e anexos",
+pack_title:"O dossiê precisa ser verificável",
+pack_lead:"Valores, parceiros, viagens, participantes e compromissos devem aparecer de forma coerente no formulário e nos anexos.",
+pack_c1_t:"Faixa de financiamento",
+pack_c1_b:"Pedido entre €15.000 e €30.000. O Goethe pode financiar no máximo 75% do custo total; os demais custos podem combinar recursos próprios, recursos de terceiros e/ou aportes em espécie.",
+pack_c2_t:"Materiais e perfis",
+pack_c2_b:"Máximo de 12 links de áudio/vídeo, perfis dos coprodutores e lista de participantes com funções e países de residência ou atuação.",
+pack_c3_t:"Plano financeiro",
+pack_c3_b:"Plano financeiro detalhado em euros, com custos, fontes, status dos recursos e duas cotações para as viagens previstas.",
+pack_c4_t:"Cartas dos coprodutores",
+pack_c4_b:"Cartas de confirmação de todos os coprodutores, explicitando papéis, contribuições, recursos e envolvimento artístico.",
+pack_c5_t:"Outras confirmações",
+pack_c5_b:"Cartas de espaços, festivais, apoiadores ou financiadores. Quando o compromisso ainda não for definitivo, os documentos admitem carta de intenção.",
+pack_c6_t:"Documentação final",
+pack_c6_b:"Após o projeto, deve ser entregue documentação audiovisual de aproximadamente cinco minutos, concebida como registro do processo e não como trailer.",
+pd_kicker:"18 · Project Description",
+pd_title:"Estrutura da descrição artística",
+pd_lead:"A guideline organiza a descrição do projeto em três campos complementares.",
+pd_art_title:"Artistic Concept",
+pd_art_1:"origem da ideia;",
+pd_art_2:"pergunta motivadora;",
+pd_art_3:"por que a cooperação internacional é artisticamente necessária;",
+pd_art_4:"metodologia do processo intercultural;",
+pd_art_5:"linguagens performativas;",
+pd_art_6:"valor artístico;",
+pd_art_7:"objetivos e atividades.",
+pd_team_title:"Team",
+pd_team_1:"como surgiu a colaboração;",
+pd_team_2:"quem são os coprodutores;",
+pd_team_3:"função e contribuição de cada um;",
+pd_team_4:"demais participantes;",
+pd_team_5:"experiências anteriores de trabalho intercultural.",
+pd_impact_title:"Relevance & Impact",
+pd_impact_1:"relevância artística e social;",
+pd_impact_2:"impacto na cena artística local;",
+pd_impact_3:"intercâmbio cultural;",
+pd_impact_4:"valor agregado para cada parceiro.",
+online_kicker:"19 · Referências complementares",
+online_title:"Recursos online",
+online_lead:"Consulte a página oficial para informações atualizadas e use o portal para preparar e enviar a aplicação.",
+open_online:"Abrir ↗",
+s15_kicker:"20 · Próximo movimento"
+});
+Object.assign(translations.en,{
+document_title:"ONÇA LINCE · International Co-Production",
+language_selector:"Language selector",
+s03_kicker:"03 · The application form as a map",
+s03_title:"How the form reads the project",
+s03_lead:"Four sets of questions turn the official form into a strategic agenda for the meeting.",
+s03_c1_t:"01 · Joint creation",
+s03_c1_b:"Was the project idea developed through dialogue among the co-producers?<br>Are all co-producers artistically involved?",
+s03_c2_t:"02 · Co-production partners",
+s03_c2_b:"Who will be the applicant?<br>Who will be the German co-producer?<br>Who will be the other co-production partners?",
+s03_c3_t:"03 · Realisation",
+s03_c3_b:"Where will the work be researched, produced, rehearsed and presented?<br>What is the schedule?<br>Who participates?",
+s03_c4_t:"04 · Financial responsibility",
+s03_c4_b:"How will costs be distributed?<br>Which own resources, third-party funds and in-kind contributions can be documented?",
+docs_kicker:"15 · Reference documents",
+docs_title:"Official Application Documents",
+docs_lead:"Local files for consultation while preparing the application.",
+official_badge:"Official document",
+docs_guidelines_title:"Application Guidelines",
+docs_guidelines_desc:"General International Coproduction Fund guidelines covering eligibility, application procedure, budget, documents, travel estimates, co-production letters and final documentation.",
+docs_form_title:"Blank Application Form",
+docs_form_desc:"Blank application form showing all required fields: eligibility, co-producers, project description, disciplines, schedule, performances, participants and budget.",
+docs_project_title:"Project Description Guideline",
+docs_project_desc:"Specific guideline for writing the project description, covering artistic concept, international cooperation, intercultural methodology, team, relevance and impact.",
+docs_finance_title:"Finance Plan Template",
+docs_finance_desc:"Spreadsheet for detailing expenses, income, in-kind contributions, funding sources and the amount requested in euros.",
+open_document:"Open document ↗",
+open_file:"Open file ↗",
+docs_source_note:"The information presented in this analysis has been organised from the official International Coproduction Fund documents available in this folder. In case of discrepancy, the official documents and the Goethe-Institut website prevail.",
+elig_kicker:"16 · Actual IKF requirements",
+elig_title:"Eligibility and joint creation",
+elig_lead:"The application must demonstrate a new, collaborative and genuinely international performative co-production.",
+elig_c1_t:"Performative focus",
+elig_c1_b:"Music, theatre, dance and/or performance. Visual arts may be part of the production, but do not replace its performative element.",
+elig_c2_t:"Eligible applicant",
+elig_c2_b:"The applicant must be based outside Germany, Austria and Switzerland. For individuals, the documents require at least three years of living and working in the stated country and an established position in the local scene.",
+elig_c3_t:"German partner",
+elig_c3_b:"The application must include co-production with a partner based in Germany and a new creation developed through dialogue.",
+elig_c4_t:"Artistic responsibility",
+elig_c4_b:"All co-producers must be artistically involved in the creation and share responsibility for the project's feasibility.",
+elig_c5_t:"Performances",
+elig_c5_b:"At least one performance must take place outside Germany. A performance in Germany is optional. Projects that are only tours are not eligible.",
+elig_c6_t:"Language and prior contact",
+elig_c6_b:"The application is submitted in English, with an additional summary in German. Prior contact with the local Goethe-Institut is mandatory and must be documented.",
+elig_warning:"Projects that have already begun at the time of application are ineligible. Do not sign contracts or purchase flights before approval unless formal permission for an “early start of measure” has been granted.",
+pack_kicker:"17 · Funding and attachments",
+pack_title:"The dossier must be verifiable",
+pack_lead:"Figures, partners, travel, participants and commitments must appear coherently in the form and its attachments.",
+pack_c1_t:"Funding range",
+pack_c1_b:"Request between €15,000 and €30,000. Goethe may fund no more than 75% of the total cost; the remaining costs may combine own resources, third-party funds and/or in-kind contributions.",
+pack_c2_t:"Materials and profiles",
+pack_c2_b:"A maximum of 12 audio/video links, profiles of the co-producers and a participant list with functions and countries of residence or work.",
+pack_c3_t:"Financial plan",
+pack_c3_b:"A detailed financial plan in euros, including costs, sources, funding status and two quotations for the planned travel.",
+pack_c4_t:"Co-producer letters",
+pack_c4_b:"Confirmation letters from all co-producers, specifying roles, contributions, resources and artistic involvement.",
+pack_c5_t:"Other confirmations",
+pack_c5_b:"Letters from venues, festivals, supporters or funders. Where a commitment is not yet final, the documents allow a letter of intent.",
+pack_c6_t:"Final documentation",
+pack_c6_b:"After the project, approximately five minutes of audiovisual documentation must be delivered as a record of the process, not as a trailer.",
+pd_kicker:"18 · Project Description",
+pd_title:"Structure of the artistic description",
+pd_lead:"The guideline organises the project description into three complementary fields.",
+pd_art_title:"Artistic Concept",
+pd_art_1:"origin of the idea;",
+pd_art_2:"motivating question;",
+pd_art_3:"why international cooperation is artistically necessary;",
+pd_art_4:"methodology of the intercultural process;",
+pd_art_5:"performative languages;",
+pd_art_6:"artistic value;",
+pd_art_7:"objectives and activities.",
+pd_team_title:"Team",
+pd_team_1:"how the collaboration began;",
+pd_team_2:"who the co-producers are;",
+pd_team_3:"each partner's role and contribution;",
+pd_team_4:"other participants;",
+pd_team_5:"previous experience of intercultural work.",
+pd_impact_title:"Relevance & Impact",
+pd_impact_1:"artistic and social relevance;",
+pd_impact_2:"impact on the local artistic scene;",
+pd_impact_3:"cultural exchange;",
+pd_impact_4:"added value for each partner.",
+online_kicker:"19 · Complementary references",
+online_title:"Online resources",
+online_lead:"Consult the official page for current information and use the portal to prepare and submit the application.",
+open_online:"Open ↗",
+s15_kicker:"20 · Next movement"
+});
+Object.assign(translations.de,{
+document_title:"ONÇA LINCE · Internationale Koproduktion",
+language_selector:"Sprachauswahl",
+s03_kicker:"03 · Das Antragsformular als Landkarte",
+s03_title:"Wie das Formular das Projekt liest",
+s03_lead:"Vier Frageblöcke übersetzen das offizielle Formular in eine strategische Agenda für die Sitzung.",
+s03_c1_t:"01 · Gemeinsame Kreation",
+s03_c1_b:"Wurde die Projektidee im Dialog zwischen den Koproduktionspartnern entwickelt?<br>Sind alle Partner künstlerisch beteiligt?",
+s03_c2_t:"02 · Koproduktionspartner",
+s03_c2_b:"Wer ist Antragsteller?<br>Wer ist der deutsche Koproduktionspartner?<br>Wer sind die weiteren Koproduktionspartner?",
+s03_c3_t:"03 · Realisierung",
+s03_c3_b:"Wo wird das Werk erforscht, produziert, geprobt und aufgeführt?<br>Wie sieht der Zeitplan aus?<br>Wer ist beteiligt?",
+s03_c4_t:"04 · Finanzielle Verantwortung",
+s03_c4_b:"Wie werden die Kosten verteilt?<br>Welche Eigenmittel, Drittmittel und Sachleistungen können nachgewiesen werden?",
+docs_kicker:"15 · Referenzdokumente",
+docs_title:"Offizielle Bewerbungsunterlagen",
+docs_lead:"Lokale Dateien zur Einsicht während der Vorbereitung des Antrags.",
+official_badge:"Offizielles Dokument",
+docs_guidelines_title:"Application Guidelines",
+docs_guidelines_desc:"Allgemeine Richtlinien des Internationalen Koproduktionsfonds zu Förderfähigkeit, Antrag, Finanzplan, Reisedokumentation, Koproduktionsbestätigungen und Abschlussdokumentation.",
+docs_form_title:"Blank Application Form",
+docs_form_desc:"Musterformular mit allen erforderlichen Feldern: Förderfähigkeit, Koproduktionspartner, Projektbeschreibung, Disziplinen, Zeitplan, Aufführungen, Beteiligte und Finanzplan.",
+docs_project_title:"Project Description Guideline",
+docs_project_desc:"Leitfaden für die Projektbeschreibung mit künstlerischem Konzept, internationaler Zusammenarbeit, interkultureller Methodik, Team, Relevanz und Wirkung.",
+docs_finance_title:"Finance Plan Template",
+docs_finance_desc:"Tabelle zur Darstellung von Ausgaben, Einnahmen, Sachleistungen, Finanzierungsquellen und beantragter Summe in Euro.",
+open_document:"Dokument öffnen ↗",
+open_file:"Datei öffnen ↗",
+docs_source_note:"Die Informationen in dieser Analyse wurden auf Grundlage der in diesem Ordner verfügbaren offiziellen Dokumente des Internationalen Koproduktionsfonds zusammengestellt. Bei Abweichungen sind die offiziellen Unterlagen und die Website des Goethe-Instituts maßgeblich.",
+elig_kicker:"16 · Tatsächliche IKF-Anforderungen",
+elig_title:"Förderfähigkeit und gemeinsame Kreation",
+elig_lead:"Der Antrag muss eine neue, kollaborative und tatsächlich internationale performative Koproduktion nachweisen.",
+elig_c1_t:"Performative Ausrichtung",
+elig_c1_b:"Musik, Theater, Tanz und/oder Performance. Bildende Kunst kann Teil der Produktion sein, ersetzt aber nicht ihr performatives Element.",
+elig_c2_t:"Förderfähiger Antragsteller",
+elig_c2_b:"Der Antragsteller muss außerhalb Deutschlands, Österreichs und der Schweiz ansässig sein. Bei Einzelpersonen verlangen die Unterlagen mindestens drei Jahre Wohn- und Arbeitstätigkeit im angegebenen Land sowie eine feste Verankerung in der lokalen Szene.",
+elig_c3_t:"Deutscher Partner",
+elig_c3_b:"Der Antrag muss eine Koproduktion mit einem in Deutschland ansässigen Partner und eine neue, im Dialog entwickelte Kreation umfassen.",
+elig_c4_t:"Künstlerische Verantwortung",
+elig_c4_b:"Alle Koproduktionspartner müssen künstlerisch an der Kreation beteiligt sein und gemeinsam Verantwortung für die Machbarkeit des Projekts tragen.",
+elig_c5_t:"Aufführungen",
+elig_c5_b:"Mindestens eine Aufführung muss außerhalb Deutschlands stattfinden. Eine Aufführung in Deutschland ist optional. Reine Tourneeprojekte sind nicht förderfähig.",
+elig_c6_t:"Sprache und vorheriger Kontakt",
+elig_c6_b:"Der Antrag wird auf Englisch eingereicht und enthält zusätzlich eine Zusammenfassung auf Deutsch. Der vorherige Kontakt mit dem lokalen Goethe-Institut ist verpflichtend und muss nachgewiesen werden.",
+elig_warning:"Projekte, die zum Zeitpunkt der Antragstellung bereits begonnen haben, sind nicht förderfähig. Vor der Bewilligung dürfen keine Verträge unterschrieben oder Flüge gekauft werden, außer es liegt eine formelle Genehmigung zum „vorzeitigen Maßnahmenbeginn“ vor.",
+pack_kicker:"17 · Finanzierung und Anlagen",
+pack_title:"Das Dossier muss überprüfbar sein",
+pack_lead:"Zahlen, Partner, Reisen, Beteiligte und Verpflichtungen müssen im Formular und in den Anlagen schlüssig dargestellt werden.",
+pack_c1_t:"Förderspanne",
+pack_c1_b:"Beantragte Summe zwischen 15.000 € und 30.000 €. Das Goethe-Institut kann höchstens 75 % der Gesamtkosten finanzieren; die übrigen Kosten können aus Eigenmitteln, Drittmitteln und/oder Sachleistungen bestehen.",
+pack_c2_t:"Materialien und Profile",
+pack_c2_b:"Maximal 12 Audio-/Video-Links, Profile der Koproduktionspartner und eine Liste der Beteiligten mit Funktionen und Wohn- oder Arbeitsländern.",
+pack_c3_t:"Finanzplan",
+pack_c3_b:"Detaillierter Finanzplan in Euro mit Kosten, Quellen, Finanzierungsstatus und zwei Angeboten für die vorgesehenen Reisen.",
+pack_c4_t:"Schreiben der Koproduktionspartner",
+pack_c4_b:"Bestätigungsschreiben aller Koproduktionspartner mit Rollen, Beiträgen, Ressourcen und künstlerischer Beteiligung.",
+pack_c5_t:"Weitere Bestätigungen",
+pack_c5_b:"Schreiben von Spielstätten, Festivals, Unterstützern oder Förderern. Ist eine Zusage noch nicht endgültig, lassen die Unterlagen eine Absichtserklärung zu.",
+pack_c6_t:"Abschlussdokumentation",
+pack_c6_b:"Nach dem Projekt ist eine etwa fünfminütige audiovisuelle Dokumentation als Prozessdokumentation und nicht als Trailer einzureichen.",
+pd_kicker:"18 · Project Description",
+pd_title:"Struktur der künstlerischen Beschreibung",
+pd_lead:"Der Leitfaden gliedert die Projektbeschreibung in drei komplementäre Bereiche.",
+pd_art_title:"Künstlerisches Konzept",
+pd_art_1:"Ursprung der Idee;",
+pd_art_2:"motivierende Fragestellung;",
+pd_art_3:"warum die internationale Zusammenarbeit künstlerisch notwendig ist;",
+pd_art_4:"Methodik des interkulturellen Prozesses;",
+pd_art_5:"performative Ausdrucksformen;",
+pd_art_6:"künstlerischer Wert;",
+pd_art_7:"Ziele und Aktivitäten.",
+pd_team_title:"Team",
+pd_team_1:"wie die Zusammenarbeit entstand;",
+pd_team_2:"wer die Koproduktionspartner sind;",
+pd_team_3:"Rolle und Beitrag jedes Partners;",
+pd_team_4:"weitere Beteiligte;",
+pd_team_5:"bisherige Erfahrungen mit interkultureller Arbeit.",
+pd_impact_title:"Relevanz & Wirkung",
+pd_impact_1:"künstlerische und gesellschaftliche Relevanz;",
+pd_impact_2:"Wirkung auf die lokale Kunstszene;",
+pd_impact_3:"kultureller Austausch;",
+pd_impact_4:"Mehrwert für jeden Partner.",
+online_kicker:"19 · Ergänzende Referenzen",
+online_title:"Online-Ressourcen",
+online_lead:"Aktuelle Informationen finden Sie auf der offiziellen Seite; das Portal dient zur Vorbereitung und Einreichung des Antrags.",
+open_online:"Öffnen ↗",
+s15_kicker:"20 · Nächster Schritt"
+});
+function setLanguage(lang){
+  lang=translations[lang]?lang:"pt";
+  const dict=translations[lang];
+  document.documentElement.lang=lang==="pt"?"pt-BR":lang;
+  document.title=dict.document_title||document.title;
+  document.querySelectorAll("[data-i18n]").forEach(el=>{
+    const key=el.dataset.i18n;
+    if(dict[key]!==undefined)el.innerHTML=dict[key];
+  });
+  document.querySelectorAll("[data-i18n-aria-label]").forEach(el=>{
+    const key=el.dataset.i18nAriaLabel;
+    if(dict[key]!==undefined)el.setAttribute("aria-label",dict[key]);
+  });
+  document.querySelectorAll(".lang-switcher button").forEach(btn=>{
+    const isActive=btn.dataset.lang===lang;
+    btn.classList.toggle("active",isActive);
+    btn.setAttribute("aria-pressed",String(isActive));
+  });
+  try{localStorage.setItem("oncalince_lang",lang)}catch(e){}
+}
+document.querySelectorAll(".lang-switcher button").forEach(btn=>btn.addEventListener("click",()=>setLanguage(btn.dataset.lang)));
+document.addEventListener("keydown",event=>{
+  const navigationKeys=["ArrowDown","ArrowRight","ArrowUp","ArrowLeft"];
+  if(!navigationKeys.includes(event.key))return;
+  if(event.target instanceof HTMLInputElement||event.target instanceof HTMLTextAreaElement||event.target instanceof HTMLSelectElement)return;
+  const slides=[...document.querySelectorAll(".slide")];
+  const viewportMarker=window.innerHeight*.5;
+  const visibleIndex=slides.findIndex(slide=>{
+    const rect=slide.getBoundingClientRect();
+    return rect.top<=viewportMarker&&rect.bottom>viewportMarker;
+  });
+  const current=visibleIndex>=0?visibleIndex:slides.reduce((nearest,slide,index)=>{
+    const distance=Math.abs(slide.getBoundingClientRect().top);
+    return distance<nearest.distance?{index,distance}:nearest;
+  },{index:0,distance:Infinity}).index;
+  const forward=event.key==="ArrowDown"||event.key==="ArrowRight";
+  const direction=forward?1:-1;
+  const currentRect=slides[current].getBoundingClientRect();
+  event.preventDefault();
+  if(forward&&currentRect.bottom>window.innerHeight+16){
+    window.scrollBy({top:Math.min(window.innerHeight*.75,currentRect.bottom-window.innerHeight),behavior:"smooth"});
+    return;
+  }
+  if(!forward&&currentRect.top<-16){
+    window.scrollBy({top:-Math.min(window.innerHeight*.75,-currentRect.top),behavior:"smooth"});
+    return;
+  }
+  slides[Math.max(0,Math.min(current+direction,slides.length-1))]?.scrollIntoView({behavior:"smooth"});
+});
+let initialLang="pt";try{initialLang=localStorage.getItem("oncalince_lang")||"pt"}catch(e){}setLanguage(initialLang);
+</script>
+</body>
+</html>
