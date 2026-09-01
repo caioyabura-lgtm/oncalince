@@ -1,0 +1,2085 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Berlin Node â€” Repare Nature</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    :root{
+      --bg:#080b12;
+      --bg2:#0d1321;
+      --panel:rgba(18,25,42,.74);
+      --panel2:rgba(22,31,52,.9);
+      --line:rgba(255,255,255,.1);
+
+      --text:#f5f7ff;
+      --muted:#aab7d0;
+      --soft:#71809f;
+
+      --lime:#c6ff3d;
+      --cyan:#32ddff;
+      --blue:#5574ff;
+      --violet:#8f66ff;
+      --pink:#ff4fc8;
+      --orange:#ff9d42;
+      --yellow:#ffe45c;
+      --green:#42ef9d;
+
+      --radius-xl:30px;
+      --radius-lg:22px;
+      --radius-md:16px;
+
+      --shadow:0 24px 80px rgba(0,0,0,.35);
+      --max:1380px;
+    }
+
+    *{
+      box-sizing:border-box;
+      margin:0;
+      padding:0;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:"Inter",sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(circle at 8% 10%, rgba(50,221,255,.15), transparent 28%),
+        radial-gradient(circle at 90% 12%, rgba(255,79,200,.14), transparent 26%),
+        radial-gradient(circle at 68% 72%, rgba(198,255,61,.09), transparent 28%),
+        linear-gradient(180deg,#070910 0%,#0a0e18 50%,#101522 100%);
+      min-height:100vh;
+      overflow-x:hidden;
+    }
+
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      z-index:-3;
+      pointer-events:none;
+      background-image:
+        linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),
+        linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+      background-size:48px 48px;
+      mask-image:radial-gradient(circle at center,#000 25%,transparent 90%);
+    }
+
+    .container{
+      width:min(var(--max),calc(100% - 40px));
+      margin:auto;
+    }
+
+    .blob{
+      position:fixed;
+      z-index:-2;
+      border-radius:50%;
+      filter:blur(90px);
+      opacity:.18;
+      pointer-events:none;
+    }
+
+    .blob.a{
+      width:440px;
+      height:440px;
+      background:var(--cyan);
+      left:-160px;
+      top:12%;
+    }
+
+    .blob.b{
+      width:420px;
+      height:420px;
+      background:var(--pink);
+      right:-160px;
+      top:42%;
+    }
+
+    .blob.c{
+      width:360px;
+      height:360px;
+      background:var(--lime);
+      left:30%;
+      bottom:-180px;
+    }
+
+    /* HEADER */
+
+    .topbar{
+      position:sticky;
+      top:0;
+      z-index:100;
+      backdrop-filter:blur(18px);
+      background:rgba(7,9,16,.78);
+      border-bottom:1px solid rgba(255,255,255,.07);
+    }
+
+    .topbar-inner{
+      min-height:76px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:24px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:13px;
+      color:var(--text);
+      text-decoration:none;
+    }
+
+    .brand-icon{
+      width:44px;
+      height:44px;
+      border-radius:15px;
+      display:grid;
+      place-items:center;
+      background:linear-gradient(135deg,rgba(198,255,61,.18),rgba(50,221,255,.18));
+      border:1px solid rgba(255,255,255,.12);
+    }
+
+    .brand strong{
+      display:block;
+      font-family:"Space Grotesk",sans-serif;
+      letter-spacing:.03em;
+    }
+
+    .brand small{
+      display:block;
+      color:var(--soft);
+      margin-top:2px;
+    }
+
+    nav{
+      display:flex;
+      gap:5px;
+      flex-wrap:wrap;
+    }
+
+    nav a{
+      color:var(--muted);
+      text-decoration:none;
+      padding:10px 13px;
+      border-radius:999px;
+      font-size:.88rem;
+      transition:.2s ease;
+    }
+
+    nav a:hover{
+      background:rgba(255,255,255,.06);
+      color:white;
+    }
+
+    /* COMMON */
+
+    section{
+      padding:48px 0;
+    }
+
+    .glass{
+      background:var(--panel);
+      border:1px solid var(--line);
+      backdrop-filter:blur(20px);
+      box-shadow:var(--shadow);
+    }
+
+    .eyebrow{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      color:var(--lime);
+      font-size:.78rem;
+      font-weight:700;
+      text-transform:uppercase;
+      letter-spacing:.1em;
+      border:1px solid rgba(255,255,255,.1);
+      padding:9px 13px;
+      border-radius:999px;
+      background:rgba(255,255,255,.04);
+    }
+
+    .section-kicker{
+      color:var(--cyan);
+      text-transform:uppercase;
+      letter-spacing:.1em;
+      font-size:.78rem;
+      font-weight:700;
+      margin-bottom:9px;
+    }
+
+    .section-title{
+      font-family:"Space Grotesk",sans-serif;
+      font-size:clamp(2rem,4vw,3.6rem);
+      line-height:1;
+      letter-spacing:-.04em;
+      margin-bottom:16px;
+    }
+
+    .section-description{
+      max-width:78ch;
+      color:var(--muted);
+      line-height:1.8;
+    }
+
+    .section-head{
+      margin-bottom:26px;
+    }
+
+    .gradient{
+      color:transparent;
+      background:linear-gradient(135deg,var(--lime),var(--cyan),var(--pink));
+      background-clip:text;
+      -webkit-background-clip:text;
+    }
+
+    /* HERO */
+
+    .hero{
+      padding-top:70px;
+    }
+
+    .hero-grid{
+      display:grid;
+      grid-template-columns:1.25fr .75fr;
+      gap:20px;
+    }
+
+    .hero-main{
+      border-radius:var(--radius-xl);
+      padding:36px;
+      min-height:600px;
+      position:relative;
+      overflow:hidden;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+    }
+
+    .hero-main::after{
+      content:"";
+      position:absolute;
+      width:380px;
+      height:380px;
+      border-radius:50%;
+      background:radial-gradient(circle,rgba(50,221,255,.18),transparent 70%);
+      right:-120px;
+      bottom:-160px;
+    }
+
+    h1{
+      font-family:"Space Grotesk",sans-serif;
+      font-size:clamp(3.2rem,7vw,6.6rem);
+      line-height:.88;
+      max-width:9ch;
+      letter-spacing:-.065em;
+      margin:25px 0 24px;
+    }
+
+    .hero-statement{
+      font-family:"Space Grotesk",sans-serif;
+      font-size:clamp(1.1rem,2vw,1.55rem);
+      line-height:1.4;
+      color:white;
+      max-width:730px;
+      margin-bottom:20px;
+    }
+
+    .hero-copy{
+      max-width:760px;
+      color:var(--muted);
+      line-height:1.8;
+    }
+
+    .hero-copy strong{
+      color:white;
+    }
+
+    .metrics{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:10px;
+      margin-top:34px;
+    }
+
+    .metric{
+      position:relative;
+      padding:18px;
+      background:rgba(255,255,255,.045);
+      border:1px solid rgba(255,255,255,.08);
+      border-radius:18px;
+      min-height:115px;
+    }
+
+    .metric::before{
+      content:"";
+      width:7px;
+      height:7px;
+      position:absolute;
+      top:13px;
+      right:13px;
+      background:var(--cyan);
+      border-radius:50%;
+      box-shadow:0 0 15px var(--cyan);
+    }
+
+    .metric strong{
+      display:block;
+      font-family:"Space Grotesk",sans-serif;
+      font-size:1.4rem;
+      margin-bottom:8px;
+    }
+
+    .metric span{
+      color:var(--soft);
+      font-size:.8rem;
+      line-height:1.45;
+    }
+
+    .hero-side{
+      padding:27px;
+      border-radius:var(--radius-xl);
+      display:flex;
+      flex-direction:column;
+      gap:20px;
+    }
+
+    .hero-side h2{
+      font-family:"Space Grotesk",sans-serif;
+      font-size:1.6rem;
+    }
+
+    .hero-side p{
+      color:var(--muted);
+      line-height:1.75;
+      font-size:.94rem;
+    }
+
+    .node-diagram{
+      min-height:360px;
+      position:relative;
+      display:grid;
+      place-items:center;
+    }
+
+    .node-ring{
+      position:absolute;
+      border:1px dashed rgba(255,255,255,.13);
+      border-radius:50%;
+    }
+
+    .node-ring.one{
+      width:310px;
+      height:310px;
+    }
+
+    .node-ring.two{
+      width:210px;
+      height:210px;
+    }
+
+    .core-node{
+      width:110px;
+      height:110px;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      text-align:center;
+      background:linear-gradient(135deg,rgba(198,255,61,.24),rgba(50,221,255,.22));
+      border:1px solid rgba(255,255,255,.16);
+      box-shadow:0 0 50px rgba(50,221,255,.15);
+      font-family:"Space Grotesk",sans-serif;
+      font-weight:700;
+      z-index:2;
+    }
+
+    .orbit-node{
+      position:absolute;
+      padding:8px 11px;
+      background:#11192a;
+      border:1px solid rgba(255,255,255,.11);
+      border-radius:999px;
+      color:var(--muted);
+      font-size:.77rem;
+      display:flex;
+      gap:7px;
+      align-items:center;
+      z-index:2;
+    }
+
+    .orbit-node i{
+      width:15px;
+    }
+
+    .o1{top:8%}
+    .o2{right:1%;top:33%}
+    .o3{right:8%;bottom:14%}
+    .o4{bottom:6%}
+    .o5{left:4%;bottom:21%}
+    .o6{left:0;top:30%}
+
+    /* NETWORK PRODUCT */
+
+    .network-product{
+      border-radius:var(--radius-xl);
+      padding:34px;
+    }
+
+    .network-layout{
+      display:grid;
+      grid-template-columns:.8fr 1.2fr;
+      gap:30px;
+      align-items:center;
+    }
+
+    .network-copy p{
+      color:var(--muted);
+      line-height:1.85;
+      margin-bottom:15px;
+    }
+
+    .network-copy strong{
+      color:white;
+    }
+
+    .network-visual{
+      position:relative;
+      min-height:500px;
+      border-radius:25px;
+      background:
+        radial-gradient(circle at center,rgba(50,221,255,.12),transparent 30%),
+        rgba(255,255,255,.025);
+      border:1px solid rgba(255,255,255,.07);
+      overflow:hidden;
+    }
+
+    .network-visual svg.connections{
+      position:absolute;
+      inset:0;
+      width:100%;
+      height:100%;
+      opacity:.55;
+    }
+
+    .network-center{
+      position:absolute;
+      left:50%;
+      top:50%;
+      transform:translate(-50%,-50%);
+      width:150px;
+      height:150px;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      text-align:center;
+      background:linear-gradient(135deg,var(--lime),var(--cyan));
+      color:#071016;
+      font-family:"Space Grotesk",sans-serif;
+      font-weight:800;
+      z-index:3;
+      box-shadow:0 0 70px rgba(50,221,255,.2);
+    }
+
+    .territory{
+      position:absolute;
+      width:155px;
+      padding:14px;
+      border-radius:17px;
+      background:rgba(12,18,31,.93);
+      border:1px solid rgba(255,255,255,.12);
+      z-index:3;
+    }
+
+    .territory strong{
+      display:block;
+      margin-bottom:5px;
+      font-family:"Space Grotesk",sans-serif;
+    }
+
+    .territory small{
+      color:var(--soft);
+      line-height:1.4;
+    }
+
+    .berlin{top:8%;left:50%;transform:translateX(-50%)}
+    .brazil{bottom:10%;right:6%}
+    .portugal{bottom:10%;left:6%}
+    .international{top:43%;right:2%}
+
+    /* WHAT WE BRING */
+
+    .columns-2{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:18px;
+    }
+
+    .info-panel{
+      padding:29px;
+      border-radius:var(--radius-xl);
+    }
+
+    .info-panel h3{
+      font-family:"Space Grotesk",sans-serif;
+      font-size:1.45rem;
+      margin-bottom:20px;
+    }
+
+    .item-list{
+      display:grid;
+      gap:12px;
+    }
+
+    .info-item{
+      display:grid;
+      grid-template-columns:42px 1fr;
+      gap:13px;
+      padding:14px;
+      border:1px solid rgba(255,255,255,.08);
+      background:rgba(255,255,255,.035);
+      border-radius:16px;
+    }
+
+    .info-icon{
+      width:42px;
+      height:42px;
+      display:grid;
+      place-items:center;
+      border-radius:13px;
+      background:linear-gradient(135deg,rgba(198,255,61,.15),rgba(50,221,255,.16));
+    }
+
+    .info-item strong{
+      display:block;
+      margin-bottom:4px;
+    }
+
+    .info-item p{
+      color:var(--muted);
+      font-size:.89rem;
+      line-height:1.55;
+    }
+
+    /* CREATIVE CONSTELLATION */
+
+    .constellation{
+      padding:35px;
+      border-radius:var(--radius-xl);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .creator-grid{
+      display:grid;
+      grid-template-columns:repeat(5,1fr);
+      gap:13px;
+      margin-top:25px;
+    }
+
+    .creator{
+      min-height:230px;
+      padding:22px;
+      border-radius:20px;
+      border:1px solid rgba(255,255,255,.09);
+      background:rgba(255,255,255,.035);
+      transition:.25s ease;
+    }
+
+    .creator:hover{
+      transform:translateY(-5px);
+      border-color:rgba(50,221,255,.35);
+    }
+
+    .creator i{
+      width:27px;
+      height:27px;
+      color:var(--cyan);
+      margin-bottom:28px;
+    }
+
+    .creator h3{
+      font-family:"Space Grotesk",sans-serif;
+      margin-bottom:9px;
+      font-size:1rem;
+    }
+
+    .creator p{
+      color:var(--muted);
+      line-height:1.55;
+      font-size:.84rem;
+    }
+
+    /* PARTNERS */
+
+    .partners{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:16px;
+    }
+
+    .partner-card{
+      padding:25px;
+      border-radius:var(--radius-lg);
+      background:var(--panel);
+      border:1px solid var(--line);
+      backdrop-filter:blur(18px);
+      transition:.25s ease;
+    }
+
+    .partner-card:hover{
+      transform:translateY(-4px);
+      border-color:rgba(255,255,255,.2);
+    }
+
+    .partner-head{
+      display:flex;
+      align-items:flex-start;
+      justify-content:space-between;
+      gap:15px;
+      margin-bottom:18px;
+    }
+
+    .partner-icon{
+      width:52px;
+      height:52px;
+      border-radius:17px;
+      display:grid;
+      place-items:center;
+      background:linear-gradient(135deg,rgba(198,255,61,.15),rgba(50,221,255,.15),rgba(255,79,200,.12));
+    }
+
+    .status{
+      padding:8px 10px;
+      border-radius:999px;
+      background:rgba(198,255,61,.1);
+      border:1px solid rgba(198,255,61,.2);
+      color:var(--lime);
+      font-size:.7rem;
+      font-weight:700;
+      letter-spacing:.05em;
+      text-transform:uppercase;
+    }
+
+    .partner-card h3{
+      font-family:"Space Grotesk",sans-serif;
+      font-size:1.4rem;
+      margin-bottom:6px;
+    }
+
+    .affinity{
+      color:var(--cyan);
+      font-size:.8rem;
+      margin-bottom:20px;
+    }
+
+    .partner-data{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:12px;
+    }
+
+    .partner-data div{
+      padding:13px;
+      border-radius:14px;
+      background:rgba(255,255,255,.035);
+      border:1px solid rgba(255,255,255,.06);
+    }
+
+    .partner-data span{
+      display:block;
+      font-size:.64rem;
+      color:var(--soft);
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      font-weight:700;
+      margin-bottom:7px;
+    }
+
+    .partner-data p{
+      color:var(--muted);
+      font-size:.83rem;
+      line-height:1.55;
+    }
+
+    .partner-card a{
+      margin-top:18px;
+      display:inline-flex;
+      align-items:center;
+      gap:7px;
+      color:var(--cyan);
+      text-decoration:none;
+      font-size:.88rem;
+      font-weight:700;
+    }
+
+    /* CONVERSATION */
+
+    .conversation{
+      position:relative;
+      border-radius:var(--radius-xl);
+      padding:40px;
+      overflow:hidden;
+    }
+
+    .conversation-grid{
+      display:grid;
+      grid-template-columns:.9fr 1.1fr;
+      gap:30px;
+      align-items:center;
+    }
+
+    .big-question{
+      font-family:"Space Grotesk",sans-serif;
+      font-size:clamp(2.4rem,5vw,5.2rem);
+      line-height:.95;
+      letter-spacing:-.055em;
+    }
+
+    .conversation-copy p{
+      color:var(--muted);
+      line-height:1.8;
+      margin-bottom:15px;
+    }
+
+    .pitch{
+      margin-top:20px;
+      border-left:2px solid var(--lime);
+      padding:20px 20px 20px 25px;
+      background:rgba(255,255,255,.035);
+      border-radius:0 18px 18px 0;
+      line-height:1.8;
+      color:#e8eefb;
+    }
+
+    /* MARIANA */
+
+    .mariana{
+      padding:32px;
+      border-radius:var(--radius-xl);
+      display:grid;
+      grid-template-columns:auto 1fr;
+      gap:23px;
+      align-items:start;
+    }
+
+    .mariana-icon{
+      width:76px;
+      height:76px;
+      border-radius:24px;
+      display:grid;
+      place-items:center;
+      background:linear-gradient(135deg,var(--pink),var(--violet));
+      box-shadow:0 18px 50px rgba(255,79,200,.18);
+    }
+
+    .mariana h3{
+      font-family:"Space Grotesk",sans-serif;
+      font-size:1.6rem;
+      margin-bottom:10px;
+    }
+
+    .mariana p{
+      color:var(--muted);
+      line-height:1.75;
+      max-width:90ch;
+    }
+
+    /* ZOE */
+
+    .zoe-note{
+      border-radius:var(--radius-xl);
+      padding:30px;
+      display:grid;
+      grid-template-columns:1fr .8fr;
+      gap:24px;
+      align-items:center;
+    }
+
+    .zoe-note p{
+      color:var(--muted);
+      line-height:1.8;
+    }
+
+    .concept-card{
+      padding:24px;
+      background:rgba(255,255,255,.04);
+      border:1px solid rgba(255,255,255,.08);
+      border-radius:20px;
+    }
+
+    .concept-card small{
+      display:block;
+      color:var(--pink);
+      text-transform:uppercase;
+      letter-spacing:.1em;
+      margin-bottom:10px;
+    }
+
+    .concept-card strong{
+      display:block;
+      font-family:"Space Grotesk",sans-serif;
+      font-size:2rem;
+      margin-bottom:10px;
+    }
+
+    .concept-card p{
+      font-size:.86rem;
+    }
+
+    footer{
+      padding:45px 0 60px;
+      color:var(--soft);
+    }
+
+    .footer-inner{
+      border-top:1px solid rgba(255,255,255,.08);
+      padding-top:20px;
+      display:flex;
+      justify-content:space-between;
+      gap:15px;
+      flex-wrap:wrap;
+      font-size:.8rem;
+    }
+
+    .reveal{
+      opacity:0;
+      transform:translateY(24px);
+      transition:.7s ease;
+    }
+
+    .reveal.visible{
+      opacity:1;
+      transform:none;
+    }
+
+    @media(max-width:1100px){
+      .hero-grid,
+      .network-layout,
+      .conversation-grid,
+      .zoe-note{
+        grid-template-columns:1fr;
+      }
+
+      .creator-grid{
+        grid-template-columns:repeat(2,1fr);
+      }
+
+      .metrics{
+        grid-template-columns:1fr 1fr;
+      }
+    }
+
+    @media(max-width:800px){
+      .topbar-inner{
+        flex-direction:column;
+        align-items:flex-start;
+        padding:14px 0;
+      }
+
+      nav{
+        overflow:auto;
+        flex-wrap:nowrap;
+        max-width:100%;
+      }
+
+      .columns-2,
+      .partners,
+      .partner-data,
+      .creator-grid{
+        grid-template-columns:1fr;
+      }
+
+      .mariana{
+        grid-template-columns:1fr;
+      }
+
+      .metrics{
+        grid-template-columns:1fr;
+      }
+
+      .hero-main{
+        padding:25px;
+      }
+
+      h1{
+        max-width:none;
+      }
+
+      .network-visual{
+        min-height:600px;
+      }
+
+      .territory{
+        width:135px;
+      }
+    }
+  </style>
+  <script src="auth.js" defer></script>
+</head>
+
+<body>
+
+<div class="blob a"></div>
+<div class="blob b"></div>
+<div class="blob c"></div>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+
+    <a href="#top" class="brand">
+      <div class="brand-icon">
+        <i data-lucide="network"></i>
+      </div>
+
+      <div>
+        <strong>BERLIN NODE_01</strong>
+        <small>International Production Network</small>
+      </div>
+    </a>
+
+    <nav>
+      <a href="#network">Network</a>
+      <a href="#proposal">Proposal</a>
+      <a href="#creators">Creators</a>
+      <a href="#partners">Institutions</a>
+      <a href="#conversation">Conversation</a>
+    </nav>
+
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+
+  <section class="hero">
+    <div class="container hero-grid">
+
+      <article class="hero-main glass reveal">
+
+        <div>
+
+          <div class="eyebrow">
+            <i data-lucide="orbit"></i>
+            Berlin / International Production Node
+          </div>
+
+          <h1>
+            <span class="gradient">REpare Nature</span>
+            Berlin
+          </h1>
+
+          <div class="hero-statement">
+            Building the International Production Network.
+          </div>
+
+          <p class="hero-copy">
+            A proposal is already on the table.
+            <strong>25% of the international co-production structure is secured.</strong>
+            Now we are assembling the creative constellation.
+          </p>
+
+          <p class="hero-copy" style="margin-top:15px;">
+            We are developing an international performance project at the intersection
+            of <strong>music, dance, visual arts, technology and ecological thought</strong>.
+            Berlin is being approached as one of the project's creative and production nodes.
+          </p>
+
+        </div>
+
+        <div class="metrics">
+
+          <div class="metric">
+            <strong>25%</strong>
+            <span>International co-production secured</span>
+          </div>
+
+          <div class="metric">
+            <strong>3 territories</strong>
+            <span>Brazil Â· Portugal Â· Germany</span>
+          </div>
+
+          <div class="metric">
+            <strong>Open now</strong>
+            <span>Dance + Music Creators</span>
+          </div>
+
+          <div class="metric">
+            <strong>In development</strong>
+            <span>International Performance</span>
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <aside class="hero-side glass reveal">
+
+        <div>
+          <div class="section-kicker">Production Logic</div>
+          <h2>The network is created with the artwork.</h2>
+        </div>
+
+        <div class="node-diagram">
+
+          <div class="node-ring one"></div>
+          <div class="node-ring two"></div>
+
+          <div class="core-node">
+            Production<br>Network
+          </div>
+
+          <div class="orbit-node o1">
+            <i data-lucide="music"></i>
+            Music
+          </div>
+
+          <div class="orbit-node o2">
+            <i data-lucide="person-standing"></i>
+            Dance
+          </div>
+
+          <div class="orbit-node o3">
+            <i data-lucide="cpu"></i>
+            Technology
+          </div>
+
+          <div class="orbit-node o4">
+            <i data-lucide="hammer"></i>
+            Fabrication
+          </div>
+
+          <div class="orbit-node o5">
+            <i data-lucide="leaf"></i>
+            Ecology
+          </div>
+
+          <div class="orbit-node o6">
+            <i data-lucide="building-2"></i>
+            Institutions
+          </div>
+
+        </div>
+
+        <p>
+          Each territory contributes creators, knowledge, infrastructure,
+          materials, relationships and cultural intelligence.
+        </p>
+
+      </aside>
+
+    </div>
+  </section>
+
+
+  <!-- THE NETWORK IS THE PRODUCT -->
+
+  <section id="network">
+    <div class="container">
+
+      <div class="network-product glass reveal">
+
+        <div class="network-layout">
+
+          <div class="network-copy">
+
+            <div class="section-kicker">
+              Production Model
+            </div>
+
+            <h2 class="section-title">
+              The Network<br>
+              <span class="gradient">is the Product.</span>
+            </h2>
+
+            <p>
+              The project is not conceived as a finished production that simply
+              arrives in different cities.
+            </p>
+
+            <p>
+              Its <strong>production network develops together with the artwork</strong>.
+              Each territory becomes an active node capable of generating artistic creation,
+              knowledge, fabrication, partnerships and future circulation.
+            </p>
+
+            <p>
+              Berlin is therefore not only a venue. It is a potential
+              <strong>creative, institutional and productive organism</strong>
+              inside a larger international structure.
+            </p>
+
+          </div>
+
+
+          <div class="network-visual">
+
+            <svg class="connections" viewBox="0 0 800 500">
+              <line x1="400" y1="250" x2="400" y2="80"
+                    stroke="#32ddff" stroke-width="1"/>
+              <line x1="400" y1="250" x2="150" y2="420"
+                    stroke="#c6ff3d" stroke-width="1"/>
+              <line x1="400" y1="250" x2="650" y2="420"
+                    stroke="#ff4fc8" stroke-width="1"/>
+              <line x1="400" y1="250" x2="730" y2="250"
+                    stroke="#8f66ff" stroke-width="1"/>
+            </svg>
+
+            <div class="network-center">
+              REpare<br>Nature
+            </div>
+
+            <div class="territory berlin">
+              <strong>BERLIN</strong>
+              <small>Creators Â· Research Â· Institutions</small>
+            </div>
+
+            <div class="territory portugal">
+              <strong>PORTUGAL</strong>
+              <small>Music Â· Technology Â· Artistic Exchange</small>
+            </div>
+
+            <div class="territory brazil">
+              <strong>BRAZIL</strong>
+              <small>Production Â· Fabrication Â· Development</small>
+            </div>
+
+            <div class="territory international">
+              <strong>CIRCULATION</strong>
+              <small>Future international presentation</small>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- PROPOSAL -->
+
+  <section id="proposal">
+
+    <div class="container">
+
+      <div class="section-head reveal">
+        <div class="section-kicker">Negotiation Position</div>
+
+        <h2 class="section-title">
+          What we bring.<br>
+          What we are looking for.
+        </h2>
+
+        <p class="section-description">
+          The conversation with Berlin begins from an existing structure.
+          We are not arriving with an abstract idea looking for someone to make it possible.
+        </p>
+      </div>
+
+
+      <div class="columns-2">
+
+        <article class="info-panel glass reveal">
+
+          <h3>WHAT WE BRING</h3>
+
+          <div class="item-list">
+
+            <div class="info-item">
+              <div class="info-icon">
+                <i data-lucide="badge-dollar-sign"></i>
+              </div>
+              <div>
+                <strong>A funded starting point</strong>
+                <p>
+                  25% of the international co-production structure already secured.
+                </p>
+              </div>
+            </div>
+
+
+            <div class="info-item">
+              <div class="info-icon">
+                <i data-lucide="sparkles"></i>
+              </div>
+              <div>
+                <strong>A concrete artistic proposition</strong>
+                <p>
+                  Music, dance, visual environments, technology and ecological imagination.
+                </p>
+              </div>
+            </div>
+
+
+            <div class="info-item">
+              <div class="info-icon">
+                <i data-lucide="network"></i>
+              </div>
+              <div>
+                <strong>An international framework</strong>
+                <p>
+                  Production relationships connecting Brazil, Portugal and Germany.
+                </p>
+              </div>
+            </div>
+
+
+            <div class="info-item">
+              <div class="info-icon">
+                <i data-lucide="wrench"></i>
+              </div>
+              <div>
+                <strong>Technical development capacity</strong>
+                <p>
+                  Audiovisual environments, musical technologies, fabrication and prototyping.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <article class="info-panel glass reveal">
+
+          <h3>WHAT WE ARE LOOKING FOR</h3>
+
+          <div class="item-list">
+
+            <div class="info-item">
+              <div class="info-icon">
+                <i data-lucide="person-standing"></i>
+              </div>
+              <div>
+                <strong>Choreographers</strong>
+                <p>
+                  Artists interested in body, environment, perception and interdependence.
+                </p>
+              </div>
+            </div>
+
+
+            <div class="info-item">
+              <div class="info-icon">
+                <i data-lucide="music-2"></i>
+              </div>
+              <div>
+                <strong>Composers</strong>
+                <p>
+                  Creators interested in contemporary performance and spatial practices.
+                </p>
+              </div>
+            </div>
+
+
+            <div class="info-item">
+              <div class="info-icon">
+                <i data-lucide="audio-lines"></i>
+              </div>
+              <div>
+                <strong>Musicians</strong>
+                <p>
+                  Professional performers open to collaborative creation.
+                </p>
+              </div>
+            </div>
+
+
+            <div class="info-item">
+              <div class="info-icon">
+                <i data-lucide="move-3d"></i>
+              </div>
+              <div>
+                <strong>Movement artists</strong>
+                <p>
+                  Performers capable of entering a research-based creation process.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CREATIVE CONSTELLATION -->
+
+  <section id="creators">
+
+    <div class="container">
+
+      <div class="constellation glass reveal">
+
+        <div class="section-kicker">
+          Berlin / In Formation
+        </div>
+
+        <h2 class="section-title">
+          Creative Constellation
+        </h2>
+
+        <p class="section-description">
+          Rather than publishing a conventional open call,
+          the Berlin node can be built through selected invitations,
+          introductions and recommendations.
+        </p>
+
+
+        <div class="creator-grid">
+
+          <article class="creator">
+            <i data-lucide="person-standing"></i>
+            <h3>DANCE / CHOREOGRAPHY</h3>
+            <p>
+              A choreographic voice interested in body,
+              environment and relational movement.
+            </p>
+          </article>
+
+
+          <article class="creator">
+            <i data-lucide="music"></i>
+            <h3>COMPOSITION</h3>
+            <p>
+              Contemporary musical creation,
+              spatial thinking and collaborative processes.
+            </p>
+          </article>
+
+
+          <article class="creator">
+            <i data-lucide="radio"></i>
+            <h3>PERFORMERS</h3>
+            <p>
+              Professional musicians interested
+              in experimental performance.
+            </p>
+          </article>
+
+
+          <article class="creator">
+            <i data-lucide="move"></i>
+            <h3>MOVEMENT ARTISTS</h3>
+            <p>
+              Performers able to develop material
+              through research and improvisation.
+            </p>
+          </article>
+
+
+          <article class="creator">
+            <i data-lucide="orbit"></i>
+            <h3>CROSS-DISCIPLINARY</h3>
+            <p>
+              Creators moving between sound,
+              movement, ecology and technology.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- PARTNERS -->
+
+  <section id="partners">
+
+    <div class="container">
+
+      <div class="section-head reveal">
+
+        <div class="section-kicker">
+          Berlin Institutional Network
+        </div>
+
+        <h2 class="section-title">
+          Potential conversations.
+        </h2>
+
+        <p class="section-description">
+          These institutions are presented not simply as references,
+          but as possible nodes capable of introducing creators,
+          practices, spaces and other relationships into the network.
+        </p>
+
+      </div>
+
+
+      <div class="partners">
+
+
+        <!-- SPORE -->
+
+        <article class="partner-card reveal">
+
+          <div class="partner-head">
+
+            <div class="partner-icon">
+              <i data-lucide="sprout"></i>
+            </div>
+
+            <span class="status">
+              Introduction to prepare
+            </span>
+
+          </div>
+
+          <h3>Spore Initiative</h3>
+
+          <div class="affinity">
+            Ecological research Â· cultural knowledge Â· artistic practice
+          </div>
+
+          <div class="partner-data">
+
+            <div>
+              <span>Why them</span>
+              <p>
+                Strong conceptual proximity to Repare Nature
+                and ecological-cultural research.
+              </p>
+            </div>
+
+            <div>
+              <span>Possible connection</span>
+              <p>
+                Artistic research, creators, workshops,
+                conversations and future co-production dialogue.
+              </p>
+            </div>
+
+            <div>
+              <span>Our proposition</span>
+              <p>
+                International performance development
+                linking Brazil, Portugal and Germany.
+              </p>
+            </div>
+
+            <div>
+              <span>Next move</span>
+              <p>
+                Mariana prepares institutional introduction.
+              </p>
+            </div>
+
+          </div>
+
+          <a href="https://spore-initiative.org/en/" target="_blank">
+            Visit institution
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+
+        </article>
+
+
+        <!-- FLOATING -->
+
+        <article class="partner-card reveal">
+
+          <div class="partner-head">
+
+            <div class="partner-icon">
+              <i data-lucide="waves"></i>
+            </div>
+
+            <span class="status">
+              Introduction to prepare
+            </span>
+
+          </div>
+
+          <h3>Floating University</h3>
+
+          <div class="affinity">
+            Body Â· ecology Â· architecture Â· sound
+          </div>
+
+          <div class="partner-data">
+
+            <div>
+              <span>Why them</span>
+              <p>
+                Natural relationship with movement,
+                ecology, site-responsive practice and listening.
+              </p>
+            </div>
+
+            <div>
+              <span>Possible connection</span>
+              <p>
+                Choreographic experimentation,
+                sound research and environmental laboratories.
+              </p>
+            </div>
+
+            <div>
+              <span>Our proposition</span>
+              <p>
+                Connect movement research with
+                the international performance.
+              </p>
+            </div>
+
+            <div>
+              <span>Next move</span>
+              <p>
+                Identify artists and choreographers
+                connected to their network.
+              </p>
+            </div>
+
+          </div>
+
+          <a href="https://floating-berlin.org/" target="_blank">
+            Visit institution
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+
+        </article>
+
+
+        <!-- ZKU -->
+
+        <article class="partner-card reveal">
+
+          <div class="partner-head">
+
+            <div class="partner-icon">
+              <i data-lucide="building-2"></i>
+            </div>
+
+            <span class="status">
+              Strategic prospect
+            </span>
+
+          </div>
+
+          <h3>ZK/U Berlin</h3>
+
+          <div class="affinity">
+            Production Â· residency Â· urban research Â· international exchange
+          </div>
+
+          <div class="partner-data">
+
+            <div>
+              <span>Why them</span>
+              <p>
+                Production-oriented structure with
+                strong international artistic circulation.
+              </p>
+            </div>
+
+            <div>
+              <span>Possible connection</span>
+              <p>
+                Residency, creator introductions,
+                research development and production.
+              </p>
+            </div>
+
+            <div>
+              <span>Our proposition</span>
+              <p>
+                International project already
+                entering its creative network-building phase.
+              </p>
+            </div>
+
+            <div>
+              <span>Next move</span>
+              <p>
+                Explore residency and artist-network opportunities.
+              </p>
+            </div>
+
+          </div>
+
+          <a href="https://www.zku-berlin.org/" target="_blank">
+            Visit institution
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+
+        </article>
+
+
+        <!-- ART LAB -->
+
+        <article class="partner-card reveal">
+
+          <div class="partner-head">
+
+            <div class="partner-icon">
+              <i data-lucide="flask-conical"></i>
+            </div>
+
+            <span class="status">
+              Research prospect
+            </span>
+
+          </div>
+
+          <h3>Art Laboratory Berlin</h3>
+
+          <div class="affinity">
+            Art Â· science Â· technology Â· living systems
+          </div>
+
+          <div class="partner-data">
+
+            <div>
+              <span>Why them</span>
+              <p>
+                Strong relationship with ecological research,
+                systems and technological experimentation.
+              </p>
+            </div>
+
+            <div>
+              <span>Possible connection</span>
+              <p>
+                Sensors, ecological methodologies,
+                scientific-artistic exchanges.
+              </p>
+            </div>
+
+            <div>
+              <span>Our proposition</span>
+              <p>
+                Connect ecological research
+                with performance technology.
+              </p>
+            </div>
+
+            <div>
+              <span>Next move</span>
+              <p>
+                Present the research dimension
+                of Repare Nature.
+              </p>
+            </div>
+
+          </div>
+
+          <a href="https://artlaboratory-berlin.org/" target="_blank">
+            Visit institution
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+
+        </article>
+
+
+        <!-- UDK -->
+
+        <article class="partner-card reveal">
+
+          <div class="partner-head">
+
+            <div class="partner-icon">
+              <i data-lucide="graduation-cap"></i>
+            </div>
+
+            <span class="status">
+              Academic prospect
+            </span>
+
+          </div>
+
+          <h3>UdK Berlin</h3>
+
+          <div class="affinity">
+            Artistic research Â· ecology Â· interdisciplinary practice
+          </div>
+
+          <div class="partner-data">
+
+            <div>
+              <span>Why them</span>
+              <p>
+                Strong potential to connect
+                artistic research and young creators.
+              </p>
+            </div>
+
+            <div>
+              <span>Possible connection</span>
+              <p>
+                Researchers, musicians,
+                movement artists and academic dialogue.
+              </p>
+            </div>
+
+            <div>
+              <span>Our proposition</span>
+              <p>
+                International research-led
+                performance development.
+              </p>
+            </div>
+
+            <div>
+              <span>Next move</span>
+              <p>
+                Identify professors, departments
+                and artists with direct affinity.
+              </p>
+            </div>
+
+          </div>
+
+          <a href="https://www.udk-berlin.de/en/" target="_blank">
+            Visit institution
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+
+        </article>
+
+
+        <!-- MATERIAL -->
+
+        <article class="partner-card reveal">
+
+          <div class="partner-head">
+
+            <div class="partner-icon">
+              <i data-lucide="recycle"></i>
+            </div>
+
+            <span class="status">
+              Production prospect
+            </span>
+
+          </div>
+
+          <h3>Haus der Materialisierung</h3>
+
+          <div class="affinity">
+            Reuse Â· repair Â· fabrication Â· material ecology
+          </div>
+
+          <div class="partner-data">
+
+            <div>
+              <span>Why them</span>
+              <p>
+                Direct relationship between ecological thought
+                and material production.
+              </p>
+            </div>
+
+            <div>
+              <span>Possible connection</span>
+              <p>
+                Reused materials, scenography,
+                costumes and fabrication.
+              </p>
+            </div>
+
+            <div>
+              <span>Our proposition</span>
+              <p>
+                Develop material solutions
+                aligned with Repare Nature.
+              </p>
+            </div>
+
+            <div>
+              <span>Next move</span>
+              <p>
+                Explore fabrication and material
+                research opportunities.
+              </p>
+            </div>
+
+          </div>
+
+          <a href="https://hausdermaterialisierung.org/" target="_blank">
+            Visit institution
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- MARIANA -->
+
+  <section>
+
+    <div class="container">
+
+      <div class="mariana glass reveal">
+
+        <div class="mariana-icon">
+          <i data-lucide="handshake"></i>
+        </div>
+
+        <div>
+
+          <div class="section-kicker">
+            Production Network / Berlin
+          </div>
+
+          <h3>Mariana â€” relationship and market development</h3>
+
+          <p>
+            The Berlin production environment can be developed through a sequence
+            of carefully prepared institutional introductions.
+            Rather than treating contacts as isolated sponsorship approaches,
+            Mariana's role is to help transform each conversation into a potential
+            node of the international production network: creators, institutions,
+            spaces, research, production capacity and future circulation.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- THE CONVERSATION -->
+
+  <section id="conversation">
+
+    <div class="container">
+
+      <div class="conversation glass reveal">
+
+        <div class="conversation-grid">
+
+          <div>
+
+            <div class="section-kicker">
+              The Conversation
+            </div>
+
+            <div class="big-question">
+              Who should<br>
+              <span class="gradient">be in the room?</span>
+            </div>
+
+          </div>
+
+
+          <div class="conversation-copy">
+
+            <p>
+              We are not asking institutions simply to support an abstract idea.
+            </p>
+
+            <p>
+              We are bringing a project, a production structure,
+              an international network and an already secured co-production basis.
+            </p>
+
+            <div class="pitch">
+
+              We are currently developing an international performing arts project
+              connecting Brazil, Portugal and Germany.
+
+              <br><br>
+
+              The project brings together music, movement, visual arts,
+              technology and ecological research under the working conceptual field
+              <strong>Repare Nature</strong>.
+
+              <br><br>
+
+              We already have <strong>25% of the international co-production structure secured</strong>
+              and a concrete proposal ready for discussion.
+
+              <br><br>
+
+              We are now building the Berlin creative node and looking for artists
+              working in dance, choreography, composition and contemporary music.
+
+              <br><br>
+
+              Rather than approaching your institution simply in search of funding,
+              we would like to present what is already being built,
+              understand where our practices intersect, and ask:
+
+              <br><br>
+
+              <strong>Who in Berlin do you believe should be part of this conversation?</strong>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ZOE -->
+
+  <section>
+
+    <div class="container">
+
+      <div class="zoe-note glass reveal">
+
+        <div>
+
+          <div class="section-kicker">
+            Concept / Product Development
+          </div>
+
+          <h2 class="section-title">
+            A field intentionally<br>
+            <span class="gradient">still open.</span>
+          </h2>
+
+          <p>
+            Repare Nature is being presented here as a strong conceptual territory,
+            not as a closed brand system.
+          </p>
+
+          <p style="margin-top:12px;">
+            Its naming, visual language and product positioning can remain open
+            for refinement through design development.
+          </p>
+
+        </div>
+
+
+        <div class="concept-card">
+
+          <small>
+            Working Concept
+          </small>
+
+          <strong>
+            REpare Nature
+          </strong>
+
+          <p>
+            Observe.<br>
+            Repair.<br>
+            Reconnect.<br>
+            Reimagine.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</main>
+
+
+<footer>
+  <div class="container footer-inner">
+
+    <span>
+      Berlin Node_01 / International Production Network
+    </span>
+
+    <span>
+      Repare Nature â€” working conceptual platform
+    </span>
+
+  </div>
+</footer>
+
+
+<script>
+
+  lucide.createIcons();
+
+
+  /* Scroll reveal */
+
+  const reveals = document.querySelectorAll(".reveal");
+
+  const observer = new IntersectionObserver(
+    entries => {
+
+      entries.forEach(entry => {
+
+        if(entry.isIntersecting){
+          entry.target.classList.add("visible");
+        }
+
+      });
+
+    },
+    {
+      threshold:0.1
+    }
+  );
+
+  reveals.forEach(element => observer.observe(element));
+
+
+  /* Mouse parallax */
+
+  document.addEventListener("mousemove", event => {
+
+    const x =
+      (event.clientX / window.innerWidth - 0.5) * 18;
+
+    const y =
+      (event.clientY / window.innerHeight - 0.5) * 18;
+
+    document.querySelectorAll(".blob").forEach(
+      (blob,index) => {
+
+        const factor = (index + 1) * 0.4;
+
+        blob.style.transform =
+          `translate(${x * factor}px, ${y * factor}px)`;
+
+      }
+    );
+
+  });
+
+</script>
+
+</body>
+</html>

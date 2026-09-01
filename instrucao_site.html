@@ -1,10 +1,10 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Documento matriz de produção, design, conteúdo, tecnologia e governança do site do Laboratório de Co-realização Audiovisual.">
-  <title>Documento Matriz do Site · Laboratório de Co-realização Audiovisual</title>
+  <meta name="description" content="Documento matriz de produÃ§Ã£o, design, conteÃºdo, tecnologia e governanÃ§a do site do LaboratÃ³rio de Co-realizaÃ§Ã£o Audiovisual.">
+  <title>Documento Matriz do Site Â· LaboratÃ³rio de Co-realizaÃ§Ã£o Audiovisual</title>
   <link rel="stylesheet" href="styles-instrucao.css">
   <style>
     :root{
@@ -114,7 +114,7 @@
       position:relative;
     }
     .architecture-flow article:not(:last-child)::after{
-      content:"→";
+      content:"â†’";
       position:absolute;
       right:-10px;
       top:50%;
@@ -169,7 +169,7 @@
     @media(max-width:900px){
       .matrix-banner,.source-of-truth,.rule-grid,.qa-grid{grid-template-columns:1fr}
       .architecture-flow{grid-template-columns:1fr}
-      .architecture-flow article:not(:last-child)::after{content:"↓";right:50%;top:auto;bottom:-12px;transform:translate(50%,50%)}
+      .architecture-flow article:not(:last-child)::after{content:"â†“";right:50%;top:auto;bottom:-12px;transform:translate(50%,50%)}
       .risk{grid-template-columns:1fr}
       .change-log{grid-template-columns:1fr}
       .change-log .head{display:none}
@@ -179,6 +179,7 @@
       .manual-hero h1{font-size:clamp(3.35rem,14.5vw,4.8rem)}
     }
   </style>
+  <script src="auth.js" defer></script>
 </head>
 <body>
   <header class="manual-header">
@@ -186,118 +187,118 @@
       <span class="manual-mark" aria-hidden="true"></span>
       <span>Documento<br>Matriz</span>
     </a>
-    <nav aria-label="Seções do documento matriz">
-      <a href="#principios">Princípios</a>
+    <nav aria-label="SeÃ§Ãµes do documento matriz">
+      <a href="#principios">PrincÃ­pios</a>
       <a href="#arquitetura">Arquitetura</a>
-      <a href="#paginas">Páginas</a>
+      <a href="#paginas">PÃ¡ginas</a>
       <a href="#sistema">Sistema</a>
-      <a href="#operacao">Operação</a>
-      <a href="#governanca">Governança</a>
+      <a href="#operacao">OperaÃ§Ã£o</a>
+      <a href="#governanca">GovernanÃ§a</a>
     </nav>
-    <a class="view-site" href="index.html">Abrir site ↗</a>
+    <a class="view-site" href="index.html">Abrir site â†—</a>
   </header>
 
   <main id="topo">
     <section class="manual-hero">
       <div class="hero-grid">
         <div>
-          <p class="overline">Fonte de verdade · versão 2.0 · agosto 2026</p>
+          <p class="overline">Fonte de verdade Â· versÃ£o 2.0 Â· agosto 2026</p>
           <h1>Documento<br><em>matriz</em><br>do site.</h1>
         </div>
         <div class="hero-summary">
-          <p>Este documento passa a ser a referência central para decisões de conteúdo, design, tecnologia, produção, publicação e evolução do site do Laboratório de Co-realização Audiovisual.</p>
+          <p>Este documento passa a ser a referÃªncia central para decisÃµes de conteÃºdo, design, tecnologia, produÃ§Ã£o, publicaÃ§Ã£o e evoluÃ§Ã£o do site do LaboratÃ³rio de Co-realizaÃ§Ã£o Audiovisual.</p>
           <dl>
-            <div><dt>Função</dt><dd>Evitar decisões dispersas e regressões</dd></div>
-            <div><dt>Escopo</dt><dd>Site público + área interna + 3D + conteúdo</dd></div>
-            <div><dt>Regra</dt><dd>Alterações estruturais devem atualizar esta matriz</dd></div>
+            <div><dt>FunÃ§Ã£o</dt><dd>Evitar decisÃµes dispersas e regressÃµes</dd></div>
+            <div><dt>Escopo</dt><dd>Site pÃºblico + Ã¡rea interna + 3D + conteÃºdo</dd></div>
+            <div><dt>Regra</dt><dd>AlteraÃ§Ãµes estruturais devem atualizar esta matriz</dd></div>
           </dl>
         </div>
       </div>
 
       <div class="matrix-banner">
         <div>
-          <strong>Princípio de autoridade</strong>
-          <p>Se houver conflito entre uma implementação antiga, um arquivo experimental e este documento, a equipe deve consultar a decisão mais recente registrada aqui antes de alterar o site.</p>
+          <strong>PrincÃ­pio de autoridade</strong>
+          <p>Se houver conflito entre uma implementaÃ§Ã£o antiga, um arquivo experimental e este documento, a equipe deve consultar a decisÃ£o mais recente registrada aqui antes de alterar o site.</p>
         </div>
         <dl class="matrix-meta">
           <div><dt>Status</dt><dd>Ativo</dd></div>
-          <div><dt>Versão</dt><dd>2.0</dd></div>
-          <div><dt>Revisão</dt><dd>contínua</dd></div>
-          <div><dt>Owner</dt><dd>Coordenação do projeto</dd></div>
+          <div><dt>VersÃ£o</dt><dd>2.0</dd></div>
+          <div><dt>RevisÃ£o</dt><dd>contÃ­nua</dd></div>
+          <div><dt>Owner</dt><dd>CoordenaÃ§Ã£o do projeto</dd></div>
         </dl>
       </div>
 
       <div class="source-of-truth">
-        <article><b>01 · Estratégia</b><p>Define o que o site precisa comunicar, para quem e em qual ordem.</p></article>
-        <article><b>02 · Sistema</b><p>Define componentes, arquivos, dados, comportamento, acessibilidade e performance.</p></article>
-        <article><b>03 · Conteúdo</b><p>Define nomenclaturas oficiais, fontes, créditos, estados e responsabilidades editoriais.</p></article>
-        <article><b>04 · Operação</b><p>Define como alterar, testar, aprovar, versionar e publicar sem quebrar o sistema.</p></article>
+        <article><b>01 Â· EstratÃ©gia</b><p>Define o que o site precisa comunicar, para quem e em qual ordem.</p></article>
+        <article><b>02 Â· Sistema</b><p>Define componentes, arquivos, dados, comportamento, acessibilidade e performance.</p></article>
+        <article><b>03 Â· ConteÃºdo</b><p>Define nomenclaturas oficiais, fontes, crÃ©ditos, estados e responsabilidades editoriais.</p></article>
+        <article><b>04 Â· OperaÃ§Ã£o</b><p>Define como alterar, testar, aprovar, versionar e publicar sem quebrar o sistema.</p></article>
       </div>
     </section>
 
     <section id="principios" class="manual-section identity">
-      <div class="section-label"><span>01</span><p>Princípios não negociáveis</p></div>
+      <div class="section-label"><span>01</span><p>PrincÃ­pios nÃ£o negociÃ¡veis</p></div>
       <div class="section-content">
-        <h2>O site é uma<br><em>infraestrutura viva.</em></h2>
-        <p class="intro">O site não deve funcionar apenas como vitrine institucional. Ele apresenta o Laboratório, documenta sua rede, organiza sua produção e prepara uma infraestrutura digital que poderá crescer com obras, participantes, circulação e dados.</p>
+        <h2>O site Ã© uma<br><em>infraestrutura viva.</em></h2>
+        <p class="intro">O site nÃ£o deve funcionar apenas como vitrine institucional. Ele apresenta o LaboratÃ³rio, documenta sua rede, organiza sua produÃ§Ã£o e prepara uma infraestrutura digital que poderÃ¡ crescer com obras, participantes, circulaÃ§Ã£o e dados.</p>
 
         <div class="principles">
-          <article><span>01</span><h3>Laboratório acima dos projetos</h3><p>Projetos, pesquisas, curtas e futuros longas existem dentro do Laboratório. A identidade institucional nunca depende de uma única obra.</p></article>
-          <article><span>02</span><h3>Atlântico como interface</h3><p>A Home usa a visualização 3D do planeta para representar conexão territorial e articulação em rede, não como decoração espacial.</p></article>
-          <article><span>03</span><h3>Público e interno separados</h3><p>Informação institucional é pública. Produção, tarefas, casting e dados operacionais pertencem à camada interna.</p></article>
-          <article><span>04</span><h3>Dados antes da repetição</h3><p>Núcleos, obras, tarefas, status e outros elementos repetidos devem nascer de estruturas de dados, evitando HTML duplicado.</p></article>
+          <article><span>01</span><h3>LaboratÃ³rio acima dos projetos</h3><p>Projetos, pesquisas, curtas e futuros longas existem dentro do LaboratÃ³rio. A identidade institucional nunca depende de uma Ãºnica obra.</p></article>
+          <article><span>02</span><h3>AtlÃ¢ntico como interface</h3><p>A Home usa a visualizaÃ§Ã£o 3D do planeta para representar conexÃ£o territorial e articulaÃ§Ã£o em rede, nÃ£o como decoraÃ§Ã£o espacial.</p></article>
+          <article><span>03</span><h3>PÃºblico e interno separados</h3><p>InformaÃ§Ã£o institucional Ã© pÃºblica. ProduÃ§Ã£o, tarefas, casting e dados operacionais pertencem Ã  camada interna.</p></article>
+          <article><span>04</span><h3>Dados antes da repetiÃ§Ã£o</h3><p>NÃºcleos, obras, tarefas, status e outros elementos repetidos devem nascer de estruturas de dados, evitando HTML duplicado.</p></article>
         </div>
 
         <div class="decision-strip">
-          <span>Home = experiência 3D</span>
+          <span>Home = experiÃªncia 3D</span>
           <span>3 obras no primeiro ciclo</span>
-          <span>produção · nov/2026 → mar/2027</span>
-          <span>consolidação · abr/2027</span>
-          <span>coordenação geral · 6 meses</span>
+          <span>produÃ§Ã£o Â· nov/2026 â†’ mar/2027</span>
+          <span>consolidaÃ§Ã£o Â· abr/2027</span>
+          <span>coordenaÃ§Ã£o geral Â· 6 meses</span>
           <span>painel interno separado</span>
-          <span>distribuição pelo FabLab Acousmonium</span>
-          <span>circulação antes da publicação integral</span>
+          <span>distribuiÃ§Ã£o pelo FabLab Acousmonium</span>
+          <span>circulaÃ§Ã£o antes da publicaÃ§Ã£o integral</span>
         </div>
       </div>
     </section>
 
     <section id="arquitetura" class="manual-section">
-      <div class="section-label"><span>02</span><p>Arquitetura da experiência</p></div>
+      <div class="section-label"><span>02</span><p>Arquitetura da experiÃªncia</p></div>
       <div class="section-content">
-        <h2>Uma jornada<br><em>com começo claro.</em></h2>
-        <p class="intro">A arquitetura deve distinguir acesso, apresentação institucional, aprofundamento e operação interna.</p>
+        <h2>Uma jornada<br><em>com comeÃ§o claro.</em></h2>
+        <p class="intro">A arquitetura deve distinguir acesso, apresentaÃ§Ã£o institucional, aprofundamento e operaÃ§Ã£o interna.</p>
 
         <div class="architecture-flow">
-          <article><span>Entrada</span><strong>Preloader</strong><p>Carregamento real/híbrido e preparação da cena 3D.</p></article>
-          <article><span>Experiência</span><strong>Home 3D</strong><p>Atlântico, núcleos, conexões, navegação e acesso ao login.</p></article>
-          <article><span>Instituição</span><strong>Páginas públicas</strong><p>Quem Somos, Núcleos, Produção, Regulamento, Contato, Obras e Pesquisa.</p></article>
-          <article><span>Produção</span><strong>Área interna</strong><p>Checklist, casting, distribuição, documentos e status.</p></article>
-          <article><span>Evolução</span><strong>Banco dinâmico</strong><p>Futura autenticação, dados persistentes e histórico.</p></article>
+          <article><span>Entrada</span><strong>Preloader</strong><p>Carregamento real/hÃ­brido e preparaÃ§Ã£o da cena 3D.</p></article>
+          <article><span>ExperiÃªncia</span><strong>Home 3D</strong><p>AtlÃ¢ntico, nÃºcleos, conexÃµes, navegaÃ§Ã£o e acesso ao login.</p></article>
+          <article><span>InstituiÃ§Ã£o</span><strong>PÃ¡ginas pÃºblicas</strong><p>Quem Somos, NÃºcleos, ProduÃ§Ã£o, Regulamento, Contato, Obras e Pesquisa.</p></article>
+          <article><span>ProduÃ§Ã£o</span><strong>Ãrea interna</strong><p>Checklist, casting, distribuiÃ§Ã£o, documentos e status.</p></article>
+          <article><span>EvoluÃ§Ã£o</span><strong>Banco dinÃ¢mico</strong><p>Futura autenticaÃ§Ã£o, dados persistentes e histÃ³rico.</p></article>
         </div>
 
         <div class="rule-grid" style="margin-top:24px">
-          <article class="rule-card"><h3>Home</h3><p>Não deve se transformar novamente em landing page longa. Sua função é criar presença, orientação e entrada para o sistema.</p></article>
-          <article class="rule-card"><h3>3D</h3><p>Three.js cuida do planeta, rotas, marcadores, câmera e interação espacial. Textos institucionais permanecem em HTML/CSS.</p></article>
-          <article class="rule-card"><h3>Login</h3><p>Enquanto não houver backend, o login é apenas protótipo visual. Nenhuma senha real deve ser armazenada no frontend.</p></article>
+          <article class="rule-card"><h3>Home</h3><p>NÃ£o deve se transformar novamente em landing page longa. Sua funÃ§Ã£o Ã© criar presenÃ§a, orientaÃ§Ã£o e entrada para o sistema.</p></article>
+          <article class="rule-card"><h3>3D</h3><p>Three.js cuida do planeta, rotas, marcadores, cÃ¢mera e interaÃ§Ã£o espacial. Textos institucionais permanecem em HTML/CSS.</p></article>
+          <article class="rule-card"><h3>Login</h3><p>Enquanto nÃ£o houver backend, o login Ã© apenas protÃ³tipo visual. Nenhuma senha real deve ser armazenada no frontend.</p></article>
         </div>
       </div>
     </section>
 
     <section id="paginas" class="manual-section">
-      <div class="section-label"><span>03</span><p>Matriz de páginas</p></div>
+      <div class="section-label"><span>03</span><p>Matriz de pÃ¡ginas</p></div>
       <div class="section-content">
-        <h2>Cada página deve ter<br><em>uma responsabilidade.</em></h2>
-        <p class="intro">Esta tabela funciona como mapa de produção. Antes de criar nova página, verificar se a função já existe em outra rota.</p>
+        <h2>Cada pÃ¡gina deve ter<br><em>uma responsabilidade.</em></h2>
+        <p class="intro">Esta tabela funciona como mapa de produÃ§Ã£o. Antes de criar nova pÃ¡gina, verificar se a funÃ§Ã£o jÃ¡ existe em outra rota.</p>
 
         <div class="matrix-table-wrap">
           <table class="matrix-table">
             <thead>
               <tr>
                 <th>Rota/arquivo</th>
-                <th>Função principal</th>
-                <th>Público</th>
-                <th>Conteúdo obrigatório</th>
-                <th>Dependências</th>
+                <th>FunÃ§Ã£o principal</th>
+                <th>PÃºblico</th>
+                <th>ConteÃºdo obrigatÃ³rio</th>
+                <th>DependÃªncias</th>
                 <th>Status</th>
               </tr>
             </thead>
@@ -305,96 +306,96 @@
               <tr>
                 <td><code>index.html</code></td>
                 <td>Portal 3D de entrada</td>
-                <td>Público</td>
-                <td>Preloader, planeta, Atlântico, núcleos, menu, login</td>
-                <td><code>lab-earth.js</code>, <code>script.js</code>, <code>styles.css</code> e marca cromática da Home</td>
+                <td>PÃºblico</td>
+                <td>Preloader, planeta, AtlÃ¢ntico, nÃºcleos, menu, login</td>
+                <td><code>lab-earth.js</code>, <code>script.js</code>, <code>styles.css</code> e marca cromÃ¡tica da Home</td>
                 <td><span class="status-chip status-progress">Em desenvolvimento</span></td>
               </tr>
               <tr>
                 <td><code>quem-somos.html</code></td>
-                <td>Apresentação institucional</td>
-                <td>Público</td>
-                <td>Missão, ecossistema institucional, método distribuído, ciclo, núcleos, acervo, certificação e base institucional</td>
-                <td><code>quem-somos.css</code> + conteúdo institucional aprovado</td>
+                <td>ApresentaÃ§Ã£o institucional</td>
+                <td>PÃºblico</td>
+                <td>MissÃ£o, ecossistema institucional, mÃ©todo distribuÃ­do, ciclo, nÃºcleos, acervo, certificaÃ§Ã£o e base institucional</td>
+                <td><code>quem-somos.css</code> + conteÃºdo institucional aprovado</td>
                 <td><span class="status-chip status-progress">Em desenvolvimento</span></td>
               </tr>
               <tr>
                 <td><code>nucleos.html</code></td>
-                <td>Contextualizar territorialmente a rede do Laboratório</td>
-                <td>Público</td>
-                <td>Território, pessoas, competências, infraestrutura, relações e obras</td>
-                <td>Dados dos núcleos + conteúdo institucional aprovado</td>
+                <td>Contextualizar territorialmente a rede do LaboratÃ³rio</td>
+                <td>PÃºblico</td>
+                <td>TerritÃ³rio, pessoas, competÃªncias, infraestrutura, relaÃ§Ãµes e obras</td>
+                <td>Dados dos nÃºcleos + conteÃºdo institucional aprovado</td>
                 <td><span class="status-chip status-progress">Em desenvolvimento</span></td>
               </tr>
               <tr>
                 <td><code>regulamento.html</code></td>
                 <td>Regras do primeiro ciclo</td>
-                <td>Público</td>
-                <td>Objetivos, 3 produções, participação, direitos, distribuição, circulação</td>
-                <td>Revisão administrativa/jurídica</td>
-                <td><span class="status-chip status-progress">Em revisão</span></td>
+                <td>PÃºblico</td>
+                <td>Objetivos, 3 produÃ§Ãµes, participaÃ§Ã£o, direitos, distribuiÃ§Ã£o, circulaÃ§Ã£o</td>
+                <td>RevisÃ£o administrativa/jurÃ­dica</td>
+                <td><span class="status-chip status-progress">Em revisÃ£o</span></td>
               </tr>
               <tr>
                 <td><code>contato.html</code></td>
                 <td>Canal institucional</td>
-                <td>Público</td>
-                <td>Formulário por e-mail, endereço institucional, motivos de contato e rede</td>
+                <td>PÃºblico</td>
+                <td>FormulÃ¡rio por e-mail, endereÃ§o institucional, motivos de contato e rede</td>
                 <td>Aplicativo de e-mail do visitante; sem armazenamento no site</td>
                 <td><span class="status-chip status-done">Implementado</span></td>
               </tr>
               <tr>
                 <td><code>producao.html</code></td>
-                <td>Biblioteca pública de produção e pesquisa</td>
-                <td>Público</td>
-                <td>Referências de Paula Togni e do campo de pesquisa de Annette Vande Gorne</td>
+                <td>Biblioteca pÃºblica de produÃ§Ã£o e pesquisa</td>
+                <td>PÃºblico</td>
+                <td>ReferÃªncias de Paula Togni e do campo de pesquisa de Annette Vande Gorne</td>
                 <td><code>producao.css</code> e PDFs locais autorizados</td>
                 <td><span class="status-chip status-done">Implementado</span></td>
               </tr>
               <tr>
                 <td><code>painel.html</code></td>
-                <td>Operação do ciclo</td>
+                <td>OperaÃ§Ã£o do ciclo</td>
                 <td>Interno</td>
-                <td>Checklist, responsáveis, prazos, status, observações e acesso aos orçamentos</td>
+                <td>Checklist, responsÃ¡veis, prazos, status, observaÃ§Ãµes e acesso aos orÃ§amentos</td>
                 <td><code>painel.js</code>, <code>localStorage</code></td>
-                <td><span class="status-chip status-progress">Protótipo</span></td>
+                <td><span class="status-chip status-progress">ProtÃ³tipo</span></td>
               </tr>
               <tr>
                 <td><code>orcamento_portugal.html</code></td>
                 <td>Matriz financeira em euros</td>
-                <td>Interno / não indexado</td>
-                <td>Rubricas A–J, financiamento, memória de cálculo e comparação internacional</td>
-                <td><code>orcamento.css</code>, <code>orcamento.js</code>, validação dos valores</td>
+                <td>Interno / nÃ£o indexado</td>
+                <td>Rubricas Aâ€“J, financiamento, memÃ³ria de cÃ¡lculo e comparaÃ§Ã£o internacional</td>
+                <td><code>orcamento.css</code>, <code>orcamento.js</code>, validaÃ§Ã£o dos valores</td>
                 <td><span class="status-chip status-progress">Em desenvolvimento</span></td>
               </tr>
               <tr>
                 <td><code>orcamento_brasil.html</code></td>
                 <td>Matriz financeira em reais</td>
-                <td>Interno / não indexado</td>
-                <td>Rubricas A–J, custos por cidade/núcleo, financiamento e memória de cálculo</td>
-                <td><code>orcamento.css</code>, <code>orcamento.js</code>, validação dos valores</td>
+                <td>Interno / nÃ£o indexado</td>
+                <td>Rubricas Aâ€“J, custos por cidade/nÃºcleo, financiamento e memÃ³ria de cÃ¡lculo</td>
+                <td><code>orcamento.css</code>, <code>orcamento.js</code>, validaÃ§Ã£o dos valores</td>
                 <td><span class="status-chip status-progress">Em desenvolvimento</span></td>
               </tr>
               <tr>
                 <td><code>instrucao_site.html</code></td>
                 <td>Documento matriz e fonte de verdade</td>
                 <td>Equipe do projeto</td>
-                <td>Arquitetura, identidade, sistema, operação, QA, governança e histórico</td>
+                <td>Arquitetura, identidade, sistema, operaÃ§Ã£o, QA, governanÃ§a e histÃ³rico</td>
                 <td><code>styles-instrucao.css</code>, <code>instrucao-site.js</code></td>
-                <td><span class="status-chip status-done">Ativo · v2.0</span></td>
+                <td><span class="status-chip status-done">Ativo Â· v2.0</span></td>
               </tr>
               <tr>
                 <td><code>obras.html</code></td>
-                <td>Catálogo de produções</td>
-                <td>Público</td>
-                <td>3 obras, ficha técnica, stills, circulação e links</td>
-                <td>Pacote de distribuição de cada obra</td>
+                <td>CatÃ¡logo de produÃ§Ãµes</td>
+                <td>PÃºblico</td>
+                <td>3 obras, ficha tÃ©cnica, stills, circulaÃ§Ã£o e links</td>
+                <td>Pacote de distribuiÃ§Ã£o de cada obra</td>
                 <td><span class="status-chip status-planned">Futuro</span></td>
               </tr>
               <tr>
                 <td><code>pesquisa.html</code></td>
-                <td>Linhas de investigação</td>
-                <td>Público</td>
-                <td>Referências, territórios, projetos e documentação contextual</td>
+                <td>Linhas de investigaÃ§Ã£o</td>
+                <td>PÃºblico</td>
+                <td>ReferÃªncias, territÃ³rios, projetos e documentaÃ§Ã£o contextual</td>
                 <td>Curadoria editorial e direitos de imagem</td>
                 <td><span class="status-chip status-planned">Futuro</span></td>
               </tr>
@@ -403,9 +404,9 @@
         </div>
 
         <div class="rule-grid" style="margin-top:24px">
-          <article class="rule-card"><h3>Metáfora territorial</h3><p>A página Núcleos adota a metáfora visual de uma coleção de selos territoriais.</p></article>
-          <article class="rule-card"><h3>Dossiê editorial</h3><p>Cada selo funciona como entrada para um dossiê territorial contendo pessoas, competências, infraestrutura, relações e produções.</p></article>
-          <article class="rule-card"><h3>Responsabilidade institucional</h3><p>Os núcleos devem ser comunicados como pontos de articulação da rede, e não como filiais ou representações institucionais formais.</p></article>
+          <article class="rule-card"><h3>MetÃ¡fora territorial</h3><p>A pÃ¡gina NÃºcleos adota a metÃ¡fora visual de uma coleÃ§Ã£o de selos territoriais.</p></article>
+          <article class="rule-card"><h3>DossiÃª editorial</h3><p>Cada selo funciona como entrada para um dossiÃª territorial contendo pessoas, competÃªncias, infraestrutura, relaÃ§Ãµes e produÃ§Ãµes.</p></article>
+          <article class="rule-card"><h3>Responsabilidade institucional</h3><p>Os nÃºcleos devem ser comunicados como pontos de articulaÃ§Ã£o da rede, e nÃ£o como filiais ou representaÃ§Ãµes institucionais formais.</p></article>
         </div>
       </div>
     </section>
@@ -413,13 +414,13 @@
     <section id="identidade" class="manual-section palette-section">
       <div class="section-label"><span>04</span><p>Identidade e linguagem</p></div>
       <div class="section-content">
-        <h2>Uma instituição viva,<br>rigorosa e <em>atravessável.</em></h2>
-        <p class="intro">A interface combina cartografia, cinema, documentação técnica e linguagem editorial. A composição deve ser precisa sem parecer corporativa ou genérica.</p>
+        <h2>Uma instituiÃ§Ã£o viva,<br>rigorosa e <em>atravessÃ¡vel.</em></h2>
+        <p class="intro">A interface combina cartografia, cinema, documentaÃ§Ã£o tÃ©cnica e linguagem editorial. A composiÃ§Ã£o deve ser precisa sem parecer corporativa ou genÃ©rica.</p>
 
         <div class="rule-grid">
-          <article class="rule-card"><h3>Cartografia</h3><p>Linhas, coordenadas, escalas, vetores, redes e marcações técnicas podem estruturar a interface.</p></article>
-          <article class="rule-card"><h3>Audiovisual</h3><p>Imagens devem privilegiar obra, processo, território, equipe, equipamento e relação entre pessoas.</p></article>
-          <article class="rule-card"><h3>Movimento</h3><p>Movimento orienta percepção, contexto ou navegação. Efeito sem função deve ser removido.</p></article>
+          <article class="rule-card"><h3>Cartografia</h3><p>Linhas, coordenadas, escalas, vetores, redes e marcaÃ§Ãµes tÃ©cnicas podem estruturar a interface.</p></article>
+          <article class="rule-card"><h3>Audiovisual</h3><p>Imagens devem privilegiar obra, processo, territÃ³rio, equipe, equipamento e relaÃ§Ã£o entre pessoas.</p></article>
+          <article class="rule-card"><h3>Movimento</h3><p>Movimento orienta percepÃ§Ã£o, contexto ou navegaÃ§Ã£o. Efeito sem funÃ§Ã£o deve ser removido.</p></article>
         </div>
       </div>
     </section>
@@ -428,47 +429,47 @@
       <div class="section-label"><span>05</span><p>Tokens visuais</p></div>
       <div class="section-content">
         <h2>Cor com<br><em>responsabilidade.</em></h2>
-        <p class="intro">Valores centrais permanecem estáveis. Novas cores só entram por decisão registrada.</p>
+        <p class="intro">Valores centrais permanecem estÃ¡veis. Novas cores sÃ³ entram por decisÃ£o registrada.</p>
 
         <div class="palette-group">
-          <header><div><span>A</span><h3>Orientação</h3></div><p>Laranja para capítulos, índices, marcações editoriais e pontos de atenção.</p></header>
+          <header><div><span>A</span><h3>OrientaÃ§Ã£o</h3></div><p>Laranja para capÃ­tulos, Ã­ndices, marcaÃ§Ãµes editoriais e pontos de atenÃ§Ã£o.</p></header>
           <div class="swatches">
             <button class="swatch" data-copy="#FFAB3B" style="--swatch:#FFAB3B;--text:#15202B"><b>#FFAB3B</b><small>300</small></button>
             <button class="swatch" data-copy="#FF9200" style="--swatch:#FF9200;--text:#15202B"><b>#FF9200</b><small>400</small></button>
-            <button class="swatch wide" data-copy="#FC9000" style="--swatch:#FC9000;--text:#15202B"><b>#FC9000</b><small>500 · base</small></button>
+            <button class="swatch wide" data-copy="#FC9000" style="--swatch:#FC9000;--text:#15202B"><b>#FC9000</b><small>500 Â· base</small></button>
             <button class="swatch" data-copy="#CA7400" style="--swatch:#CA7400;--text:#15202B"><b>#CA7400</b><small>700</small></button>
             <button class="swatch" data-copy="#9C5900" style="--swatch:#9C5900;--text:#FFFFFF"><b>#9C5900</b><small>900</small></button>
           </div>
         </div>
 
         <div class="palette-group">
-          <header><div><span>B</span><h3>Processo</h3></div><p>Verde para progresso, disponibilidade, confirmação e estado positivo.</p></header>
+          <header><div><span>B</span><h3>Processo</h3></div><p>Verde para progresso, disponibilidade, confirmaÃ§Ã£o e estado positivo.</p></header>
           <div class="swatches">
             <button class="swatch" data-copy="#86ED37" style="--swatch:#86ED37;--text:#15202B"><b>#86ED37</b><small>300</small></button>
             <button class="swatch" data-copy="#67EE00" style="--swatch:#67EE00;--text:#15202B"><b>#67EE00</b><small>400</small></button>
-            <button class="swatch wide" data-copy="#61DF00" style="--swatch:#61DF00;--text:#15202B"><b>#61DF00</b><small>500 · base</small></button>
+            <button class="swatch wide" data-copy="#61DF00" style="--swatch:#61DF00;--text:#15202B"><b>#61DF00</b><small>500 Â· base</small></button>
             <button class="swatch" data-copy="#4EB300" style="--swatch:#4EB300;--text:#15202B"><b>#4EB300</b><small>700</small></button>
             <button class="swatch" data-copy="#3C8A00" style="--swatch:#3C8A00;--text:#000"><b>#3C8A00</b><small>900</small></button>
           </div>
         </div>
 
         <div class="palette-group">
-          <header><div><span>C</span><h3>Ação</h3></div><p>Rosa para CTA, contato, alertas editoriais e ações que exigem decisão.</p></header>
+          <header><div><span>C</span><h3>AÃ§Ã£o</h3></div><p>Rosa para CTA, contato, alertas editoriais e aÃ§Ãµes que exigem decisÃ£o.</p></header>
           <div class="swatches">
             <button class="swatch" data-copy="#EF386C" style="--swatch:#EF386C;--text:#000"><b>#EF386C</b><small>300</small></button>
             <button class="swatch" data-copy="#F00045" style="--swatch:#F00045;--text:#000"><b>#F00045</b><small>400</small></button>
-            <button class="swatch wide" data-copy="#E30041" style="--swatch:#E30041;--text:#FFF"><b>#E30041</b><small>500 · base</small></button>
+            <button class="swatch wide" data-copy="#E30041" style="--swatch:#E30041;--text:#FFF"><b>#E30041</b><small>500 Â· base</small></button>
             <button class="swatch" data-copy="#B60034" style="--swatch:#B60034;--text:#FFF"><b>#B60034</b><small>700</small></button>
             <button class="swatch" data-copy="#8C0028" style="--swatch:#8C0028;--text:#FFF"><b>#8C0028</b><small>900</small></button>
           </div>
         </div>
 
         <div class="palette-group">
-          <header><div><span>D</span><h3>Instituição</h3></div><p>Azul para navegação, mapas, infraestrutura, fundos institucionais e informação técnica.</p></header>
+          <header><div><span>D</span><h3>InstituiÃ§Ã£o</h3></div><p>Azul para navegaÃ§Ã£o, mapas, infraestrutura, fundos institucionais e informaÃ§Ã£o tÃ©cnica.</p></header>
           <div class="swatches">
             <button class="swatch" data-copy="#3889C8" style="--swatch:#3889C8;--text:#000"><b>#3889C8</b><small>300</small></button>
             <button class="swatch" data-copy="#0D77C8" style="--swatch:#0D77C8;--text:#FFF"><b>#0D77C8</b><small>400</small></button>
-            <button class="swatch wide" data-copy="#065EA2" style="--swatch:#065EA2;--text:#FFF"><b>#065EA2</b><small>500 · base</small></button>
+            <button class="swatch wide" data-copy="#065EA2" style="--swatch:#065EA2;--text:#FFF"><b>#065EA2</b><small>500 Â· base</small></button>
             <button class="swatch" data-copy="#044B82" style="--swatch:#044B82;--text:#FFF"><b>#044B82</b><small>700</small></button>
             <button class="swatch" data-copy="#033A64" style="--swatch:#033A64;--text:#FFF"><b>#033A64</b><small>900</small></button>
           </div>
@@ -477,7 +478,7 @@
     </section>
 
     <section id="sistema" class="manual-section">
-      <div class="section-label"><span>06</span><p>Sistema técnico</p></div>
+      <div class="section-label"><span>06</span><p>Sistema tÃ©cnico</p></div>
       <div class="section-content">
         <h2>Separar dados,<br><em>interface e comportamento.</em></h2>
 
@@ -485,8 +486,8 @@
           <article class="rule-card">
             <h3>HTML</h3>
             <ul>
-              <li>Estrutura semântica.</li>
-              <li>Conteúdo institucional e acessível.</li>
+              <li>Estrutura semÃ¢ntica.</li>
+              <li>ConteÃºdo institucional e acessÃ­vel.</li>
               <li>Sem dados repetidos que deveriam vir do JS.</li>
             </ul>
           </article>
@@ -501,19 +502,19 @@
           <article class="rule-card">
             <h3>JavaScript</h3>
             <ul>
-              <li>Interação, dados e renderização dinâmica.</li>
+              <li>InteraÃ§Ã£o, dados e renderizaÃ§Ã£o dinÃ¢mica.</li>
               <li>Three.js isolado em <code>lab-earth.js</code>.</li>
-              <li>Sem credenciais, segredos ou dados sensíveis.</li>
+              <li>Sem credenciais, segredos ou dados sensÃ­veis.</li>
             </ul>
           </article>
         </div>
 
-        <h3 style="margin-top:28px">Contrato mínimo de dados dos núcleos</h3>
+        <h3 style="margin-top:28px">Contrato mÃ­nimo de dados dos nÃºcleos</h3>
         <pre class="code-contract">const LAB_NODES = [
   {
     id: "bh",
     city: "Belo Horizonte",
-    role: "Núcleo central",
+    role: "NÃºcleo central",
     latitude: -19.9167,
     longitude: -43.9345,
     status: "active",
@@ -521,12 +522,12 @@
   }
 ];</pre>
 
-        <h3 style="margin-top:28px">Contrato mínimo de dados de obras</h3>
+        <h3 style="margin-top:28px">Contrato mÃ­nimo de dados de obras</h3>
         <pre class="code-contract">const LAB_WORKS = [
   {
     id: "p01",
     title: "",
-    format: "microcurta de ficção",
+    format: "microcurta de ficÃ§Ã£o",
     durationMaxSeconds: 60,
     status: "development",
     festivalWindow: true,
@@ -537,20 +538,20 @@
     </section>
 
     <section id="home3d" class="manual-section">
-      <div class="section-label"><span>07</span><p>Especificação da Home 3D</p></div>
+      <div class="section-label"><span>07</span><p>EspecificaÃ§Ã£o da Home 3D</p></div>
       <div class="section-content">
-        <h2>O Atlântico é<br><em>o centro da cena.</em></h2>
+        <h2>O AtlÃ¢ntico Ã©<br><em>o centro da cena.</em></h2>
 
         <div class="matrix-table-wrap">
           <table class="matrix-table">
-            <thead><tr><th>Elemento</th><th>Regra</th><th>Não fazer</th><th>Critério de aceite</th></tr></thead>
+            <thead><tr><th>Elemento</th><th>Regra</th><th>NÃ£o fazer</th><th>CritÃ©rio de aceite</th></tr></thead>
             <tbody>
-              <tr><td>Preloader</td><td>Depender do evento de cena pronta; usar tempo mínimo curto.</td><td>Timer arbitrário longo.</td><td>Nunca prender usuário em 99%.</td></tr>
-              <tr><td>Planeta</td><td>Three.js procedural; Atlântico centralizado.</td><td>Globo NASA genérico ou estrelas decorativas.</td><td>Brasil e Portugal reconhecíveis no primeiro frame.</td></tr>
-              <tr><td>Núcleos</td><td>Posição derivada de latitude/longitude; marcadores e legenda HTML apontam para capítulos territoriais.</td><td>Posicionamento visual manual ou acesso exclusivo pelo canvas.</td><td>Adicionar novo núcleo pelos dados e manter destino acessível por mouse, toque e teclado.</td></tr>
-              <tr><td>Rotas</td><td>Famílias de arcos 3D determinísticos, tracejados e recíprocos; BH–Lisboa forma o principal campo atlântico.</td><td>Linha única, sentido dominante, mapa de voos ou excesso de objetos.</td><td>Rede legível, fluxos nos dois sentidos e densidade reduzida no mobile.</td></tr>
-              <tr><td>Texto</td><td>HTML/CSS sobre o canvas.</td><td>Texto institucional renderizado em textura.</td><td>Acessível e selecionável.</td></tr>
-              <tr><td>Login</td><td>Modal visual provisório; futura autenticação real.</td><td>Senha fixa no JavaScript.</td><td>Nenhuma falsa proteção de dados.</td></tr>
+              <tr><td>Preloader</td><td>Depender do evento de cena pronta; usar tempo mÃ­nimo curto.</td><td>Timer arbitrÃ¡rio longo.</td><td>Nunca prender usuÃ¡rio em 99%.</td></tr>
+              <tr><td>Planeta</td><td>Three.js procedural; AtlÃ¢ntico centralizado.</td><td>Globo NASA genÃ©rico ou estrelas decorativas.</td><td>Brasil e Portugal reconhecÃ­veis no primeiro frame.</td></tr>
+              <tr><td>NÃºcleos</td><td>PosiÃ§Ã£o derivada de latitude/longitude; marcadores e legenda HTML apontam para capÃ­tulos territoriais.</td><td>Posicionamento visual manual ou acesso exclusivo pelo canvas.</td><td>Adicionar novo nÃºcleo pelos dados e manter destino acessÃ­vel por mouse, toque e teclado.</td></tr>
+              <tr><td>Rotas</td><td>FamÃ­lias de arcos 3D determinÃ­sticos, tracejados e recÃ­procos; BHâ€“Lisboa forma o principal campo atlÃ¢ntico.</td><td>Linha Ãºnica, sentido dominante, mapa de voos ou excesso de objetos.</td><td>Rede legÃ­vel, fluxos nos dois sentidos e densidade reduzida no mobile.</td></tr>
+              <tr><td>Texto</td><td>HTML/CSS sobre o canvas.</td><td>Texto institucional renderizado em textura.</td><td>AcessÃ­vel e selecionÃ¡vel.</td></tr>
+              <tr><td>Login</td><td>Modal visual provisÃ³rio; futura autenticaÃ§Ã£o real.</td><td>Senha fixa no JavaScript.</td><td>Nenhuma falsa proteÃ§Ã£o de dados.</td></tr>
             </tbody>
           </table>
         </div>
@@ -558,30 +559,30 @@
     </section>
 
     <section id="conteudo" class="manual-section content-rules">
-      <div class="section-label"><span>08</span><p>Conteúdo, direitos e fontes</p></div>
+      <div class="section-label"><span>08</span><p>ConteÃºdo, direitos e fontes</p></div>
       <div class="section-content two-columns">
         <div>
-          <h2>Conteúdo também<br>é <em>produção.</em></h2>
-          <p class="intro">Textos, imagens, mapas, créditos e documentos devem possuir origem conhecida e situação de uso identificável.</p>
+          <h2>ConteÃºdo tambÃ©m<br>Ã© <em>produÃ§Ã£o.</em></h2>
+          <p class="intro">Textos, imagens, mapas, crÃ©ditos e documentos devem possuir origem conhecida e situaÃ§Ã£o de uso identificÃ¡vel.</p>
         </div>
         <div class="do-dont">
           <article>
-            <span>Obrigatório</span>
+            <span>ObrigatÃ³rio</span>
             <ul>
               <li>Registrar autoria e origem de imagens.</li>
-              <li>Verificar licença antes de publicar material de acervo.</li>
-              <li>Manter nomes e créditos padronizados.</li>
-              <li>Distinguir pesquisa institucional de conteúdo de projeto.</li>
-              <li>Registrar autorização quando houver terceiros identificáveis.</li>
+              <li>Verificar licenÃ§a antes de publicar material de acervo.</li>
+              <li>Manter nomes e crÃ©ditos padronizados.</li>
+              <li>Distinguir pesquisa institucional de conteÃºdo de projeto.</li>
+              <li>Registrar autorizaÃ§Ã£o quando houver terceiros identificÃ¡veis.</li>
             </ul>
           </article>
           <article>
-            <span>Não publicar</span>
+            <span>NÃ£o publicar</span>
             <ul>
-              <li>Documentos jurídicos na área pública.</li>
+              <li>Documentos jurÃ­dicos na Ã¡rea pÃºblica.</li>
               <li>Dados pessoais de casting.</li>
               <li>Senhas ou credenciais no frontend.</li>
-              <li>Obra integral durante janela de festival quando houver restrição.</li>
+              <li>Obra integral durante janela de festival quando houver restriÃ§Ã£o.</li>
               <li>Imagem sem origem ou direito de uso verificado.</li>
             </ul>
           </article>
@@ -590,39 +591,39 @@
     </section>
 
     <section id="operacao" class="manual-section operation">
-      <div class="section-label"><span>09</span><p>Operação e versionamento</p></div>
+      <div class="section-label"><span>09</span><p>OperaÃ§Ã£o e versionamento</p></div>
       <div class="section-content">
         <h2>Alterar sem<br><em>perder o sistema.</em></h2>
 
         <div class="file-map">
-          <h3>Mapa mínimo de arquivos</h3>
+          <h3>Mapa mÃ­nimo de arquivos</h3>
           <dl>
-            <div><dt><code>index.html</code></dt><dd>Home 3D e navegação de entrada</dd></div>
+            <div><dt><code>index.html</code></dt><dd>Home 3D e navegaÃ§Ã£o de entrada</dd></div>
             <div><dt><code>styles.css</code></dt><dd>Tokens e estilos compartilhados</dd></div>
-            <div><dt><code>script.js</code></dt><dd>Preloader, modal, navegação e UI geral</dd></div>
-            <div><dt><code>lab-earth.js</code></dt><dd>Cena Three.js e dados geográficos</dd></div>
-            <div><dt><code>logo_laboratorio/logo_laboratorio-paleta-home.png</code></dt><dd>Variante cromática da marca aplicada inicialmente apenas à Home</dd></div>
-            <div><dt><code>painel.html/.css/.js</code></dt><dd>Painel interno provisório</dd></div>
-            <div><dt><code>orcamento_portugal.html</code> e <code>orcamento_brasil.html</code></dt><dd>Matrizes financeiras internas e não indexadas</dd></div>
-            <div><dt><code>orcamento.css/.js</code></dt><dd>Componentes e dados compartilhados dos orçamentos</dd></div>
-            <div><dt><code>regulamento.html</code></dt><dd>Regulamento público vigente</dd></div>
-            <div><dt><code>quem-somos.html/.css</code></dt><dd>Identidade e ecossistema institucional em linguagem editorial-cartográfica</dd></div>
-            <div><dt><code>nucleos.html/.css/.js</code></dt><dd>Coleção de selos territoriais, dossiês, dados centrais, navegação sticky, âncoras e destaque do núcleo de destino</dd></div>
-            <div><dt><code>producao.html/.css</code></dt><dd>Biblioteca pública de referências; sem documentos operacionais internos</dd></div>
-            <div><dt><code>contato.html/.css</code></dt><dd>Contato público</dd></div>
-            <div><dt><code>instrucao_site.html</code></dt><dd>Documento matriz e registro das decisões estruturais</dd></div>
+            <div><dt><code>script.js</code></dt><dd>Preloader, modal, navegaÃ§Ã£o e UI geral</dd></div>
+            <div><dt><code>lab-earth.js</code></dt><dd>Cena Three.js e dados geogrÃ¡ficos</dd></div>
+            <div><dt><code>logo_laboratorio/logo_laboratorio-paleta-home.png</code></dt><dd>Variante cromÃ¡tica da marca aplicada inicialmente apenas Ã  Home</dd></div>
+            <div><dt><code>painel.html/.css/.js</code></dt><dd>Painel interno provisÃ³rio</dd></div>
+            <div><dt><code>orcamento_portugal.html</code> e <code>orcamento_brasil.html</code></dt><dd>Matrizes financeiras internas e nÃ£o indexadas</dd></div>
+            <div><dt><code>orcamento.css/.js</code></dt><dd>Componentes e dados compartilhados dos orÃ§amentos</dd></div>
+            <div><dt><code>regulamento.html</code></dt><dd>Regulamento pÃºblico vigente</dd></div>
+            <div><dt><code>quem-somos.html/.css</code></dt><dd>Identidade e ecossistema institucional em linguagem editorial-cartogrÃ¡fica</dd></div>
+            <div><dt><code>nucleos.html/.css/.js</code></dt><dd>ColeÃ§Ã£o de selos territoriais, dossiÃªs, dados centrais, navegaÃ§Ã£o sticky, Ã¢ncoras e destaque do nÃºcleo de destino</dd></div>
+            <div><dt><code>producao.html/.css</code></dt><dd>Biblioteca pÃºblica de referÃªncias; sem documentos operacionais internos</dd></div>
+            <div><dt><code>contato.html/.css</code></dt><dd>Contato pÃºblico</dd></div>
+            <div><dt><code>instrucao_site.html</code></dt><dd>Documento matriz e registro das decisÃµes estruturais</dd></div>
             <div><dt><code>styles-instrucao.css</code></dt><dd>Sistema visual compartilhado deste documento</dd></div>
-            <div><dt><code>instrucao-site.js</code></dt><dd>Interação de cópia das amostras cromáticas e retorno acessível</dd></div>
+            <div><dt><code>instrucao-site.js</code></dt><dd>InteraÃ§Ã£o de cÃ³pia das amostras cromÃ¡ticas e retorno acessÃ­vel</dd></div>
           </dl>
         </div>
 
         <ol class="workflow">
-          <li><span>01</span><div><h3>Definir intenção</h3><p>Antes de editar, registrar qual problema será resolvido e qual página/componente é responsável.</p></div></li>
-          <li><span>02</span><div><h3>Preservar versão funcional</h3><p>Antes de alteração estrutural, criar commit ou cópia versionada.</p></div></li>
-          <li><span>03</span><div><h3>Alterar a fonte correta</h3><p>Conteúdo no HTML/dados; estilo no CSS; interação no JS; 3D em <code>lab-earth.js</code>.</p></div></li>
-          <li><span>04</span><div><h3>Testar dependências</h3><p>Verificar se IDs, classes, eventos e caminhos de arquivo continuam válidos.</p></div></li>
-          <li><span>05</span><div><h3>QA obrigatório</h3><p>Desktop, tablet, mobile, teclado, reduced motion, erros de console e carregamento.</p></div></li>
-          <li><span>06</span><div><h3>Registrar decisão</h3><p>Atualizar histórico quando a alteração mudar regra, arquitetura, nome, comportamento ou responsabilidade.</p></div></li>
+          <li><span>01</span><div><h3>Definir intenÃ§Ã£o</h3><p>Antes de editar, registrar qual problema serÃ¡ resolvido e qual pÃ¡gina/componente Ã© responsÃ¡vel.</p></div></li>
+          <li><span>02</span><div><h3>Preservar versÃ£o funcional</h3><p>Antes de alteraÃ§Ã£o estrutural, criar commit ou cÃ³pia versionada.</p></div></li>
+          <li><span>03</span><div><h3>Alterar a fonte correta</h3><p>ConteÃºdo no HTML/dados; estilo no CSS; interaÃ§Ã£o no JS; 3D em <code>lab-earth.js</code>.</p></div></li>
+          <li><span>04</span><div><h3>Testar dependÃªncias</h3><p>Verificar se IDs, classes, eventos e caminhos de arquivo continuam vÃ¡lidos.</p></div></li>
+          <li><span>05</span><div><h3>QA obrigatÃ³rio</h3><p>Desktop, tablet, mobile, teclado, reduced motion, erros de console e carregamento.</p></div></li>
+          <li><span>06</span><div><h3>Registrar decisÃ£o</h3><p>Atualizar histÃ³rico quando a alteraÃ§Ã£o mudar regra, arquitetura, nome, comportamento ou responsabilidade.</p></div></li>
         </ol>
       </div>
     </section>
@@ -633,19 +634,19 @@
         <h2>Pronto significa<br><em>testado.</em></h2>
         <div class="qa-grid">
           <article>
-            <h3>Conteúdo</h3>
+            <h3>ConteÃºdo</h3>
             <ul>
-              <li>Títulos, nomes, datas e créditos revisados.</li>
-              <li>Não há placeholders não identificados.</li>
+              <li>TÃ­tulos, nomes, datas e crÃ©ditos revisados.</li>
+              <li>NÃ£o hÃ¡ placeholders nÃ£o identificados.</li>
               <li>Links externos possuem contexto e destino correto.</li>
-              <li>Imagens possuem texto alternativo quando aplicável.</li>
+              <li>Imagens possuem texto alternativo quando aplicÃ¡vel.</li>
             </ul>
           </article>
           <article>
             <h3>Interface</h3>
             <ul>
               <li>390 px, 768 px, 1440 px e 1920 px verificados.</li>
-              <li>Foco visível e navegação por teclado.</li>
+              <li>Foco visÃ­vel e navegaÃ§Ã£o por teclado.</li>
               <li><code>prefers-reduced-motion</code> respeitado.</li>
               <li>Nenhum overflow horizontal inesperado.</li>
             </ul>
@@ -653,19 +654,19 @@
           <article>
             <h3>Performance</h3>
             <ul>
-              <li>Sem assets gigantes não justificados.</li>
+              <li>Sem assets gigantes nÃ£o justificados.</li>
               <li>Pixel ratio do Three.js limitado.</li>
               <li>Preloader possui fallback de erro.</li>
-              <li>Console sem erros críticos.</li>
+              <li>Console sem erros crÃ­ticos.</li>
             </ul>
           </article>
           <article>
-            <h3>Segurança</h3>
+            <h3>SeguranÃ§a</h3>
             <ul>
-              <li>Sem senhas ou tokens no código.</li>
-              <li>Área interna não contém dados sensíveis enquanto não houver autenticação real.</li>
-              <li>Dados pessoais não aparecem em assets públicos.</li>
-              <li>Formulários não prometem segurança inexistente.</li>
+              <li>Sem senhas ou tokens no cÃ³digo.</li>
+              <li>Ãrea interna nÃ£o contÃ©m dados sensÃ­veis enquanto nÃ£o houver autenticaÃ§Ã£o real.</li>
+              <li>Dados pessoais nÃ£o aparecem em assets pÃºblicos.</li>
+              <li>FormulÃ¡rios nÃ£o prometem seguranÃ§a inexistente.</li>
             </ul>
           </article>
         </div>
@@ -673,63 +674,63 @@
     </section>
 
     <section id="governanca" class="manual-section">
-      <div class="section-label"><span>11</span><p>Governança e riscos</p></div>
+      <div class="section-label"><span>11</span><p>GovernanÃ§a e riscos</p></div>
       <div class="section-content">
-        <h2>Decisões precisam<br><em>de memória.</em></h2>
+        <h2>DecisÃµes precisam<br><em>de memÃ³ria.</em></h2>
 
         <div class="risk-register">
-          <div class="risk"><b>Risco 01</b><span>Home voltar a acumular conteúdo institucional e perder a força do 3D.</span><span><strong>Mitigação:</strong> manter a Home como portal e deslocar aprofundamento para páginas próprias.</span></div>
-          <div class="risk"><b>Risco 02</b><span>Duplicação de dados entre HTML, JS e painel.</span><span><strong>Mitigação:</strong> definir estruturas de dados únicas e reutilizáveis.</span></div>
-          <div class="risk"><b>Risco 03</b><span>Confundir “login visual” com proteção real.</span><span><strong>Mitigação:</strong> não armazenar dados sensíveis antes de autenticação/backend.</span></div>
-          <div class="risk"><b>Risco 04</b><span>Uso de imagens de acervos sem rastreabilidade.</span><span><strong>Mitigação:</strong> registrar origem, licença, autor e arquivo-fonte antes da publicação.</span></div>
+          <div class="risk"><b>Risco 01</b><span>Home voltar a acumular conteÃºdo institucional e perder a forÃ§a do 3D.</span><span><strong>MitigaÃ§Ã£o:</strong> manter a Home como portal e deslocar aprofundamento para pÃ¡ginas prÃ³prias.</span></div>
+          <div class="risk"><b>Risco 02</b><span>DuplicaÃ§Ã£o de dados entre HTML, JS e painel.</span><span><strong>MitigaÃ§Ã£o:</strong> definir estruturas de dados Ãºnicas e reutilizÃ¡veis.</span></div>
+          <div class="risk"><b>Risco 03</b><span>Confundir â€œlogin visualâ€ com proteÃ§Ã£o real.</span><span><strong>MitigaÃ§Ã£o:</strong> nÃ£o armazenar dados sensÃ­veis antes de autenticaÃ§Ã£o/backend.</span></div>
+          <div class="risk"><b>Risco 04</b><span>Uso de imagens de acervos sem rastreabilidade.</span><span><strong>MitigaÃ§Ã£o:</strong> registrar origem, licenÃ§a, autor e arquivo-fonte antes da publicaÃ§Ã£o.</span></div>
         </div>
 
-        <h3 style="margin-top:30px">Registro de decisões estruturais</h3>
+        <h3 style="margin-top:30px">Registro de decisÃµes estruturais</h3>
         <div class="change-log">
-          <div class="head">Data</div><div class="head">Decisão</div><div class="head">Impacto</div>
-          <div>ago/2026</div><div>Home dedicada à experiência Three.js com Atlântico centralizado.</div><div>Arquitetura / identidade</div>
-          <div>ago/2026</div><div>Laboratório possui fim em si mesmo; curta pode surgir do processo, sem promessa de continuidade.</div><div>Conteúdo institucional</div>
-          <div>ago/2026</div><div>Primeiro ciclo: cinco meses de produção, de novembro de 2026 a março de 2027, com três obras; abril de 2027 concentra a consolidação e completa seis meses de coordenação geral.</div><div>Regulamento / painel</div>
-          <div>ago/2026</div><div>Distribuição dos produtos audiovisuais coordenada pela equipe do FabLab Acousmonium.</div><div>Obras / circulação</div>
-          <div>ago/2026</div><div>Publicação integral ocorre após principal janela estratégica de festivais, conforme direitos aplicáveis.</div><div>Distribuição / YouTube</div>
-          <div>ago/2026</div><div>Área interna inicia com localStorage; autenticação real fica para fase posterior.</div><div>Tecnologia / segurança</div>
-          <div>ago/2026</div><div>“Diferentes núcleos produzem partes de uma mesma cena” passa a orientar o modelo de co-realização audiovisual distribuída.</div><div>Método / conteúdo institucional</div>
-          <div>ago/2026</div><div>Orçamentos de Portugal e Brasil passam a integrar a área interna; apenas a referência global de € 8.000 para seis meses de coordenação possui valor inicial registrado.</div><div>Planejamento financeiro</div>
-          <div>ago/2026</div><div>A base institucional é apresentada pelo Núcleo de Tecnologias do Espetáculo Annette Vande Gorne, pelo Fab Lab Acousmonium e pela Cooperativa dos Empreendedores de Belo Horizonte.</div><div>Identidade institucional</div>
-          <div>ago/2026</div><div>As conexões do globo passam a formar corredores recíprocos com curvas próximas, tracejados, respiração temporal e sinais dessincronizados nos dois sentidos; o mobile utiliza uma malha reduzida.</div><div>Home 3D / comportamento</div>
-          <div>ago/2026</div><div>A página pública Produção passa a reunir documentos de referência de Paula Togni e do campo de pesquisa associado a Annette Vande Gorne, mantendo materiais operacionais na área interna.</div><div>Arquitetura / conteúdo público</div>
-          <div>ago/2026</div><div>Os marcadores do planeta funcionam como links para capítulos territoriais da página Núcleos, com alternativa HTML acessível na Home.</div><div>Home 3D / arquitetura territorial</div>
-          <div>ago/2026</div><div>A página Quem Somos passa a aplicar a paleta oficial e a linguagem editorial-cartográfica, organiza o conteúdo em capítulos técnicos e remove atribuições não confirmadas aos núcleos; a autonomia do Laboratório também substitui a progressão obrigatória até o longa.</div><div>Identidade institucional / conteúdo / interface</div>
-          <div>ago/2026</div><div>A marca gráfica do Laboratório recebe uma variante cromática específica para o fundo escuro e passa a integrar o cabeçalho da Home; sua adoção em outras páginas permanece pendente de avaliação.</div><div>Home 3D / identidade visual</div>
-          <div>ago/2026</div><div>Lisboa passa a abrir a ordem editorial dos territórios na apresentação da Home, por decisão estratégica da coordenação, sem alterar a estrutura dos núcleos, suas coordenadas ou a hierarquia técnica da rede.</div><div>Home 3D / estratégia editorial</div>
-          <div>ago/2026</div><div>A página Quem Somos deve conter um fluxograma do ecossistema institucional do projeto, diferenciando funções e responsabilidades entre Cooperativa, Núcleo, FabLab, Onça Lince, núcleos territoriais, obras e circulação.</div><div>Quem Somos / arquitetura institucional</div>
-          <div>ago/2026</div><div>O site do Onça Lince não deve ser interpretado como canal oficial de comunicação institucional das demais estruturas.</div><div>Governança / responsabilidade editorial</div>
-          <div>ago/2026</div><div>A página Núcleos passa a operar como coleção de selos territoriais: cada selo abre um dossiê de pessoas, competências, infraestrutura, relações e produções; os núcleos são pontos de articulação, não filiais ou representações formais.</div><div>Núcleos / identidade / governança</div>
+          <div class="head">Data</div><div class="head">DecisÃ£o</div><div class="head">Impacto</div>
+          <div>ago/2026</div><div>Home dedicada Ã  experiÃªncia Three.js com AtlÃ¢ntico centralizado.</div><div>Arquitetura / identidade</div>
+          <div>ago/2026</div><div>LaboratÃ³rio possui fim em si mesmo; curta pode surgir do processo, sem promessa de continuidade.</div><div>ConteÃºdo institucional</div>
+          <div>ago/2026</div><div>Primeiro ciclo: cinco meses de produÃ§Ã£o, de novembro de 2026 a marÃ§o de 2027, com trÃªs obras; abril de 2027 concentra a consolidaÃ§Ã£o e completa seis meses de coordenaÃ§Ã£o geral.</div><div>Regulamento / painel</div>
+          <div>ago/2026</div><div>DistribuiÃ§Ã£o dos produtos audiovisuais coordenada pela equipe do FabLab Acousmonium.</div><div>Obras / circulaÃ§Ã£o</div>
+          <div>ago/2026</div><div>PublicaÃ§Ã£o integral ocorre apÃ³s principal janela estratÃ©gica de festivais, conforme direitos aplicÃ¡veis.</div><div>DistribuiÃ§Ã£o / YouTube</div>
+          <div>ago/2026</div><div>Ãrea interna inicia com localStorage; autenticaÃ§Ã£o real fica para fase posterior.</div><div>Tecnologia / seguranÃ§a</div>
+          <div>ago/2026</div><div>â€œDiferentes nÃºcleos produzem partes de uma mesma cenaâ€ passa a orientar o modelo de co-realizaÃ§Ã£o audiovisual distribuÃ­da.</div><div>MÃ©todo / conteÃºdo institucional</div>
+          <div>ago/2026</div><div>OrÃ§amentos de Portugal e Brasil passam a integrar a Ã¡rea interna; apenas a referÃªncia global de â‚¬ 8.000 para seis meses de coordenaÃ§Ã£o possui valor inicial registrado.</div><div>Planejamento financeiro</div>
+          <div>ago/2026</div><div>A base institucional Ã© apresentada pelo NÃºcleo de Tecnologias do EspetÃ¡culo Annette Vande Gorne, pelo Fab Lab Acousmonium e pela Cooperativa dos Empreendedores de Belo Horizonte.</div><div>Identidade institucional</div>
+          <div>ago/2026</div><div>As conexÃµes do globo passam a formar corredores recÃ­procos com curvas prÃ³ximas, tracejados, respiraÃ§Ã£o temporal e sinais dessincronizados nos dois sentidos; o mobile utiliza uma malha reduzida.</div><div>Home 3D / comportamento</div>
+          <div>ago/2026</div><div>A pÃ¡gina pÃºblica ProduÃ§Ã£o passa a reunir documentos de referÃªncia de Paula Togni e do campo de pesquisa associado a Annette Vande Gorne, mantendo materiais operacionais na Ã¡rea interna.</div><div>Arquitetura / conteÃºdo pÃºblico</div>
+          <div>ago/2026</div><div>Os marcadores do planeta funcionam como links para capÃ­tulos territoriais da pÃ¡gina NÃºcleos, com alternativa HTML acessÃ­vel na Home.</div><div>Home 3D / arquitetura territorial</div>
+          <div>ago/2026</div><div>A pÃ¡gina Quem Somos passa a aplicar a paleta oficial e a linguagem editorial-cartogrÃ¡fica, organiza o conteÃºdo em capÃ­tulos tÃ©cnicos e remove atribuiÃ§Ãµes nÃ£o confirmadas aos nÃºcleos; a autonomia do LaboratÃ³rio tambÃ©m substitui a progressÃ£o obrigatÃ³ria atÃ© o longa.</div><div>Identidade institucional / conteÃºdo / interface</div>
+          <div>ago/2026</div><div>A marca grÃ¡fica do LaboratÃ³rio recebe uma variante cromÃ¡tica especÃ­fica para o fundo escuro e passa a integrar o cabeÃ§alho da Home; sua adoÃ§Ã£o em outras pÃ¡ginas permanece pendente de avaliaÃ§Ã£o.</div><div>Home 3D / identidade visual</div>
+          <div>ago/2026</div><div>Lisboa passa a abrir a ordem editorial dos territÃ³rios na apresentaÃ§Ã£o da Home, por decisÃ£o estratÃ©gica da coordenaÃ§Ã£o, sem alterar a estrutura dos nÃºcleos, suas coordenadas ou a hierarquia tÃ©cnica da rede.</div><div>Home 3D / estratÃ©gia editorial</div>
+          <div>ago/2026</div><div>A pÃ¡gina Quem Somos deve conter um fluxograma do ecossistema institucional do projeto, diferenciando funÃ§Ãµes e responsabilidades entre Cooperativa, NÃºcleo, FabLab, OnÃ§a Lince, nÃºcleos territoriais, obras e circulaÃ§Ã£o.</div><div>Quem Somos / arquitetura institucional</div>
+          <div>ago/2026</div><div>O site do OnÃ§a Lince nÃ£o deve ser interpretado como canal oficial de comunicaÃ§Ã£o institucional das demais estruturas.</div><div>GovernanÃ§a / responsabilidade editorial</div>
+          <div>ago/2026</div><div>A pÃ¡gina NÃºcleos passa a operar como coleÃ§Ã£o de selos territoriais: cada selo abre um dossiÃª de pessoas, competÃªncias, infraestrutura, relaÃ§Ãµes e produÃ§Ãµes; os nÃºcleos sÃ£o pontos de articulaÃ§Ã£o, nÃ£o filiais ou representaÃ§Ãµes formais.</div><div>NÃºcleos / identidade / governanÃ§a</div>
         </div>
       </div>
     </section>
 
     <section class="release-checklist">
       <div>
-        <p class="overline">Checklist de mudança estrutural</p>
+        <p class="overline">Checklist de mudanÃ§a estrutural</p>
         <h2>Antes de<br><em>publicar.</em></h2>
       </div>
       <ul>
-        <li>A alteração está coerente com a matriz de páginas?</li>
-        <li>A fonte correta de dados/conteúdo foi alterada?</li>
-        <li>Arquivos antigos não foram sobrescritos sem necessidade?</li>
-        <li>Direitos e créditos estão documentados?</li>
+        <li>A alteraÃ§Ã£o estÃ¡ coerente com a matriz de pÃ¡ginas?</li>
+        <li>A fonte correta de dados/conteÃºdo foi alterada?</li>
+        <li>Arquivos antigos nÃ£o foram sobrescritos sem necessidade?</li>
+        <li>Direitos e crÃ©ditos estÃ£o documentados?</li>
         <li>Mobile, teclado e reduced motion foram testados?</li>
-        <li>A decisão precisa entrar no histórico acima?</li>
+        <li>A decisÃ£o precisa entrar no histÃ³rico acima?</li>
       </ul>
-      <a href="index.html">Abrir Home atual ↗</a>
+      <a href="index.html">Abrir Home atual â†—</a>
     </section>
   </main>
 
   <footer class="manual-footer">
-    <span>Laboratório de Co-realização Audiovisual</span>
-    <span>Documento matriz do site · v2.0</span>
-    <a href="#topo">Voltar ao topo ↑</a>
+    <span>LaboratÃ³rio de Co-realizaÃ§Ã£o Audiovisual</span>
+    <span>Documento matriz do site Â· v2.0</span>
+    <a href="#topo">Voltar ao topo â†‘</a>
   </footer>
 
   <div class="copy-notice" role="status" aria-live="polite"></div>

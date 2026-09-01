@@ -1,0 +1,427 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Rede de ProduÃ§Ã£o ArtÃ­stica</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    :root{
+      --bg:#090c12;
+      --panel:#121824;
+      --line:rgba(255,255,255,.1);
+      --text:#f5f7fb;
+      --muted:#a7b2c5;
+      --cyan:#35dcff;
+      --lime:#c7ff3f;
+      --pink:#ff5dca;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+
+    body{
+      font-family:Inter,sans-serif;
+      background:
+        radial-gradient(circle at 10% 10%,rgba(53,220,255,.13),transparent 25%),
+        radial-gradient(circle at 90% 20%,rgba(255,93,202,.1),transparent 25%),
+        var(--bg);
+      color:var(--text);
+    }
+
+    .container{
+      width:min(1250px,calc(100% - 40px));
+      margin:auto;
+    }
+
+    header{
+      position:sticky;
+      top:0;
+      z-index:20;
+      background:rgba(9,12,18,.85);
+      backdrop-filter:blur(15px);
+      border-bottom:1px solid var(--line);
+    }
+
+    header .container{
+      min-height:70px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+    }
+
+    nav a{
+      color:var(--muted);
+      text-decoration:none;
+      margin-left:18px;
+    }
+
+    section{padding:65px 0}
+
+    .glass{
+      background:rgba(18,24,36,.82);
+      border:1px solid var(--line);
+      border-radius:26px;
+      padding:32px;
+      backdrop-filter:blur(18px);
+    }
+
+    h1,h2,h3{
+      font-family:"Space Grotesk",sans-serif;
+    }
+
+    h1{
+      font-size:clamp(3rem,8vw,6rem);
+      line-height:.95;
+      margin:20px 0;
+    }
+
+    h2{
+      font-size:clamp(2rem,4vw,3.4rem);
+      margin-bottom:20px;
+    }
+
+    .gradient{
+      background:linear-gradient(135deg,var(--lime),var(--cyan),var(--pink));
+      background-clip:text;
+      -webkit-background-clip:text;
+      color:transparent;
+    }
+
+    p{
+      color:var(--muted);
+      line-height:1.7;
+    }
+
+    .offers{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:16px;
+      margin-top:30px;
+    }
+
+    .card{
+      background:var(--panel);
+      border:1px solid var(--line);
+      border-radius:20px;
+      padding:22px;
+    }
+
+    .card i{
+      color:var(--cyan);
+      margin-bottom:20px;
+    }
+
+    .card h3{
+      margin-bottom:8px;
+    }
+
+    .person{
+      color:var(--cyan);
+      font-size:.9rem;
+      margin-bottom:15px;
+    }
+
+    .network{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:25px;
+      align-items:center;
+    }
+
+    .network-map{
+      min-height:500px;
+      position:relative;
+      border:1px solid var(--line);
+      border-radius:24px;
+      background:rgba(255,255,255,.025);
+    }
+
+    .center{
+      position:absolute;
+      left:50%;
+      top:50%;
+      transform:translate(-50%,-50%);
+      width:160px;
+      height:160px;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      text-align:center;
+      background:linear-gradient(135deg,var(--lime),var(--cyan));
+      color:#081016;
+      font-weight:700;
+    }
+
+    .node{
+      position:absolute;
+      width:160px;
+      background:#131b29;
+      border:1px solid var(--line);
+      border-radius:15px;
+      padding:12px;
+    }
+
+    .n1{top:5%;left:50%;transform:translateX(-50%)}
+    .n2{top:30%;right:3%}
+    .n3{bottom:7%;right:12%}
+    .n4{bottom:7%;left:12%}
+    .n5{top:30%;left:3%}
+    .n6{bottom:2%;left:50%;transform:translateX(-50%)}
+
+    .question{
+      font-size:clamp(2rem,4vw,4rem);
+      line-height:1.05;
+      margin-top:20px;
+    }
+
+    .nodes{
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      margin-top:25px;
+    }
+
+    .nodes a{
+      padding:12px 16px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      color:white;
+      text-decoration:none;
+    }
+
+    @media(max-width:900px){
+      .offers{grid-template-columns:1fr 1fr}
+      .network{grid-template-columns:1fr}
+    }
+
+    @media(max-width:650px){
+      .offers{grid-template-columns:1fr}
+      nav{display:none}
+      .network-map{min-height:650px}
+    }
+  </style>
+  <script src="auth.js" defer></script>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <strong>ARTISTIC PRODUCTION NETWORK</strong>
+
+    <nav>
+      <a href="#ofertas">Ofertas</a>
+      <a href="#rede">Rede</a>
+      <a href="#zoe">Zoe</a>
+      <a href="berlim.html">Berlin â†’</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section>
+  <div class="container">
+    <div class="glass">
+
+      <small>WHAT WE HAVE</small>
+
+      <h1>
+        Uma rede de<br>
+        <span class="gradient">produÃ§Ã£o artÃ­stica.</span>
+      </h1>
+
+      <p>
+        JÃ¡ possuÃ­mos competÃªncias criativas, tÃ©cnicas, institucionais
+        e estratÃ©gicas capazes de desenvolver um projeto artÃ­stico
+        desde sua criaÃ§Ã£o atÃ© sua circulaÃ§Ã£o.
+      </p>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="ofertas">
+  <div class="container">
+
+    <h2>
+      Seis competÃªncias.<br>
+      <span class="gradient">Uma capacidade integrada.</span>
+    </h2>
+
+    <div class="offers">
+
+      <div class="card">
+        <i data-lucide="music"></i>
+        <h3>ComposiÃ§Ã£o e Curadoria Musical</h3>
+        <div class="person">AndrÃ© SimÃµes</div>
+        <p>CriaÃ§Ã£o musical, repertÃ³rio e articulaÃ§Ã£o com intÃ©rpretes.</p>
+      </div>
+
+      <div class="card">
+        <i data-lucide="waves"></i>
+        <h3>Artes Visuais, Som e EletrÃ´nica Criativa</h3>
+        <div class="person">Caio Rodrigues</div>
+        <p>Imagem, desenho de som, interfaces e tecnologia aplicada.</p>
+      </div>
+
+      <div class="card">
+        <i data-lucide="workflow"></i>
+        <h3>Planejamento e CoordenaÃ§Ã£o TÃ©cnica</h3>
+        <div class="person">Pedro SebastiÃ£o</div>
+        <p>Escalonamento, infraestrutura e execuÃ§Ã£o tÃ©cnica.</p>
+      </div>
+
+      <div class="card">
+        <i data-lucide="scale"></i>
+        <h3>GestÃ£o JurÃ­dica e Internacional</h3>
+        <div class="person">Cooperativa dos Empreendedores</div>
+        <p>Direitos, contratos, jurÃ­dico, contÃ¡bil e administrativo.</p>
+      </div>
+
+      <div class="card">
+        <i data-lucide="file-stack"></i>
+        <h3>Arquitetura Institucional e Relatoria</h3>
+        <div class="person">Augusto CÃ©sar de Almeida</div>
+        <p>GovernanÃ§a, documentaÃ§Ã£o e memÃ³ria dos processos.</p>
+      </div>
+
+      <div class="card">
+        <i data-lucide="chart-no-axes-combined"></i>
+        <h3>Marketing e Planejamento EstratÃ©gico</h3>
+        <div class="person">Junior</div>
+        <p>Posicionamento, mercado, comunicaÃ§Ã£o e circulaÃ§Ã£o.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="rede">
+  <div class="container">
+
+    <div class="glass network">
+
+      <div>
+        <small>HOW IT CONNECTS</small>
+
+        <h2>
+          A rede existe<br>
+          <span class="gradient">na articulaÃ§Ã£o.</span>
+        </h2>
+
+        <p>
+          Cada competÃªncia pode operar de forma independente.
+          Quando sÃ£o articuladas em torno de um projeto,
+          passam a constituir uma infraestrutura integrada de produÃ§Ã£o.
+        </p>
+      </div>
+
+
+      <div class="network-map">
+
+        <div class="center">
+          ARTISTIC<br>
+          PRODUCTION<br>
+          NETWORK
+        </div>
+
+        <div class="node n1">
+          <strong>MÃºsica</strong><br>
+          AndrÃ©
+        </div>
+
+        <div class="node n2">
+          <strong>TÃ©cnica</strong><br>
+          Pedro
+        </div>
+
+        <div class="node n3">
+          <strong>EstratÃ©gia</strong><br>
+          Junior
+        </div>
+
+        <div class="node n4">
+          <strong>Institucional</strong><br>
+          Augusto
+        </div>
+
+        <div class="node n5">
+          <strong>Visual / Som / Tecnologia</strong><br>
+          Caio
+        </div>
+
+        <div class="node n6">
+          <strong>GestÃ£o</strong><br>
+          Cooperativa
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="zoe">
+  <div class="container">
+
+    <div class="glass">
+
+      <small>PRODUCT DESIGN / WORKING SESSION</small>
+
+      <h2>
+        O prÃ³ximo passo<br>
+        <span class="gradient">Ã© desenhar o produto.</span>
+      </h2>
+
+      <p>
+        JÃ¡ identificamos os componentes e sua capacidade de articulaÃ§Ã£o.
+        Agora precisamos entender como esta rede deve ser organizada,
+        apresentada, acessada e percebida pelo mercado.
+      </p>
+
+      <div class="question">
+        Como transformamos esta rede em algo que um artista,
+        instituiÃ§Ã£o ou coprodutor consiga compreender e acessar?
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<section>
+  <div class="container">
+
+    <small>NETWORK NODES</small>
+
+    <div class="nodes">
+      <a href="berlim.html">Berlin â†’</a>
+      <a href="#">Portugal â†’</a>
+      <a href="#">Brazil â†’</a>
+      <a href="#">Los Angeles â†’</a>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<script>
+  lucide.createIcons();
+</script>
+
+</body>
+</html>

@@ -1,11 +1,11 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Protótipo cartográfico 3D do Laboratório de Co-realização Audiovisual entre Brasil e Portugal.">
+  <meta name="description" content="ProtÃ³tipo cartogrÃ¡fico 3D do LaboratÃ³rio de Co-realizaÃ§Ã£o Audiovisual entre Brasil e Portugal.">
   <meta name="theme-color" content="#17120f">
-  <title>Protótipo 01 · Atlas 3D · Laboratório de Co-realização</title>
+  <title>ProtÃ³tipo 01 Â· Atlas 3D Â· LaboratÃ³rio de Co-realizaÃ§Ã£o</title>
   <link rel="stylesheet" href="lab-home-prototipo.css">
   <script type="importmap">
     {
@@ -15,33 +15,34 @@
       }
     }
   </script>
+  <script src="auth.js" defer></script>
 </head>
 <body>
   <main>
-  <section class="prototype-shell" aria-label="Abertura cartográfica interativa">
-    <canvas id="lab-earth" aria-label="Planeta Terra tridimensional interativo, centrado no Atlântico, com os núcleos do Laboratório no Brasil e em Portugal"></canvas>
+  <section class="prototype-shell" aria-label="Abertura cartogrÃ¡fica interativa">
+    <canvas id="lab-earth" aria-label="Planeta Terra tridimensional interativo, centrado no AtlÃ¢ntico, com os nÃºcleos do LaboratÃ³rio no Brasil e em Portugal"></canvas>
 
     <header class="identity-block">
       <div class="identity-mark" aria-hidden="true"><span></span></div>
       <div>
-        <p class="edition">Atlas de co-realização · protótipo 01</p>
-        <h1>Laboratório<br>de Co-realização<br><em>Audiovisual</em></h1>
-        <p class="locations">Belo Horizonte · Goiânia · Anápolis · Lisboa</p>
-        <p class="statement">Pesquisa, experimentação e produção audiovisual em rede.</p>
+        <p class="edition">Atlas de co-realizaÃ§Ã£o Â· protÃ³tipo 01</p>
+        <h1>LaboratÃ³rio<br>de Co-realizaÃ§Ã£o<br><em>Audiovisual</em></h1>
+        <p class="locations">Belo Horizonte Â· GoiÃ¢nia Â· AnÃ¡polis Â· Lisboa</p>
+        <p class="statement">Pesquisa, experimentaÃ§Ã£o e produÃ§Ã£o audiovisual em rede.</p>
       </div>
     </header>
 
     <div class="system-status" aria-label="Estado do instrumento">
       <span><i></i> Instrumento ativo</span>
-      <span>WebGL · Three.js</span>
-      <a href="instrucao_site.html">Manual ↗</a>
+      <span>WebGL Â· Three.js</span>
+      <a href="instrucao_site.html">Manual â†—</a>
     </div>
 
-    <aside class="atlas-labels" aria-label="Referências cartográficas">
-      <span class="atlantic-label">Atlântico</span>
-      <span class="coordinate coordinate-n">38°43′N</span>
-      <span class="coordinate coordinate-w">09°08′W</span>
-      <span class="axis-label">BR ↔ PT</span>
+    <aside class="atlas-labels" aria-label="ReferÃªncias cartogrÃ¡ficas">
+      <span class="atlantic-label">AtlÃ¢ntico</span>
+      <span class="coordinate coordinate-n">38Â°43â€²N</span>
+      <span class="coordinate coordinate-w">09Â°08â€²W</span>
+      <span class="axis-label">BR â†” PT</span>
       <span class="scale-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
     </aside>
 
@@ -51,13 +52,13 @@
     </div>
 
     <div class="process-legend" aria-label="Percurso do projeto">
-      <span>Processo 01—04</span>
-      <p>laboratório <i>→</i> obras ultracurtas <i>→</i> curta <i>→</i> longa</p>
+      <span>Processo 01â€”04</span>
+      <p>laboratÃ³rio <i>â†’</i> obras ultracurtas <i>â†’</i> curta <i>â†’</i> longa</p>
     </div>
 
     <div class="data-note">
       <span>Camada 01</span>
-      <p>Cartografia vetorial provisória</p>
+      <p>Cartografia vetorial provisÃ³ria</p>
     </div>
 
     <div id="node-tooltip" class="node-tooltip" role="status" aria-live="polite">
@@ -68,20 +69,20 @@
 
     <div class="loading-state" aria-live="polite">
       <span></span>
-      <p>Construindo instrumento cartográfico</p>
+      <p>Construindo instrumento cartogrÃ¡fico</p>
     </div>
 
     <noscript>
-      <p class="webgl-message">Este protótipo precisa de JavaScript para construir o planeta tridimensional.</p>
+      <p class="webgl-message">Este protÃ³tipo precisa de JavaScript para construir o planeta tridimensional.</p>
     </noscript>
   </section>
 
   <section class="prototype-caption" aria-labelledby="caption-title">
-    <p class="caption-index">01 · Território em rede</p>
-    <h2 id="caption-title">O Atlântico como<br><em>espaço de encontro.</em></h2>
+    <p class="caption-index">01 Â· TerritÃ³rio em rede</p>
+    <h2 id="caption-title">O AtlÃ¢ntico como<br><em>espaÃ§o de encontro.</em></h2>
     <div class="caption-copy">
-      <p>Uma abertura horizontal que apresenta o laboratório pela geografia de suas relações: quatro núcleos, dois países e um processo audiovisual compartilhado.</p>
-      <a href="instrucao_site.html">Consultar sistema visual ↗</a>
+      <p>Uma abertura horizontal que apresenta o laboratÃ³rio pela geografia de suas relaÃ§Ãµes: quatro nÃºcleos, dois paÃ­ses e um processo audiovisual compartilhado.</p>
+      <a href="instrucao_site.html">Consultar sistema visual â†—</a>
     </div>
   </section>
   </main>

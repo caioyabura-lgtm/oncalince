@@ -1,0 +1,138 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111917">
+  <meta name="description" content="LaboratÃ³rio de Co-realizaÃ§Ã£o Audiovisual â€” uma rede de pesquisa e produÃ§Ã£o entre Brasil, Portugal e Alemanha.">
+  <title>LaboratÃ³rio de Co-realizaÃ§Ã£o Audiovisual</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.161.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script src="auth.js" defer></script>
+</head>
+<body class="home-portal">
+  <div id="preloader" class="portal-preloader" role="status" aria-live="polite" aria-label="Carregando a experiÃªncia 3D">
+    <div class="preloader-grid" aria-hidden="true"></div>
+    <div class="preloader-content">
+      <div class="preloader-index" aria-hidden="true">BRâ€”PT / 00.00</div>
+      <p class="preloader-title">
+        <span>LaboratÃ³rio de</span>
+        <span>Co-realizaÃ§Ã£o</span>
+        <span>Audiovisual</span>
+      </p>
+      <div class="preloader-readout">
+        <span>Carregando sistema</span>
+        <strong id="loading-percent">00%</strong>
+      </div>
+      <div class="preloader-track" aria-hidden="true">
+        <span id="loading-bar"></span>
+      </div>
+    </div>
+  </div>
+
+  <main class="portal-stage" aria-label="Portal do LaboratÃ³rio de Co-realizaÃ§Ã£o Audiovisual">
+    <canvas id="lab-earth" aria-label="Globo terrestre interativo com conexÃµes entre Brasil, Portugal e Alemanha"></canvas>
+    <div class="portal-atmosphere" aria-hidden="true"></div>
+    <div class="portal-frame" aria-hidden="true"></div>
+
+    <header class="portal-header">
+      <a class="portal-wordmark" href="index.html" aria-label="LaboratÃ³rio de Co-realizaÃ§Ã£o Audiovisual â€” inÃ­cio">
+        <span class="portal-logo-symbol" aria-hidden="true">
+          <img class="portal-logo-image" src="logo_laboratorio/logo_laboratorio-paleta-home.png" alt="" width="1254" height="1254">
+        </span>
+        <span class="portal-wordmark-text">
+          <span>LaboratÃ³rio</span>
+          <span>de Co-realizaÃ§Ã£o</span>
+          <span>Audiovisual</span>
+        </span>
+      </a>
+
+      <button class="portal-menu-toggle" type="button" aria-expanded="false" aria-controls="portal-navigation">
+        <span>Menu</span>
+        <span class="menu-lines" aria-hidden="true"></span>
+      </button>
+
+      <nav id="portal-navigation" class="portal-navigation" aria-label="NavegaÃ§Ã£o principal">
+        <a href="quem-somos.html">Quem somos</a>
+        <a href="nucleos.html">NÃºcleos</a>
+        <a href="producao.html">ProduÃ§Ã£o</a>
+        <a href="regulamento.html">Regulamento</a>
+        <a href="contato.html">Contato</a>
+        <a href="https://www.instagram.com/fablab.acousmonium/" target="_blank" rel="noopener noreferrer" aria-label="Fablab Acousmonium no Instagram, abre em nova aba">Fablab â†—</a>
+        <a class="portal-login-open" href="interno.html">Entrar</a>
+      </nav>
+    </header>
+
+    <section class="portal-identity" aria-label="ApresentaÃ§Ã£o">
+      <p class="portal-eyebrow">Diferentes nÃºcleos produzem partes de uma mesma cena.</p>
+      <h1>
+        <span>LaboratÃ³rio</span>
+        <span>de Co-realizaÃ§Ã£o</span>
+        <span>Audiovisual</span>
+      </h1>
+      <nav class="portal-locations" aria-label="NÃºcleos e articulaÃ§Ãµes por territÃ³rio">
+        <a href="nucleos.html#lisboa">Lisboa</a><span aria-hidden="true">Â·</span>
+        <a href="nucleos.html#belo-horizonte">Belo Horizonte</a><span aria-hidden="true">Â·</span>
+        <a href="nucleos.html#goiania">GoiÃ¢nia</a><span aria-hidden="true">Â·</span>
+        <a href="nucleos.html#anapolis">AnÃ¡polis</a><span aria-hidden="true">Â·</span>
+        <span aria-label="Berlim, articulaÃ§Ã£o internacional em desenvolvimento">Berlim</span>
+      </nav>
+    </section>
+
+  
+
+    <p id="interaction-hint" class="interaction-hint">
+      <span class="desktop-hint">Arraste para explorar</span>
+      <span class="mobile-hint">Toque e arraste</span>
+    </p>
+
+    <div class="portal-process" aria-label="Ciclo do laboratÃ³rio">
+      <span>pesquisa</span><i aria-hidden="true">â†’</i>
+      <span>laboratÃ³rio</span><i aria-hidden="true">â†’</i>
+      <span>obras</span><i aria-hidden="true">â†’</i>
+      <span>circulaÃ§Ã£o</span>
+    </div>
+
+    <div id="node-tooltip" class="node-tooltip" role="status" aria-live="polite" aria-hidden="true">
+      <span class="tooltip-coordinate"></span>
+      <strong></strong>
+      <p></p>
+      <span class="tooltip-action">Explorar nÃºcleo â†—</span>
+    </div>
+
+    <p id="earth-fallback" class="earth-fallback" hidden>
+      VisualizaÃ§Ã£o 3D indisponÃ­vel neste dispositivo. A navegaÃ§Ã£o permanece acessÃ­vel.
+    </p>
+  </main>
+
+  <div id="login-modal" class="login-layer" hidden>
+    <div class="login-backdrop" data-login-close aria-hidden="true"></div>
+    <section class="login-panel" role="dialog" aria-modal="true" aria-labelledby="login-title" tabindex="-1">
+      <button class="login-close" type="button" data-login-close aria-label="Fechar acesso ao painel">Ã—</button>
+      <p class="login-kicker">Ãrea interna Â· equipe do laboratÃ³rio</p>
+      <h2 id="login-title">Acessar o painel</h2>
+      <form id="login-form" novalidate>
+        <label for="login-email">E-mail</label>
+        <input id="login-email" name="email" type="email" autocomplete="username" inputmode="email" required>
+
+        <label for="login-password">Senha</label>
+        <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+
+        <p id="login-error" class="login-error" role="alert" aria-live="assertive"></p>
+        <button class="login-submit" type="submit">Acessar painel</button>
+      </form>
+      <p class="login-note">Acesso demonstrativo. A autenticaÃ§Ã£o segura serÃ¡ integrada em uma etapa futura.</p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+  <script type="module" src="lab-earth.js"></script>
+</body>
+</html>

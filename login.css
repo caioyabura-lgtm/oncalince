@@ -1,0 +1,104 @@
+:root {
+  --ground: #17120f;
+  --ground-soft: #211a16;
+  --paper: #fff8ed;
+  --muted: rgba(255, 248, 237, .62);
+  --line: rgba(255, 248, 237, .2);
+  --orange: #ffab3b;
+  --sans: "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --serif: Georgia, "Times New Roman", serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  color: var(--paper);
+  background:
+    radial-gradient(circle at 70% 42%, rgba(6, 94, 162, .15), transparent 32%),
+    linear-gradient(135deg, var(--ground-soft), var(--ground) 62%);
+  font-family: var(--sans);
+}
+
+.login-shell {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: clamp(24px, 5vw, 72px);
+}
+
+.login-card {
+  width: min(430px, 100%);
+}
+
+.login-card h1 {
+  margin: 0 0 42px;
+  color: var(--paper);
+  font: 400 clamp(2.1rem, 6vw, 4rem)/.95 var(--serif);
+}
+
+.site-login-form {
+  display: grid;
+  gap: 11px;
+}
+
+.site-login-form label {
+  color: var(--orange);
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+
+.site-login-form input {
+  width: 100%;
+  height: 52px;
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--paper);
+  font: inherit;
+  font-size: 1.1rem;
+}
+
+.site-login-form input:focus {
+  border-color: var(--orange);
+}
+
+.site-login-error {
+  min-height: 18px;
+  margin: 2px 0 0;
+  color: #ef8aa8;
+  font-size: .72rem;
+}
+
+.site-login-form button {
+  min-height: 50px;
+  margin-top: 4px;
+  border: 1px solid var(--orange);
+  background: var(--orange);
+  color: var(--ground);
+  cursor: pointer;
+  font: inherit;
+  font-size: .68rem;
+  font-weight: 900;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.site-login-form button:hover,
+.site-login-form button:focus-visible {
+  background: transparent;
+  color: var(--orange);
+}
+
+:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 4px;
+}
