@@ -1,0 +1,1895 @@
+{
+    "projeto": "Onça Lince",
+    "data_auditoria": "2026-09-01T11:53:20.707600",
+    "blender_version": "3.6.23",
+    "arquivo_blend": "C:\\Users\\Caio\\Documents\\cooperativa\\coproducao_internacional\\oncalince_goethe_web.blend",
+    "resumo": {
+        "objetos_total": 46,
+        "meshes": 0,
+        "vertices_total": 0,
+        "faces_total": 0,
+        "materiais": 4,
+        "imagens": 2,
+        "colecoes": 9
+    },
+    "objetos": [
+        {
+            "nome": "Light",
+            "tipo": "LIGHT",
+            "colecoes": [
+                "Collection"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                2.56994,
+                -0.67128,
+                5.90386
+            ],
+            "rotation": [
+                0.65033,
+                0.05522,
+                1.86639
+            ],
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "dimensions": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [],
+            "alertas": [
+                "Rotação não aplicada"
+            ]
+        },
+        {
+            "nome": "Camera",
+            "tipo": "CAMERA",
+            "colecoes": [
+                "Collection"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                0.0,
+                0.53273,
+                4.05
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "dimensions": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [],
+            "alertas": []
+        },
+        {
+            "nome": "OL_CORPO_ombro",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_CORPO"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.15785,
+                0.42267,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_CORPO_pelo_ombro_costa",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_CORPO"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.28929,
+                0.34845,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_CORPO_peitoral",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_CORPO"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.11432,
+                0.14919,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_CORPO_barriga_01",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_CORPO"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.04932,
+                0.29129,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_CORPO_barriga_02",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_CORPO"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.04524,
+                0.29462,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_CORPO_barriga_inferior",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_CORPO"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.08271,
+                0.08806,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_CORPO_barriga_tronco",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_CORPO"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.03573,
+                0.1485,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_CORPO_barba_bochechas",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_CORPO"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.14871,
+                0.26045,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_CABECA_testa_01",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_CABECA"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.08673,
+                0.07906,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_CABECA_testa_02",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_CABECA"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.06609,
+                0.08681,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_CABECA_nariz",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_CABECA"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.036,
+                0.04546,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_CABECA_mandibula",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_CABECA"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.04408,
+                0.02352,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_CABECA_boca_superior_bochecha",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_CABECA"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.09097,
+                0.05606,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_CABECA_bochecha_esquerda_01",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_CABECA"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.05864,
+                0.07356,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_CABECA_bochecha_esquerda_02",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_CABECA"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.07261,
+                0.05943,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_CABECA_olho_expressao",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_CABECA"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.11154,
+                0.14577,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_CABECA_contorno_olho_esquerdo",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_CABECA"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.02073,
+                0.05991,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_CABECA_branco_olho",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_CABECA"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.02567,
+                0.02037,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_PATA_traseira_direita_anca",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_PATAS"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.36219,
+                0.62803,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_PATA_traseira_esquerda",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_PATAS"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.12179,
+                0.32153,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_PATA_dianteiras",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_PATAS"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.5075,
+                0.4648,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_PATA_dianteira_esquerda_canela",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_PATAS"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.11444,
+                0.15714,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_PATA_dianteira_esquerda",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_PATAS"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.07074,
+                0.06319,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_PATA_articulacao_coxa",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_PATAS"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.29068,
+                0.3004,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_PATA_costa_perna",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_PATAS"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.345,
+                0.38282,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_PATA_esquerda_eixo_coxa_perna",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_PATAS"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.15943,
+                0.1617,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_PATA_esquerda_coxa",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_PATAS"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.20591,
+                0.21375,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_PATA_direita_parte",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_PATAS"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.12162,
+                0.08713,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_PATA_esquerda_parte",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_PATAS"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.08789,
+                0.08331,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_RABO_base",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_RABO"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.17835,
+                0.18555,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_RABO_meio",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_RABO"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.14886,
+                0.30475,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_RABO_ponta",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_RABO"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.07293,
+                0.12015,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_RABO_listra",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_RABO"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.03579,
+                0.07696,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_PADRAO_pelos_01",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_PADROES"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.08367,
+                0.0856,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_PADRAO_pelos_02",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_PADROES"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.07887,
+                0.09672,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_PADRAO_pelos_03",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_PADROES"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.09979,
+                0.06943,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_PADRAO_pelos_04",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_PADROES"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.04202,
+                0.07147,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_PADRAO_pelos_05",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_PADROES"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.03468,
+                0.0349,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_PADRAO_ombro_esquerdo",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_PADROES"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.04822,
+                0.04884,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_ORELHA_esquerda",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_ORELHAS"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.07125,
+                0.17497,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_ORELHA_esquerda_parte_01",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_ORELHAS"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.13663,
+                0.12861,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_ORELHA_esquerda_parte_02",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_ORELHAS"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.03976,
+                0.09267,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_ORELHA_direita_ponta",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_ORELHAS"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.04744,
+                0.11185,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        },
+        {
+            "nome": "OL_ORELHA_direita_interior",
+            "tipo": "CURVE",
+            "colecoes": [
+                "ONCA_SOURCE_ORELHAS"
+            ],
+            "parent": null,
+            "children": [],
+            "location": [
+                -0.66832,
+                -0.38791,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": [
+                10.43696,
+                10.43696,
+                10.43696
+            ],
+            "dimensions": [
+                0.02355,
+                0.06662,
+                0.0
+            ],
+            "visible_viewport": true,
+            "visible_render": true,
+            "modificadores": [],
+            "materiais": [
+                "SVGMat"
+            ],
+            "alertas": [
+                "Escala não aplicada"
+            ]
+        }
+    ],
+    "materiais": [
+        {
+            "nome": "Dots Stroke",
+            "users": 2,
+            "use_nodes": false
+        },
+        {
+            "nome": "Material",
+            "users": 1,
+            "use_nodes": true,
+            "nodes": [
+                {
+                    "nome": "Material Output",
+                    "tipo": "ShaderNodeOutputMaterial"
+                },
+                {
+                    "nome": "Principled BSDF",
+                    "tipo": "ShaderNodeBsdfPrincipled"
+                }
+            ],
+            "texturas": []
+        },
+        {
+            "nome": "Material.001",
+            "users": 1,
+            "use_nodes": true,
+            "nodes": [
+                {
+                    "nome": "Principled BSDF",
+                    "tipo": "ShaderNodeBsdfPrincipled"
+                },
+                {
+                    "nome": "Material Output",
+                    "tipo": "ShaderNodeOutputMaterial"
+                }
+            ],
+            "texturas": []
+        },
+        {
+            "nome": "SVGMat",
+            "users": 49,
+            "use_nodes": false
+        }
+    ],
+    "colecoes": [
+        {
+            "nome": "Collection",
+            "objetos": [
+                "Light",
+                "Camera"
+            ]
+        },
+        {
+            "nome": "logo partes nominada.svg",
+            "objetos": []
+        },
+        {
+            "nome": "ONCA_SOURCE",
+            "objetos": []
+        },
+        {
+            "nome": "ONCA_SOURCE_CABECA",
+            "objetos": [
+                "OL_CABECA_testa_01",
+                "OL_CABECA_testa_02",
+                "OL_CABECA_nariz",
+                "OL_CABECA_mandibula",
+                "OL_CABECA_boca_superior_bochecha",
+                "OL_CABECA_bochecha_esquerda_01",
+                "OL_CABECA_bochecha_esquerda_02",
+                "OL_CABECA_olho_expressao",
+                "OL_CABECA_contorno_olho_esquerdo",
+                "OL_CABECA_branco_olho"
+            ]
+        },
+        {
+            "nome": "ONCA_SOURCE_CORPO",
+            "objetos": [
+                "OL_CORPO_ombro",
+                "OL_CORPO_pelo_ombro_costa",
+                "OL_CORPO_peitoral",
+                "OL_CORPO_barriga_01",
+                "OL_CORPO_barriga_02",
+                "OL_CORPO_barriga_inferior",
+                "OL_CORPO_barriga_tronco",
+                "OL_CORPO_barba_bochechas"
+            ]
+        },
+        {
+            "nome": "ONCA_SOURCE_ORELHAS",
+            "objetos": [
+                "OL_ORELHA_esquerda",
+                "OL_ORELHA_esquerda_parte_01",
+                "OL_ORELHA_esquerda_parte_02",
+                "OL_ORELHA_direita_ponta",
+                "OL_ORELHA_direita_interior"
+            ]
+        },
+        {
+            "nome": "ONCA_SOURCE_PADROES",
+            "objetos": [
+                "OL_PADRAO_pelos_01",
+                "OL_PADRAO_pelos_02",
+                "OL_PADRAO_pelos_03",
+                "OL_PADRAO_pelos_04",
+                "OL_PADRAO_pelos_05",
+                "OL_PADRAO_ombro_esquerdo"
+            ]
+        },
+        {
+            "nome": "ONCA_SOURCE_PATAS",
+            "objetos": [
+                "OL_PATA_traseira_direita_anca",
+                "OL_PATA_traseira_esquerda",
+                "OL_PATA_dianteiras",
+                "OL_PATA_dianteira_esquerda_canela",
+                "OL_PATA_dianteira_esquerda",
+                "OL_PATA_articulacao_coxa",
+                "OL_PATA_costa_perna",
+                "OL_PATA_esquerda_eixo_coxa_perna",
+                "OL_PATA_esquerda_coxa",
+                "OL_PATA_direita_parte",
+                "OL_PATA_esquerda_parte"
+            ]
+        },
+        {
+            "nome": "ONCA_SOURCE_RABO",
+            "objetos": [
+                "OL_RABO_base",
+                "OL_RABO_meio",
+                "OL_RABO_ponta",
+                "OL_RABO_listra"
+            ]
+        }
+    ],
+    "alertas": []
+}

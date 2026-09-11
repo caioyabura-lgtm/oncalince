@@ -1,1302 +1,157 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <meta
-    name="description"
-    content="LaboratÃ³rio de Co-realizaÃ§Ã£o Audiovisual â€” pesquisa, criaÃ§Ã£o e produÃ§Ã£o audiovisual em rede."
-  >
-
-  <meta name="theme-color" content="#FFF8ED">
-
-  <title>
-    Quem somos Â· LaboratÃ³rio de Co-realizaÃ§Ã£o Audiovisual
-  </title>
-
+  <meta name="description" content="Conheça o Laboratório de Co-realização Audiovisual, sua rede de territórios e o Fablab Acousmonium.">
+  <title>Quem Somos · Laboratório de Co-realização</title>
   <link rel="stylesheet" href="styles.css">
-
-  <style>
-    :root {
-      --about-bg: #fff8ed;
-      --about-text: #171717;
-      --about-line: rgba(0, 0, 0, .14);
-      --about-soft: rgba(255, 255, 255, .42);
-      --about-dark: #111917;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body.about-page {
-      margin: 0;
-      background: var(--about-bg);
-      color: var(--about-text);
-    }
-
-    .about-stage {
-      padding: 7.5rem 0 5rem;
-    }
-
-    .about-layout {
-      display: grid;
-      gap: 4.5rem;
-    }
-
-
-    /* =========================
-       LANGUAGE NAVIGATION
-       ========================= */
-
-    .language-nav-wrap {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      padding: .75rem 0;
-      background: rgba(255, 248, 237, .92);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--about-line);
-    }
-
-    .language-nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: .55rem;
-      align-items: center;
-    }
-
-    .language-link {
-      display: inline-flex;
-      align-items: center;
-      gap: .5rem;
-
-      min-height: 42px;
-
-      padding: .55rem .8rem;
-
-      border: 1px solid var(--about-line);
-      border-radius: 999px;
-
-      background: rgba(255,255,255,.45);
-
-      color: inherit;
-      text-decoration: none;
-
-      font-size: .83rem;
-      font-weight: 600;
-
-      transition:
-        background .2s ease,
-        transform .2s ease,
-        border-color .2s ease;
-    }
-
-    .language-link:hover,
-    .language-link:focus-visible {
-      background: #fff;
-      transform: translateY(-1px);
-      border-color: rgba(0,0,0,.28);
-    }
-
-    .language-flag {
-      width: 24px;
-      height: 16px;
-
-      object-fit: cover;
-
-      border-radius: 2px;
-
-      box-shadow:
-        0 0 0 1px rgba(0,0,0,.12);
-    }
-
-
-    /* =========================
-       HERO
-       ========================= */
-
-    .about-intro {
-      max-width: 900px;
-    }
-
-    .about-eyebrow {
-      margin: 0 0 1rem;
-
-      font-size: .76rem;
-      font-weight: 600;
-
-      text-transform: uppercase;
-      letter-spacing: .12em;
-
-      opacity: .55;
-    }
-
-    .about-intro h1 {
-      margin: 0;
-
-      max-width: 950px;
-
-      font-size:
-        clamp(3.3rem, 8vw, 7.6rem);
-
-      line-height: .9;
-
-      font-weight: 500;
-
-      letter-spacing: -.055em;
-    }
-
-    .about-lede {
-      max-width: 800px;
-
-      margin: 2rem 0 0;
-
-      font-size:
-        clamp(1.15rem, 2vw, 1.55rem);
-
-      line-height: 1.5;
-    }
-
-    .about-summary {
-      max-width: 780px;
-
-      margin-top: 1.5rem;
-
-      line-height: 1.7;
-
-      opacity: .78;
-    }
-
-
-    /* =========================
-       LANGUAGE SECTIONS
-       ========================= */
-
-    .language-section {
-      scroll-margin-top: 90px;
-      padding-top: 1rem;
-    }
-
-    .language-section + .language-section {
-      padding-top: 4rem;
-
-      border-top:
-        1px solid var(--about-line);
-    }
-
-    .language-header {
-      display: flex;
-      align-items: center;
-
-      gap: .75rem;
-
-      margin-bottom: 1.8rem;
-    }
-
-    .language-header img {
-      width: 34px;
-      height: 23px;
-
-      object-fit: cover;
-
-      border-radius: 3px;
-
-      box-shadow:
-        0 0 0 1px rgba(0,0,0,.14);
-    }
-
-    .language-header h2 {
-      margin: 0;
-
-      font-size:
-        clamp(2rem, 5vw, 3.5rem);
-
-      font-weight: 500;
-
-      letter-spacing: -.04em;
-    }
-
-    .language-copy {
-      max-width: 800px;
-    }
-
-    .language-copy p {
-      margin: 0;
-
-      font-size:
-        clamp(1.08rem, 1.8vw, 1.35rem);
-
-      line-height: 1.65;
-    }
-
-
-    /* =========================
-       INSTITUTIONS
-       ========================= */
-
-    .institution-section {
-      padding-top: 4rem;
-
-      border-top:
-        1px solid var(--about-line);
-    }
-
-    .institution-section h2,
-    .address-section h2 {
-      margin: 0 0 2rem;
-
-      font-size:
-        clamp(1.8rem, 4vw, 3rem);
-
-      font-weight: 500;
-
-      letter-spacing: -.035em;
-    }
-
-    .institution-grid {
-      display: grid;
-
-      grid-template-columns:
-        repeat(3, minmax(0, 1fr));
-
-      gap: 1rem;
-    }
-
-    .institution-card {
-      min-height: 260px;
-
-      padding: 1.8rem;
-
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-
-      border:
-        1px solid var(--about-line);
-
-      background:
-        var(--about-soft);
-    }
-
-    .institution-logo {
-      min-height: 135px;
-
-      display: flex;
-      align-items: center;
-      justify-content: flex-start;
-    }
-
-    .institution-logo img {
-      max-width: 100%;
-      max-height: 120px;
-
-      width: auto;
-      height: auto;
-
-      object-fit: contain;
-      object-position: left center;
-    }
-
-    .institution-card h3 {
-      margin: 1.5rem 0 0;
-
-      font-size: 1rem;
-      line-height: 1.35;
-
-      font-weight: 600;
-    }
-
-    .institution-description {
-      margin: .5rem 0 0;
-
-      font-size: .75rem;
-
-      text-transform: uppercase;
-
-      letter-spacing: .09em;
-
-      opacity: .55;
-    }
-
-    .institution-card-pending {
-      opacity: .55;
-    }
-
-
-    /* =========================
-       ADDRESSES
-       ========================= */
-
-    .address-section {
-      padding-top: 4rem;
-
-      border-top:
-        1px solid var(--about-line);
-    }
-
-    .address-grid {
-      display: grid;
-
-      grid-template-columns:
-        repeat(2, minmax(0, 1fr));
-
-      gap: 1rem;
-    }
-
-    .address-card {
-      padding: 2rem;
-
-      border:
-        1px solid var(--about-line);
-
-      background:
-        var(--about-soft);
-    }
-
-    .address-label {
-      display: block;
-
-      margin-bottom: .8rem;
-
-      font-size: .72rem;
-
-      text-transform: uppercase;
-
-      letter-spacing: .1em;
-
-      opacity: .55;
-    }
-
-    .address-card h3 {
-      margin: 0 0 1rem;
-
-      font-size: 1.3rem;
-
-      font-weight: 600;
-    }
-
-    .address-card address {
-      margin: 0;
-
-      font-style: normal;
-
-      line-height: 1.7;
-    }
-
-    .contact-link {
-      margin: 1.15rem 0 0;
-
-      font-size: .95rem;
-    }
-
-    .contact-link a {
-      color: inherit;
-
-      font-weight: 600;
-
-      text-decoration: none;
-
-      border-bottom:
-        1px solid currentColor;
-    }
-
-    .contact-link a:hover,
-    .contact-link a:focus-visible {
-      opacity: .65;
-    }
-
-
-    /* =========================
-       INTERNAL NAV / ANCHORS
-       ========================= */
-
-    .section-index {
-      padding: 1.3rem 0;
-
-      border-top:
-        1px solid var(--about-line);
-
-      border-bottom:
-        1px solid var(--about-line);
-    }
-
-    .section-index-links {
-      display: flex;
-      flex-wrap: wrap;
-
-      gap: .6rem;
-    }
-
-    .section-index a {
-      color: inherit;
-
-      text-decoration: none;
-
-      font-size: .85rem;
-
-      padding: .5rem .7rem;
-
-      border:
-        1px solid var(--about-line);
-    }
-
-    .section-index a:hover,
-    .section-index a:focus-visible {
-      background:
-        rgba(255,255,255,.7);
-    }
-
-
-    /* =========================
-       FOOTER NOTE
-       ========================= */
-
-    .about-note {
-      max-width: 760px;
-
-      margin: 0;
-
-      font-size: .96rem;
-
-      line-height: 1.7;
-
-      opacity: .68;
-    }
-
-    .back-top {
-      display: inline-block;
-
-      margin-top: 1rem;
-
-      color: inherit;
-
-      text-decoration: none;
-
-      font-size: .82rem;
-
-      font-weight: 600;
-    }
-
-
-    /* =========================
-       RESPONSIVE
-       ========================= */
-
-    @media (max-width: 800px) {
-
-      .about-stage {
-        padding-top: 5rem;
+  <link rel="stylesheet" href="quem-somos.css">
+  <link rel="stylesheet" href="i18n.css">
+  <!-- Page-specific copy uses the existing public translation dictionary. -->
+  <script>
+    (() => {
+      const translations = {
+  "en": {
+    "Uma rede de co-realização audiovisual que conecta territórios, pesquisa, criação e tecnologia em processos compartilhados.": "An audiovisual co-production network connecting territories, research, creation and technology through shared processes.",
+    "CONSERVAÇÃO": "CONSERVATION",
+    "Onde há grandes felinos, há um território vivo.": "Where great cats thrive, the land is alive.",
+    "Onde vivem grandes felinos, existe uma rede de vida que ainda resiste.": "Where great cats live, a web of life still endures.",
+    "Como predadores de topo, a onça-pintada e o lince-ibérico dependem de territórios capazes de sustentar muitas outras espécies.": "As apex predators, the jaguar and the Iberian lynx depend on habitats that can support many other species.",
+    "Sua presença revela alimento, abrigo, conectividade e relações ecológicas em funcionamento.": "Their presence points to food, shelter, connected habitats and functioning ecological relationships.",
+    "Quando esses animais desaparecem, o desequilíbrio alcança muito além de uma única espécie.": "When these animals disappear, the disruption reaches far beyond a single species.",
+    "Conservar seus territórios é proteger todo o ecossistema que torna sua existência possível.": "Protecting their habitats means safeguarding the whole ecosystem that makes their existence possible.",
+    "01 · O Laboratório": "01 · The Laboratory",
+    "02 · Estrutura institucional": "02 · Institutional structure",
+    "O Laboratório de Co-realização Audiovisual desenvolve uma rede de pesquisa, criação e co-realização conectada a diferentes contextos geográficos.": "The Audiovisual Co-production Laboratory is developing a network for research, creation and co-production connected to different geographical contexts.",
+    "Núcleo de Tecnologias do Espetáculo": "Núcleo de Tecnologias do Espetáculo"
+  },
+  "de": {
+    "Uma rede de co-realização audiovisual que conecta territórios, pesquisa, criação e tecnologia em processos compartilhados.": "Ein Netzwerk für audiovisuelle Koproduktion, das Territorien, Forschung, Kreation und Technologie in gemeinsamen Prozessen verbindet.",
+    "CONSERVAÇÃO": "ARTENSCHUTZ",
+    "Onde há grandes felinos, há um território vivo.": "Wo große Katzen leben, ist auch das Land lebendig.",
+    "Onde vivem grandes felinos, existe uma rede de vida que ainda resiste.": "Wo große Katzen leben, besteht noch ein Netz des Lebens.",
+    "Como predadores de topo, a onça-pintada e o lince-ibérico dependem de territórios capazes de sustentar muitas outras espécies.": "Als Spitzenprädatoren sind der Jaguar und der Iberische Luchs auf Lebensräume angewiesen, die auch viele andere Arten erhalten können.",
+    "Sua presença revela alimento, abrigo, conectividade e relações ecológicas em funcionamento.": "Ihre Anwesenheit deutet auf Nahrung, Schutz, vernetzte Lebensräume und funktionierende ökologische Beziehungen hin.",
+    "Quando esses animais desaparecem, o desequilíbrio alcança muito além de uma única espécie.": "Wenn diese Tiere verschwinden, reicht das Ungleichgewicht weit über eine einzelne Art hinaus.",
+    "Conservar seus territórios é proteger todo o ecossistema que torna sua existência possível.": "Ihre Lebensräume zu bewahren heißt, das gesamte Ökosystem zu schützen, das ihre Existenz ermöglicht.",
+    "01 · O Laboratório": "01 · Das Labor",
+    "02 · Estrutura institucional": "02 · Institutionelle Struktur",
+    "O Laboratório de Co-realização Audiovisual desenvolve uma rede de pesquisa, criação e co-realização conectada a diferentes contextos geográficos.": "Das Labor für audiovisuelle Koproduktion entwickelt ein Netzwerk für Forschung, künstlerisches Schaffen und Koproduktion mit Bezügen zu unterschiedlichen geografischen Kontexten.",
+    "Núcleo de Tecnologias do Espetáculo": "Núcleo de Tecnologias do Espetáculo"
+  }
+};
+      const language = new URL(location.href).searchParams.get('lang');
+      if (!translations[language]) return;
+      const localeUrl = new URL(`locales/${language}.js`, location.href).href;
+      function extendPageDictionary(event) {
+        if (event.target.tagName !== 'SCRIPT' || event.target.src !== localeUrl) return;
+        Object.assign(window.PUBLIC_TRANSLATIONS, translations[language]);
+        document.removeEventListener('load', extendPageDictionary, true);
       }
-
-      .institution-grid,
-      .address-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .institution-card {
-        min-height: auto;
-      }
-
-      .language-nav {
-        gap: .4rem;
-      }
-
-      .language-link span:last-child {
-        display: none;
-      }
-
-      .language-link {
-        padding: .55rem;
-      }
-
-      .language-flag {
-        width: 28px;
-        height: 19px;
-      }
-
-    }
-
-  </style>
-  <script src="auth.js" defer></script>
+      document.addEventListener('load', extendPageDictionary, true);
+    })();
+  </script>
+  <script src="i18n.js" defer></script>
+  <link rel="stylesheet" href="public-header.css">
+  <link rel="stylesheet" href="public-footer.css">
 </head>
-
-
-<body class="about-page" id="top">
-
-
-  <!-- =========================
-       HEADER PÃšBLICO
-       ========================= -->
-
-  <header class="site-header">
-
-    <div class="wrap header-inner">
-
-      <a
-        class="brand"
-        href="index.html"
-        aria-label="LaboratÃ³rio de Co-realizaÃ§Ã£o Audiovisual â€” pÃ¡gina inicial"
-      >
-
-        <span
-          class="brand-mark"
-          aria-hidden="true"
-        >
-          â†—
+<body class="about-page">
+  <div class="public-header-shell">
+    <header class="portal-header">
+      <a class="portal-wordmark" href="index.html" aria-label="Laboratório de Co-realização Audiovisual — início">
+        <span class="portal-logo-symbol" aria-hidden="true">
+          <img class="portal-logo-image" src="logo_laboratorio/logo_laboratorio-paleta-home.png" alt="" width="1254" height="1254">
         </span>
-
-        <span>
-          LaboratÃ³rio<br>
-          de Co-realizaÃ§Ã£o
+        <span class="portal-wordmark-text">
+          <span>Laboratório</span>
+          <span>de Co-realização</span>
+          <span>Audiovisual</span>
         </span>
-
       </a>
 
-
-      <button
-        class="menu-toggle"
-        type="button"
-        aria-label="Abrir menu"
-        aria-expanded="false"
-      >
-        Menu
+      <button class="portal-menu-toggle" type="button" aria-expanded="false" aria-controls="portal-navigation">
+        <span>Menu</span>
+        <span class="menu-lines" aria-hidden="true"></span>
       </button>
 
-
-      <nav
-        class="site-nav"
-        aria-label="NavegaÃ§Ã£o principal"
-      >
-
-        <a
-          href="quem-somos.html"
-          aria-current="page"
-        >
-          Quem somos
-        </a>
-
-        <a href="contato.html">
-          Contato
-        </a>
-
-        <button
-          id="login-open"
-          class="portal-login-open"
-          type="button"
-          aria-haspopup="dialog"
-          aria-expanded="false"
-        >
-          Entrar
-        </button>
-
+      <nav id="portal-navigation" class="portal-navigation" aria-label="Navegação principal">
+        <a href="quem-somos.html" aria-current="page">Quem somos</a>
+        <a href="territorios.html">Territórios</a>
+        
+        <a href="contato.html">Contato</a>
+        <a href="https://www.instagram.com/fablab.acousmonium/" target="_blank" rel="noopener noreferrer" aria-label="Fablab Acousmonium no Instagram, abre em nova aba">Fablab ↗</a>
+        <a class="portal-gabinete-link" href="gabinete_internacional.html">Gabinete internacional</a>
+        <button id="login-open" class="portal-login-open" type="button" aria-haspopup="dialog" aria-expanded="false">Entrar</button>
       </nav>
-
-    </div>
-
-  </header>
-
-
-
-  <!-- =========================
-       LANGUAGE BAR
-       ========================= -->
-
-  <div class="language-nav-wrap">
-
-    <div class="wrap">
-
-      <nav
-        class="language-nav"
-        aria-label="Selecionar idioma"
-      >
-
-
-        <!-- PORTUGUÃŠS -->
-
-        <a
-          class="language-link"
-          href="#portugues"
-        >
-
-          <img
-            class="language-flag"
-            src="https://flagcdn.com/w40/br.png"
-            alt=""
-          >
-
-          <span>
-            PortuguÃªs
-          </span>
-
-        </a>
-
-
-        <!-- ENGLISH -->
-
-        <a
-          class="language-link"
-          href="#english"
-        >
-
-          <img
-            class="language-flag"
-            src="https://flagcdn.com/w40/gb.png"
-            alt=""
-          >
-
-          <span>
-            English
-          </span>
-
-        </a>
-
-
-        <!-- CHINESE -->
-
-        <a
-          class="language-link"
-          href="#chinese"
-        >
-
-          <img
-            class="language-flag"
-            src="https://flagcdn.com/w40/cn.png"
-            alt=""
-          >
-
-          <span>
-            ä¸­æ–‡
-          </span>
-
-        </a>
-
-
-        <!-- GERMAN -->
-
-        <a
-          class="language-link"
-          href="#deutsch"
-        >
-
-          <img
-            class="language-flag"
-            src="https://flagcdn.com/w40/de.png"
-            alt=""
-          >
-
-          <span>
-            Deutsch
-          </span>
-
-        </a>
-
-      </nav>
-
-    </div>
-
+    </header>
   </div>
 
-
-
-  <main>
-
-    <section class="about-stage">
-
-      <div class="wrap about-layout">
-
-
-        <!-- =========================
-             TITLE
-             ========================= -->
-
-        <header class="about-intro">
-
-          <p class="about-eyebrow">
-            LaboratÃ³rio de Co-realizaÃ§Ã£o Audiovisual
-          </p>
-
-          <h1>
-            Quem somos
-          </h1>
-
-        </header>
-
-
-
-        <!-- =========================
-             INTERNAL INDEX
-             ========================= -->
-
-        <nav
-          class="section-index"
-          aria-label="ConteÃºdo desta pÃ¡gina"
-        >
-
-          <div class="section-index-links">
-
-            <a href="#portugues">
-              PortuguÃªs
-            </a>
-
-            <a href="#english">
-              English
-            </a>
-
-            <a href="#chinese">
-              ä¸­æ–‡
-            </a>
-
-            <a href="#deutsch">
-              Deutsch
-            </a>
-
-            <a href="#instituicoes">
-              InstituiÃ§Ãµes
-            </a>
-
-            <a href="#enderecos">
-              EndereÃ§os
-            </a>
-
-          </div>
-
-        </nav>
-
-
-
-        <!-- =========================
-             PORTUGUÃŠS
-             ========================= -->
-
-        <section
-          id="portugues"
-          class="language-section"
-          lang="pt-BR"
-          aria-labelledby="portugues-title"
-        >
-
-          <header class="language-header">
-
-            <img
-              src="https://flagcdn.com/w40/br.png"
-              alt="Bandeira do Brasil"
-            >
-
-            <h2 id="portugues-title">
-              PortuguÃªs
-            </h2>
-
-          </header>
-
-
-          <div class="language-copy">
-
-            <p>
-              O LaboratÃ³rio de Co-realizaÃ§Ã£o Audiovisual Ã© uma iniciativa
-              voltada Ã  pesquisa, criaÃ§Ã£o e produÃ§Ã£o audiovisual em rede,
-              articulando tecnologia, experimentaÃ§Ã£o artÃ­stica e colaboraÃ§Ã£o
-              entre diferentes territÃ³rios.
-            </p>
-
-          </div>
-
-
-          <a
-            class="back-top"
-            href="#top"
-          >
-            â†‘ Voltar ao topo
-          </a>
-
-        </section>
-
-
-
-        <!-- =========================
-             ENGLISH
-             ========================= -->
-
-        <section
-          id="english"
-          class="language-section"
-          lang="en"
-          aria-labelledby="english-title"
-        >
-
-          <header class="language-header">
-
-            <img
-              src="https://flagcdn.com/w40/gb.png"
-              alt="United Kingdom flag"
-            >
-
-            <h2 id="english-title">
-              English
-            </h2>
-
-          </header>
-
-
-          <div class="language-copy">
-
-            <p>
-              The Audiovisual Co-Realization Laboratory is an initiative
-              dedicated to network-based audiovisual research, creation and
-              production, connecting technology, artistic experimentation
-              and collaboration across different territories.
-            </p>
-
-          </div>
-
-
-          <a
-            class="back-top"
-            href="#top"
-          >
-            â†‘ Back to top
-          </a>
-
-        </section>
-
-
-
-        <!-- =========================
-             CHINESE
-             ========================= -->
-
-        <section
-          id="chinese"
-          class="language-section"
-          lang="zh-CN"
-          aria-labelledby="chinese-title"
-        >
-
-          <header class="language-header">
-
-            <img
-              src="https://flagcdn.com/w40/cn.png"
-              alt="ä¸­å›½å›½æ——"
-            >
-
-            <h2 id="chinese-title">
-              ä¸­æ–‡
-            </h2>
-
-          </header>
-
-
-          <div class="language-copy">
-
-            <p>
-              è§†å¬è”åˆåˆ›ä½œå®žéªŒå®¤æ˜¯ä¸€ä¸ªä»¥ç½‘ç»œåä½œä¸ºåŸºç¡€çš„ç ”ç©¶ã€
-              åˆ›ä½œä¸Žè§†å¬åˆ¶ä½œå¹³å°ï¼Œé€šè¿‡è¿žæŽ¥æŠ€æœ¯ã€è‰ºæœ¯å®žéªŒä»¥åŠä¸åŒåœ°åŒºä¹‹é—´çš„åˆä½œï¼Œ
-              æŽ¢ç´¢æ–°çš„åˆ›ä½œä¸Žç”Ÿäº§æ–¹å¼ã€‚
-            </p>
-
-          </div>
-
-
-          <a
-            class="back-top"
-            href="#top"
-          >
-            â†‘ è¿”å›žé¡¶éƒ¨
-          </a>
-
-        </section>
-
-
-
-        <!-- =========================
-             GERMAN
-             ========================= -->
-
-        <section
-          id="deutsch"
-          class="language-section"
-          lang="de"
-          aria-labelledby="deutsch-title"
-        >
-
-          <header class="language-header">
-
-            <img
-              src="https://flagcdn.com/w40/de.png"
-              alt="Flagge Deutschlands"
-            >
-
-            <h2 id="deutsch-title">
-              Deutsch
-            </h2>
-
-          </header>
-
-
-          <div class="language-copy">
-
-            <p>
-              Das Labor fÃ¼r audiovisuelle Ko-Realisierung ist eine Initiative
-              fÃ¼r vernetzte audiovisuelle Forschung, Kreation und Produktion.
-              Es verbindet Technologie, kÃ¼nstlerische Experimente und
-              Zusammenarbeit zwischen unterschiedlichen Territorien.
-            </p>
-
-          </div>
-
-
-          <a
-            class="back-top"
-            href="#top"
-          >
-            â†‘ Nach oben
-          </a>
-
-        </section>
-
-
-
-        <!-- =========================
-             INSTITUTIONS
-             ========================= -->
-
-        <section
-          id="instituicoes"
-          class="institution-section"
-          aria-labelledby="institution-title"
-        >
-
-          <p class="about-eyebrow">
-            ArticulaÃ§Ã£o institucional
-          </p>
-
-
-          <h2 id="institution-title">
-            InstituiÃ§Ãµes e estruturas relacionadas
-          </h2>
-
-
-          <div class="institution-grid">
-
-
-            <!-- =========================
-                 COOPERATIVA
-                 ========================= -->
-
-            <article class="institution-card">
-
-              <div class="institution-logo">
-
-                <img
-                  src="logos/cooperativa.jpeg"
-                  alt="Cooperativa dos Empreendedores"
-                >
-
-              </div>
-
-
-              <h3>
-                Cooperativa dos Empreendedores
-                de Belo Horizonte
-              </h3>
-
-            </article>
-
-
-
-            <!-- =========================
-                 ICT
-                 ========================= -->
-
-            <article
-              class="institution-card institution-card-pending"
-            >
-
-              <div class="institution-logo">
-
-                <!--
-
-                  INSERIR A LOGO OFICIAL DO ICT
-                  QUANDO O ARQUIVO ESTIVER
-                  DISPONÃVEL NO REPOSITÃ“RIO.
-
-                  Exemplo:
-
-                  <img
-                    src="logos/ict.png"
-                    alt="Instituto de CiÃªncia e Tecnologia"
-                  >
-
-                -->
-
-              </div>
-
-
-              <h3>
-                Instituto de CiÃªncia e Tecnologia
-              </h3>
-
-            </article>
-
-
-
-            <!-- =========================
-                 FAB LAB ACOUSMONIUM
-                 ========================= -->
-
-            <article class="institution-card">
-
-              <div class="institution-logo">
-
-                <img
-                  src="logos/fablab-acousmonium.png"
-                  alt="Fab Lab Acousmonium"
-                >
-
-              </div>
-
-
-              <div>
-
-                <h3>
-                  Fab Lab Acousmonium
-                </h3>
-
-                <p class="institution-description">
-                  Pesquisa Â· fabricaÃ§Ã£o Â· escuta
-                </p>
-
-              </div>
-
-            </article>
-
-
-          </div>
-
-
-          <a
-            class="back-top"
-            href="#top"
-          >
-            â†‘ Voltar ao topo
-          </a>
-
-        </section>
-
-
-
-        <!-- =========================
-             ADDRESSES
-             ========================= -->
-
-        <section
-          id="enderecos"
-          class="address-section"
-          aria-labelledby="address-title"
-        >
-
-          <h2 id="address-title">
-            EndereÃ§os e contato
-          </h2>
-
-
-          <div class="address-grid">
-
-
-            <!-- =========================
-                 FAB LAB ACOUSMONIUM
-                 ========================= -->
-
-            <article class="address-card">
-
-              <span class="address-label">
-                LaboratÃ³rio
-              </span>
-
-
-              <h3>
-                Fab Lab Acousmonium
-              </h3>
-
-
-              <address>
-
-                Rua AporÃ©, 695<br>
-
-                Bairro Aparecida<br>
-
-                Belo Horizonte Â· MG<br>
-
-                CEP 31235-060<br>
-
-                Brasil
-
-              </address>
-
-
-              <p class="contact-link">
-
-                WhatsApp:
-
-                <a
-                  href="https://wa.me/5531971526184"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Abrir WhatsApp do Fab Lab Acousmonium"
-                >
-                  +55 31 97152-6184 â†—
-                </a>
-
-              </p>
-
-            </article>
-
-
-
-            <!-- =========================
-                 COOPERATIVA
-                 ========================= -->
-
-            <article class="address-card">
-
-              <span class="address-label">
-                Institucional
-              </span>
-
-
-              <h3>
-                Cooperativa dos Empreendedores
-                de Belo Horizonte
-              </h3>
-
-
-              <address>
-
-                Rua Diamantina, 463 Â· 5Âº andar<br>
-
-                Lagoinha<br>
-
-                Belo Horizonte Â· MG<br>
-
-                CEP 31110-320<br>
-
-                Brasil
-
-              </address>
-
-
-              <p class="contact-link">
-
-                <a
-                  href="https://maps.app.goo.gl/JG7xEWa5JVrBRbvGAf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Ver endereÃ§o da Cooperativa dos Empreendedores no Google Maps"
-                >
-                  Ver localizaÃ§Ã£o no Google Maps â†—
-                </a>
-
-              </p>
-
-            </article>
-
-
-          </div>
-
-        </section>
-
-
-
-        <!-- =========================
-             FINAL NOTE
-             ========================= -->
-
-        <p class="about-note">
-
-          O LaboratÃ³rio desenvolve suas atividades por meio de articulaÃ§Ãµes
-          entre criaÃ§Ã£o, tecnologia, pesquisa e produÃ§Ã£o, em diÃ¡logo com
-          parceiros institucionais e redes de colaboraÃ§Ã£o.
-
-        </p>
-
+  <main class="wrap about-main">
+    <header class="about-opening">
+      <h1 id="about-title">Quem somos</h1>
+      <p>Uma rede de co-realização audiovisual que conecta territórios, pesquisa, criação e tecnologia em processos compartilhados.</p>
+    </header>
+
+    <section class="about-block" id="identidade" aria-labelledby="laboratory-title">
+      <h2 id="laboratory-title">01 · O Laboratório</h2>
+      <div class="about-copy">
+        <p>O Laboratório de Co-realização Audiovisual desenvolve uma rede de pesquisa, criação e co-realização conectada a diferentes contextos geográficos.</p>
       </div>
-
     </section>
 
+    <section class="about-block about-institutions" id="instituicoes" aria-labelledby="institutions-title">
+      <h2 id="institutions-title">02 · Estrutura institucional</h2>
+      <div class="about-institution-grid">
+        <article>
+          <h3>Cooperativa dos Empreendedores de Belo Horizonte</h3>
+          <p>Contexto institucional e ambiente cooperativo.</p>
+        </article>
+        <article>
+          <h3>Núcleo de Tecnologias do Espetáculo</h3>
+          <p>Articulação de práticas ligadas às tecnologias do espetáculo.</p>
+        </article>
+        <article>
+          <h3>Fab Lab Acousmonium</h3>
+          <p>Infraestrutura técnica e espaço de experimentação.</p>
+        </article>
+      </div>
+    </section>
+    <section class="about-conservation" id="conservacao" aria-labelledby="conservation-title">
+      <div class="about-conservation-visual" aria-hidden="true">
+        <img src="assets/oncalice_perfil.png" alt="" width="1254" height="1254" loading="lazy" decoding="async">
+      </div>
+      <div class="about-conservation-copy">
+        <p class="eyebrow">CONSERVAÇÃO</p>
+        <h2 id="conservation-title">Onde há grandes felinos, há um território vivo.</h2>
+        <p>Onde vivem grandes felinos, existe uma rede de vida que ainda resiste.</p>
+        <p>Como predadores de topo, a onça-pintada e o lince-ibérico dependem de territórios capazes de sustentar muitas outras espécies.</p>
+        <p>Sua presença revela alimento, abrigo, conectividade e relações ecológicas em funcionamento.</p>
+        <p>Quando esses animais desaparecem, o desequilíbrio alcança muito além de uma única espécie.</p>
+        <p>Conservar seus territórios é proteger todo o ecossistema que torna sua existência possível.</p>
+      </div>
+    </section>
   </main>
 
+  <div id="login-modal" class="login-layer" hidden>
+    <div class="login-backdrop" data-login-close aria-hidden="true"></div>
+    <section class="login-panel" role="dialog" aria-modal="true" aria-labelledby="login-title" tabindex="-1">
+      <button class="login-close" type="button" data-login-close aria-label="Fechar acesso ao painel">×</button>
+      <p class="login-kicker">Área interna · equipe do laboratório</p>
+      <h2 id="login-title">Acessar o painel</h2>
+      <form id="login-form" novalidate>
+        <label for="login-email">E-mail</label>
+        <input id="login-email" name="email" type="email" autocomplete="username" inputmode="email" required>
 
+        <label for="login-password">Senha</label>
+        <input id="login-password" name="password" type="password" autocomplete="current-password" required>
 
-  <!-- =========================
-       FOOTER
-       ========================= -->
-
-  <footer class="site-footer">
-
-    <div class="wrap footer-grid">
-
-
-      <div>
-
-        <div class="footer-mark">
-          LaboratÃ³rio de Co-realizaÃ§Ã£o Audiovisual
-        </div>
-
-      </div>
-
-
-      <div>
-
-        <div class="label footer-label">
-          NavegaÃ§Ã£o
-        </div>
-
-        <a href="index.html">
-          InÃ­cio
-        </a>
-
-        <a href="quem-somos.html">
-          Quem somos
-        </a>
-
-        <a href="contato.html">
-          Contato
-        </a>
-
-      </div>
-
-
-      <div>
-
-        <div class="label footer-label">
-          Idiomas
-        </div>
-
-        <a href="#portugues">
-          PortuguÃªs
-        </a>
-
-        <a href="#english">
-          English
-        </a>
-
-        <a href="#chinese">
-          ä¸­æ–‡
-        </a>
-
-        <a href="#deutsch">
-          Deutsch
-        </a>
-
-      </div>
-
-    </div>
-
-  </footer>
-
-
+        <p id="login-error" class="login-error" role="alert" aria-live="assertive"></p>
+        <button class="login-submit" type="submit">Acessar painel</button>
+      </form>
+      <p class="login-note">Acesso demonstrativo. A autenticação segura será integrada em uma etapa futura.</p>
+    </section>
+  </div>
   <script src="script.js"></script>
-
 </body>
 </html>

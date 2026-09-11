@@ -76,7 +76,7 @@ const TASK_TITLES = {
     'Validar procedimentos com consultoria jurídica',
     'Definir os três produtos audiovisuais',
     'Consolidar cronograma',
-    'Organizar contatos dos núcleos',
+    'Organizar contatos dos territórios',
     'Estruturar banco de participantes',
     'Registrar competências disponíveis',
     'Estruturar registro de bens e serviços'

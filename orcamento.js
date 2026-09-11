@@ -114,8 +114,8 @@ function getRowData(country, category, item, index) {
   const nucleus = archiveCategory
     ? 'FabLab Acousmonium / a validar'
     : country === 'brasil'
-      ? 'Cidade / núcleo a definir'
-      : 'Núcleo a definir';
+      ? 'Cidade / território a definir'
+      : 'Território a definir';
 
   if (isPortugalCoordination) {
     return {

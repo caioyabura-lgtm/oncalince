@@ -29,3 +29,13 @@ Ao incorporar um conjunto de dados, registrar neste arquivo:
 6. alterações ou simplificações realizadas.
 
 Não incorporar automaticamente imagens protegidas por direitos autorais.
+
+Açores — atualização de 9 de setembro de 2026
+-------------------------------------------
+As nove ilhas foram incluídas como contornos esquemáticos em AZORES_ISLANDS,
+em lab-earth.js. Os vértices são aproximações ilustrativas, não limites
+oficiais, seguindo a convenção provisória do globo. São Miguel recebe um
+marcador de local de colaboração, em posição aproximada na ilha.
+Referência para a composição do arquipélago: Visit Azores,
+https://www.visitazores.com/os-acores (consulta em 09/09/2026).
+Nenhuma imagem ou conjunto de dados cartográficos externo foi incorporado.

@@ -129,6 +129,12 @@ function initPortalNavigation() {
   });
 
   nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && nav.classList.contains('open')) {
+      closeMenu();
+      toggle.focus();
+    }
+  });
 
   document.addEventListener('pointerdown', (event) => {
     if (!nav.contains(event.target) && !toggle.contains(event.target)) closeMenu();
@@ -152,7 +158,10 @@ function initLoginModal() {
 
   const openModal = () => {
     window.clearTimeout(closeTimer);
-    previouslyFocused = document.activeElement;
+    const menuToggle = document.querySelector('.portal-menu-toggle');
+    previouslyFocused = menuToggle && getComputedStyle(menuToggle).display !== 'none'
+      ? menuToggle
+      : document.activeElement;
     document.querySelector('.portal-navigation')?.classList.remove('open');
     document.querySelector('.portal-menu-toggle')?.setAttribute('aria-expanded', 'false');
     modal.hidden = false;
@@ -179,6 +188,7 @@ function initLoginModal() {
   };
 
   openButton.addEventListener('click', openModal);
+  if (window.location.hash === '#login') openModal();
   modal.querySelectorAll('[data-login-close]').forEach((element) => {
     element.addEventListener('click', closeModal);
   });
@@ -244,13 +254,13 @@ function handleLogin(event) {
 function initPortalHome() {
   if (!document.body.classList.contains('home-portal')) return;
   initPortalPreloader();
-  initPortalNavigation();
-  initLoginModal();
   initInteractionHint();
 }
 
 // O script da Home é carregado logo antes do módulo Three.js; iniciar agora
 // garante que o listener de lab-earth-ready exista antes da cena ser montada.
+initPortalNavigation();
+initLoginModal();
 initPortalHome();
 
 if (document.readyState === 'loading') {

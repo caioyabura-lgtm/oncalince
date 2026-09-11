@@ -1,394 +1,94 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta
-    name="description"
-    content="Contato pÃºblico do LaboratÃ³rio de Co-realizaÃ§Ã£o Audiovisual â€” ONÃ‡A LINCE."
-  >
-  <meta name="theme-color" content="#f6f1e8">
-
-  <title>Contato Â· LaboratÃ³rio de Co-realizaÃ§Ã£o Audiovisual</title>
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Entre em contato com o Laboratório de Co-realização Audiovisual.">
+  <meta name="theme-color" content="#fffdf8">
+  <title>Contato · Laboratório de Co-realização</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="contato.css">
-  <script src="auth.js" defer></script>
+  <link rel="stylesheet" href="i18n.css">
+  <script src="i18n.js" defer></script>
+  <link rel="stylesheet" href="public-header.css">
+  <link rel="stylesheet" href="public-footer.css">
 </head>
-
-<body class="contact-page" id="top">
-  <a class="contact-skip-link" href="#conteudo">Ir para o conteÃºdo</a>
-
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a
-        class="brand"
-        href="index.html"
-        aria-label="LaboratÃ³rio de Co-realizaÃ§Ã£o Audiovisual â€” pÃ¡gina inicial"
-      >
-        <span class="brand-mark" aria-hidden="true">â†—</span>
-        <span>LaboratÃ³rio<br>de Co-realizaÃ§Ã£o</span>
+<body class="contact-page">
+  <div class="public-header-shell">
+    <header class="portal-header">
+      <a class="portal-wordmark" href="index.html" aria-label="Laboratório de Co-realização Audiovisual — início">
+        <span class="portal-logo-symbol" aria-hidden="true">
+          <img class="portal-logo-image" src="logo_laboratorio/logo_laboratorio-paleta-home.png" alt="" width="1254" height="1254">
+        </span>
+        <span class="portal-wordmark-text">
+          <span>Laboratório</span>
+          <span>de Co-realização</span>
+          <span>Audiovisual</span>
+        </span>
       </a>
 
-      <button
-        class="menu-toggle"
-        type="button"
-        aria-label="Abrir menu"
-        aria-controls="public-navigation"
-        aria-expanded="false"
-      >
-        Menu
+      <button class="portal-menu-toggle" type="button" aria-expanded="false" aria-controls="portal-navigation">
+        <span>Menu</span>
+        <span class="menu-lines" aria-hidden="true"></span>
       </button>
 
-      <nav
-        id="public-navigation"
-        class="site-nav"
-        aria-label="NavegaÃ§Ã£o principal"
-      >
+      <nav id="portal-navigation" class="portal-navigation" aria-label="Navegação principal">
         <a href="quem-somos.html">Quem somos</a>
+        <a href="territorios.html">Territórios</a>
+        
         <a href="contato.html" aria-current="page">Contato</a>
-        <a
-          class="contact-login-link"
-          href="painel.html"
-          aria-label="Entrar na Ã¡rea interna provisÃ³ria"
-        >
-          Entrar
-        </a>
+        <a href="https://www.instagram.com/fablab.acousmonium/" target="_blank" rel="noopener noreferrer" aria-label="Fablab Acousmonium no Instagram, abre em nova aba">Fablab ↗</a>
+        <a class="portal-gabinete-link" href="gabinete_internacional.html">Gabinete internacional</a>
+        <button id="login-open" class="portal-login-open" type="button" aria-haspopup="dialog" aria-expanded="false">Entrar</button>
       </nav>
-    </div>
-  </header>
+    </header>
+  </div>
 
-  <main id="conteudo" class="contact-main">
-    <div class="wrap contact-layout">
-      <section class="contact-intro" aria-labelledby="contact-title">
-        <header class="contact-heading">
-          <p class="contact-kicker">Canal pÃºblico Â· ONÃ‡A LINCE</p>
-          <h1 id="contact-title">Contato</h1>
-          <p class="contact-lede">
-            Para propostas, parcerias, colaboraÃ§Ãµes e informaÃ§Ãµes gerais sobre o
-            LaboratÃ³rio de Co-realizaÃ§Ã£o Audiovisual.
-          </p>
-        </header>
+  <main class="contact-stage">
+    <figure class="contact-intro">
+      <img class="contact-character" src="assets/oncalice_perfil.png" alt="Personagem visual do projeto Onça-Lince" width="1254" height="1254" decoding="async">
+      <figcaption>Brasil · Portugal · Alemanha</figcaption>
+    </figure>
 
-        <figure class="mascot-figure" aria-labelledby="mascot-caption">
-          <div class="mascot-stage">
-            <div class="mascot-parallax">
-              <svg
-                id="onca-mascot"
-                viewBox="0 0 960 570"
-                role="img"
-                aria-labelledby="mascot-title mascot-description"
-                focusable="false"
-              >
-                <title id="mascot-title">Mascote geomÃ©trico ONÃ‡A LINCE</title>
-                <desc id="mascot-description">
-                  Silhueta felina abstrata em perfil, reconstruÃ­da com formas
-                  geomÃ©tricas, Ã¡reas curvas e pontos circulares.
-                </desc>
+    <section class="contact-form-panel" aria-labelledby="form-title">
+      <h1 id="form-title" class="contact-accessible-title">Contato</h1>
 
-                <defs>
-                  <clipPath id="mascot-body-clip">
-                    <path d="M246 177C302 158 353 170 404 199C447 223 480 229 523 214L609 179C671 153 729 163 768 204C806 245 806 303 776 350L708 332C721 297 719 257 694 231C670 207 634 205 600 224C566 243 542 278 513 309H291C269 279 250 228 246 177Z"/>
-                  </clipPath>
-                </defs>
+      <form class="contact-form" action="mailto:projeto@cooperativa.art" method="post" enctype="text/plain">
+        <label for="nome"><span>01 · Nome</span><input id="nome" name="nome" type="text" autocomplete="name" placeholder="Como podemos chamar você?" required></label>
+        <label for="email"><span>02 · E-mail</span><input id="email" name="email" type="email" autocomplete="email" placeholder="voce@exemplo.com" required></label>
+        <label class="subject-field" for="assunto"><span>03 · Assunto</span><input id="assunto" name="assunto" type="text" placeholder="Parceria, pesquisa, circulação…" required></label>
+        <label class="message-field" for="mensagem"><span>04 · Mensagem</span><textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem" required></textarea></label>
+        <button class="contact-submit" type="submit"><span>Enviar mensagem</span><strong aria-hidden="true">↗</strong></button>
+      </form>
 
-                <g class="mascot-float">
-                  <g class="mascot-breath">
-                    <g class="mascot-proportions" transform="translate(0 -25) scale(1 1.3)">
-                    <g id="mascot-tail" class="mascot-tail">
-                      <path
-                        class="mascot-fill-primary"
-                        d="M681 183C745 151 809 172 838 228C861 273 849 342 883 366C897 376 909 369 911 351C913 333 926 326 940 333C957 342 960 361 952 382C940 414 904 425 873 406C831 380 826 328 817 283C809 240 781 210 741 208C717 207 699 216 681 229Z"
-                      />
-                      <path
-                        class="mascot-fill-accent"
-                        d="M874 359C886 370 898 372 910 365L907 399C897 402 886 399 875 392Z"
-                      />
-                    </g>
-
-                    <g id="mascot-legs" class="mascot-legs">
-                      <g class="mascot-leg mascot-leg-back-far">
-                        <path
-                          class="mascot-fill-secondary mascot-stroke-primary"
-                          d="M689 298L747 302L771 371L771 455H703V439L728 427L721 380L673 330Z"
-                        />
-                      </g>
-
-                      <g class="mascot-leg mascot-leg-back-near">
-                        <path
-                          class="mascot-fill-primary"
-                          d="M615 294L690 303L697 350L675 389L620 455H552C552 443 558 434 572 430L611 420L648 364L604 326Z"
-                        />
-                        <path
-                          class="mascot-fill-secondary"
-                          d="M614 294L646 299L670 349L648 364L604 326Z"
-                        />
-                      </g>
-
-                      <g class="mascot-leg mascot-leg-front-far">
-                        <path
-                          class="mascot-fill-primary"
-                          d="M337 292L395 300L458 455H400L332 346L279 397L244 363Z"
-                        />
-                        <path
-                          class="mascot-fill-secondary"
-                          d="M350 299L377 298L424 410L398 429L332 346Z"
-                        />
-                      </g>
-
-                      <g class="mascot-leg mascot-leg-front-near">
-                        <path
-                          class="mascot-fill-primary"
-                          d="M263 286L328 304L286 369L201 455H116C116 440 124 431 140 427L161 425L219 363L251 307Z"
-                        />
-                        <path
-                          class="mascot-fill-secondary"
-                          d="M116 455C116 440 124 431 140 427L163 425L190 446L181 455Z"
-                        />
-                        <path
-                          class="mascot-fill-accent"
-                          d="M161 425L219 363L241 382L201 455Z"
-                        />
-                      </g>
-                    </g>
-
-                    <g id="mascot-body" class="mascot-body">
-                      <path
-                        class="mascot-fill-primary"
-                        d="M246 177C302 158 353 170 404 199C447 223 480 229 523 214L609 179C671 153 729 163 768 204C806 245 806 303 776 350L708 332C721 297 719 257 694 231C670 207 634 205 600 224C566 243 542 278 513 309H291C269 279 250 228 246 177Z"
-                      />
-                    </g>
-
-                    <g
-                      id="mascot-geometry"
-                      class="mascot-geometry"
-                      clip-path="url(#mascot-body-clip)"
-                    >
-                      <path
-                        class="mascot-fill-accent"
-                        d="M254 168C309 153 355 169 405 199C443 222 478 229 507 220V318H283C260 280 244 222 254 168Z"
-                      />
-                      <path
-                        class="mascot-line-secondary mascot-arc-shoulder"
-                        d="M313 158C266 195 265 250 297 282C326 311 351 331 364 374"
-                      />
-                      <path
-                        class="mascot-line-primary mascot-arc-shoulder-inner"
-                        d="M288 259C332 257 371 286 383 339"
-                      />
-                      <rect class="mascot-fill-secondary" x="500" y="160" width="30" height="169"/>
-                      <rect class="mascot-fill-accent" x="537" y="160" width="10" height="169"/>
-                      <circle
-                        class="mascot-ring"
-                        cx="653"
-                        cy="270"
-                        r="91"
-                      />
-                      <path
-                        class="mascot-fill-accent"
-                        d="M660 289L725 352L724 279L699 242Z"
-                      />
-                    </g>
-
-                    <g id="mascot-nodes" class="mascot-nodes">
-                      <circle class="mascot-node is-pulsing" cx="326" cy="207" r="17"/>
-                      <circle class="mascot-node" cx="376" cy="246" r="27"/>
-                      <circle class="mascot-node is-pulsing" cx="426" cy="198" r="12"/>
-                      <circle class="mascot-node" cx="415" cy="289" r="31"/>
-                      <circle class="mascot-node is-pulsing" cx="284" cy="247" r="15"/>
-                      <circle class="mascot-node mascot-node-core" cx="653" cy="270" r="39"/>
-                    </g>
-
-                    <g id="mascot-head" class="mascot-head">
-                      <path
-                        class="mascot-fill-primary"
-                        d="M92 178L118 57L151 126L143 166L174 49L203 148L251 176V327L205 350L178 305C161 277 145 256 121 248C104 242 90 246 73 251L52 228L84 184Z"
-                      />
-                      <path
-                        class="mascot-fill-secondary"
-                        d="M71 224L96 192C111 175 132 166 152 169C182 174 201 200 204 228L204 334C183 293 163 264 138 250C117 239 97 241 74 251L54 229Z"
-                      />
-                      <path
-                        class="mascot-fill-secondary"
-                        d="M148 154L177 92L195 135C201 151 195 170 182 181L166 166Z"
-                      />
-                      <path
-                        class="mascot-fill-primary"
-                        d="M174 132L183 112L191 139C194 149 190 158 181 164L173 154Z"
-                      />
-                      <path
-                        class="mascot-line-accent mascot-head-band"
-                        d="M89 196C106 175 127 166 150 160L177 91L198 127C211 150 205 178 185 194"
-                      />
-                      <path
-                        class="mascot-fill-accent"
-                        d="M99 225C112 213 132 211 148 220C161 228 164 245 156 258C146 272 125 272 110 260Z"
-                      />
-                      <path
-                        class="mascot-fill-primary"
-                        d="M77 207C92 195 112 193 127 203C119 224 107 234 88 234L70 226Z"
-                      />
-                      <path
-                        class="mascot-fill-secondary"
-                        d="M83 210C94 202 108 202 117 208C112 219 103 224 91 223Z"
-                      />
-                      <ellipse class="mascot-fill-accent" cx="98" cy="211" rx="5" ry="7"/>
-                      <path
-                        class="mascot-fill-primary"
-                        d="M52 228L70 204L87 224L72 251Z"
-                      />
-                      <path
-                        class="mascot-fill-primary"
-                        d="M72 251C92 249 106 253 121 263C109 278 86 281 70 269C64 265 62 259 63 254Z"
-                      />
-                      <path
-                        class="mascot-fill-primary"
-                        d="M203 228C219 248 222 279 219 318L205 350L180 307L179 252Z"
-                      />
-                    </g>
-                    </g>
-                  </g>
-                </g>
-              </svg>
-            </div>
-          </div>
-
-          <figcaption id="mascot-caption">
-            <span>Identidade Â· 01</span>
-            <span>ReconstruÃ§Ã£o vetorial</span>
-          </figcaption>
-        </figure>
-
-        <address class="contact-direct" aria-label="Canais de contato direto">
-          <div class="contact-direct-item">
-            <span>WhatsApp</span>
-            <a
-              href="https://wa.me/5531971526184"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Conversar pelo WhatsApp no nÃºmero mais cinquenta e cinco, trinta e um, nove sete um cinco dois, seis um oito quatro; abre em nova aba"
-            >
-              +55 31 97152-6184 <span aria-hidden="true">â†—</span>
-            </a>
-          </div>
-
-          <div class="contact-direct-item">
-            <span>Instagram</span>
-            <a
-              href="https://www.instagram.com/fablab.acousmonium/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Fablab Acousmonium no Instagram; abre em nova aba"
-            >
-              @fablab.acousmonium <span aria-hidden="true">â†—</span>
-            </a>
-          </div>
-
-          <div class="contact-direct-item">
-            <span>Base</span>
-            <p>Belo Horizonte Â· Minas Gerais Â· Brasil</p>
-          </div>
-        </address>
-      </section>
-
-      <section class="contact-form-panel" aria-labelledby="form-title">
-        <header class="form-heading">
-          <p>Canal de mensagem</p>
-          <span aria-hidden="true">02</span>
-        </header>
-
-        <h2 id="form-title">Escreva para o laboratÃ³rio</h2>
-
-        <form
-          id="contact-form"
-          class="contact-form"
-          action="#form-status"
-          method="post"
-        >
-          <label>
-            <span>Nome</span>
-            <input
-              type="text"
-              name="nome"
-              autocomplete="name"
-              placeholder="Seu nome"
-              required
-            >
-          </label>
-
-          <label>
-            <span>E-mail</span>
-            <input
-              type="email"
-              name="email"
-              autocomplete="email"
-              inputmode="email"
-              placeholder="voce@exemplo.com"
-              required
-            >
-          </label>
-
-          <label class="field-full">
-            <span>Assunto</span>
-            <input
-              type="text"
-              name="assunto"
-              placeholder="Assunto da mensagem"
-              required
-            >
-          </label>
-
-          <label class="field-full">
-            <span>Mensagem</span>
-            <textarea
-              name="mensagem"
-              rows="6"
-              placeholder="Escreva sua mensagem aqui"
-              required
-            ></textarea>
-          </label>
-
-          <button
-            class="contact-submit"
-            type="submit"
-            aria-describedby="form-help form-status"
-          >
-            <span>Enviar mensagem</span>
-            <strong aria-hidden="true">â†’</strong>
-          </button>
-
-          <p id="form-help" class="form-help">
-            O canal eletrÃ´nico definitivo ainda serÃ¡ integrado. Nesta versÃ£o,
-            os dados preenchidos nÃ£o sÃ£o transmitidos.
-          </p>
-
-          <p
-            id="form-status"
-            class="form-status"
-            role="status"
-            aria-live="polite"
-            tabindex="-1"
-          ></p>
-
-          <noscript>
-            <p class="form-noscript">
-              O formulÃ¡rio nÃ£o envia mensagens sem JavaScript. Utilize o
-              WhatsApp ou o Instagram indicados nesta pÃ¡gina.
-            </p>
-          </noscript>
-        </form>
-      </section>
-    </div>
+      <p class="form-note">
+        <span>Ao enviar, seu aplicativo de e-mail será aberto. Nenhum dado é armazenado nesta página.</span>
+        <a href="https://www.instagram.com/fablab.acousmonium/" target="_blank" rel="noopener noreferrer" aria-label="Fablab Acousmonium no Instagram, abre em nova aba">@fablab.acousmonium ↗</a>
+      </p>
+      <p class="contact-credit">Concepção e desenvolvimento do site — Caio Rodrigues</p>
+    </section>
   </main>
 
-  <footer class="site-footer contact-footer">
-    <div class="wrap contact-footer-inner">
-      <p>LaboratÃ³rio de Co-realizaÃ§Ã£o Audiovisual</p>
-      <a href="#top">Voltar ao topo â†‘</a>
-    </div>
-  </footer>
 
+  <div id="login-modal" class="login-layer" hidden>
+    <div class="login-backdrop" data-login-close aria-hidden="true"></div>
+    <section class="login-panel" role="dialog" aria-modal="true" aria-labelledby="login-title" tabindex="-1">
+      <button class="login-close" type="button" data-login-close aria-label="Fechar acesso ao painel">×</button>
+      <p class="login-kicker">Área interna · equipe do laboratório</p>
+      <h2 id="login-title">Acessar o painel</h2>
+      <form id="login-form" novalidate>
+        <label for="login-email">E-mail</label>
+        <input id="login-email" name="email" type="email" autocomplete="username" inputmode="email" required>
+
+        <label for="login-password">Senha</label>
+        <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+
+        <p id="login-error" class="login-error" role="alert" aria-live="assertive"></p>
+        <button class="login-submit" type="submit">Acessar painel</button>
+      </form>
+      <p class="login-note">Acesso demonstrativo. A autenticação segura será integrada em uma etapa futura.</p>
+    </section>
+  </div>
   <script src="script.js"></script>
-  <script src="contato.js"></script>
 </body>
 </html>

@@ -2,45 +2,71 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 
 /**
- * Dados dos núcleos.
+ * Dados dos territórios.
+ * markerStyle controla somente aparência.
+ * status review: estágio institucional requer validação; não exibir ao público.
  * Novos pontos podem ser incluídos aqui sem alterar a construção do planeta.
  */
 const LAB_NODES = [
   {
     id: 'bh',
     city: 'Belo Horizonte',
-    role: 'Núcleo central',
+    role: 'Território',
     latitude: -19.9167,
     longitude: -43.9345,
-    status: 'central',
-    href: 'nucleos.html#belo-horizonte'
+    markerStyle: 'amber',
+    status: 'review',
+    href: 'territorios.html#belo-horizonte'
   },
   {
     id: 'goiania',
     city: 'Goiânia',
-    role: 'Núcleo em articulação',
+    role: 'Território',
     latitude: -16.6869,
     longitude: -49.2648,
-    status: 'active',
-    href: 'nucleos.html#goiania'
+    markerStyle: 'red',
+    status: 'review',
+    href: 'territorios.html#goiania'
   },
   {
     id: 'anapolis',
     city: 'Anápolis',
-    role: 'Núcleo em articulação',
+    role: 'Território',
     latitude: -16.3281,
     longitude: -48.953,
-    status: 'active',
-    href: 'nucleos.html#anapolis'
+    markerStyle: 'red',
+    status: 'review',
+    href: 'territorios.html#anapolis'
   },
   {
     id: 'lisboa',
     city: 'Lisboa',
-    role: 'Núcleo em articulação',
+    role: 'Território',
     latitude: 38.7223,
     longitude: -9.1393,
-    status: 'transatlantic',
-    href: 'nucleos.html#lisboa'
+    markerStyle: 'green',
+    status: 'review',
+    href: 'territorios.html#lisboa'
+  },
+  {
+    id: 'sao-miguel',
+    city: 'São Miguel · Açores',
+    role: 'Território de interesse · Portugal',
+    latitude: 37.78,
+    longitude: -25.5,
+    markerStyle: 'blue',
+    status: 'interest',
+    href: 'territorios.html#sao-miguel'
+  },
+  {
+    id: 'berlim',
+    city: 'Berlim',
+    role: 'Ponto de articulação · Alemanha',
+    latitude: 52.52,
+    longitude: 13.405,
+    markerStyle: 'blue',
+    status: 'review',
+    href: 'territorios.html#berlim'
   }
 ];
 
@@ -111,6 +137,20 @@ const CARTOGRAPHY_PLACEHOLDER = [
   }
 ];
 
+// Contornos esquemáticos das nove ilhas, em [longitude, latitude].
+// Mesma convenção provisória dos continentes; não são limites de precisão.
+const AZORES_ISLANDS = [
+  { name: 'sao-miguel', coordinates: [[-25.86, 37.88], [-25.72, 37.91], [-25.52, 37.83], [-25.15, 37.86], [-25.13, 37.75], [-25.48, 37.70], [-25.75, 37.74], [-25.86, 37.88]] },
+  { name: 'santa-maria', coordinates: [[-25.17, 37.00], [-25.02, 37.02], [-24.97, 36.94], [-25.13, 36.93], [-25.17, 37.00]] },
+  { name: 'terceira', coordinates: [[-27.38, 38.77], [-27.22, 38.81], [-27.04, 38.74], [-27.10, 38.65], [-27.31, 38.66], [-27.38, 38.77]] },
+  { name: 'graciosa', coordinates: [[-28.07, 39.09], [-28.02, 39.13], [-27.95, 39.08], [-27.97, 39.02], [-28.07, 39.09]] },
+  { name: 'sao-jorge', coordinates: [[-28.32, 38.75], [-28.22, 38.76], [-27.74, 38.56], [-27.81, 38.54], [-28.32, 38.75]] },
+  { name: 'pico', coordinates: [[-28.55, 38.53], [-28.40, 38.56], [-28.03, 38.43], [-28.16, 38.39], [-28.48, 38.42], [-28.55, 38.53]] },
+  { name: 'faial', coordinates: [[-28.84, 38.60], [-28.71, 38.64], [-28.60, 38.59], [-28.65, 38.52], [-28.80, 38.54], [-28.84, 38.60]] },
+  { name: 'flores', coordinates: [[-31.27, 39.51], [-31.18, 39.52], [-31.13, 39.39], [-31.24, 39.36], [-31.27, 39.51]] },
+  { name: 'corvo', coordinates: [[-31.13, 39.71], [-31.09, 39.73], [-31.08, 39.68], [-31.12, 39.67], [-31.13, 39.71]] }
+];
+
 const COUNTRY_HIGHLIGHTS = [
   {
     name: 'brasil',
@@ -128,11 +168,15 @@ const COUNTRY_HIGHLIGHTS = [
 ];
 
 /**
- * Conexões editoriais entre os núcleos.
+ * Conexões editoriais entre os territórios.
  * `intensity` regula apenas densidade visual, nunca hierarquia institucional.
  */
 const LAB_CONNECTIONS = [
   { from: 'bh', to: 'lisboa', type: 'international', intensity: 1, height: 0.62 },
+  { from: 'bh', to: 'sao-miguel', type: 'international', intensity: 0.75, height: 0.55 },
+  { from: 'bh', to: 'berlim', type: 'international', intensity: 0.75, height: 0.72 },
+  { from: 'sao-miguel', to: 'lisboa', type: 'regional', intensity: 0.6, height: 0.13 },
+  { from: 'lisboa', to: 'berlim', type: 'regional', intensity: 0.6, height: 0.18 },
   { from: 'goiania', to: 'bh', type: 'regional', intensity: 0.65, height: 0.11 },
   { from: 'anapolis', to: 'bh', type: 'regional', intensity: 0.55, height: 0.09 }
 ];
@@ -373,6 +417,12 @@ function createCartography() {
     line.name = `highlight-${shape.name}`;
     state.earthRoot.add(line);
   });
+
+  AZORES_ISLANDS.forEach((island) => {
+    const line = createCartographicLine(island.coordinates, CONFIG.earthRadius + 0.024, countryMaterial);
+    line.name = `highlight-acores-${island.name}`;
+    state.earthRoot.add(line);
+  });
 }
 
 function createCartographicLine(coordinates, radius, material) {
@@ -399,11 +449,11 @@ function createCartographicLine(coordinates, radius, material) {
 }
 
 function createNodes() {
-  const statusColors = {
-    central: 0xffab3b,
-    active: 0xe30041,
-    transatlantic: 0x61df00,
-    partner: 0x3889c8
+  const markerColors = {
+    amber: 0xffab3b,
+    red: 0xe30041,
+    green: 0x61df00,
+    blue: 0x3889c8
   };
 
   LAB_NODES.forEach((node, index) => {
@@ -420,9 +470,9 @@ function createNodes() {
       targetScale: 1
     };
 
-    const color = statusColors[node.status] ?? statusColors.partner;
+    const color = markerColors[node.markerStyle] ?? markerColors.blue;
     const dot = new THREE.Mesh(
-      new THREE.SphereGeometry(node.status === 'central' ? 0.032 : 0.025, 18, 14),
+      new THREE.SphereGeometry(node.markerStyle === 'amber' ? 0.032 : 0.025, 18, 14),
       new THREE.MeshBasicMaterial({ color })
     );
     dot.name = `node-dot-${node.id}`;
@@ -812,7 +862,7 @@ function showTooltip(node, pointerX, pointerY) {
 }
 
 function selectNode(node, href) {
-  console.info('[Laboratório] Núcleo selecionado:', {
+  console.info('[Laboratório] Território selecionado:', {
     id: node.id,
     city: node.city,
     role: node.role,
@@ -824,7 +874,7 @@ function selectNode(node, href) {
     detail: { ...node }
   }));
 
-  if (href) window.location.assign(href);
+  if (href) window.location.assign(window.publicLanguageUrl ? window.publicLanguageUrl(href) : href);
 }
 
 function handleResize() {

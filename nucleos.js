@@ -4,7 +4,7 @@ const NUCLEI = Object.freeze([
     short: 'BH',
     code: '001',
     city: 'Belo Horizonte',
-    role: 'Núcleo central',
+    role: 'Território',
     people: [],
     accent: '#FC9000',
     href: '#belo-horizonte'
@@ -14,8 +14,8 @@ const NUCLEI = Object.freeze([
     short: 'GO',
     code: '002',
     city: 'Goiânia',
-    role: 'Núcleo em articulação',
-    people: ['Thais'],
+    role: 'Território',
+    people: [],
     accent: '#61DF00',
     href: '#goiania'
   },
@@ -24,8 +24,8 @@ const NUCLEI = Object.freeze([
     short: 'AN',
     code: '003',
     city: 'Anápolis',
-    role: 'Núcleo em articulação',
-    people: ['Sergio'],
+    role: 'Território',
+    people: [],
     accent: '#E30041',
     href: '#anapolis'
   },
@@ -34,11 +34,13 @@ const NUCLEI = Object.freeze([
     short: 'LX',
     code: '004',
     city: 'Lisboa',
-    role: 'Núcleo em articulação',
-    people: ['Pedro', 'André'],
+    role: 'Território',
+    people: [],
     accent: '#065EA2',
     href: '#lisboa'
-  }
+  },
+  { id: 'berlim', short: 'BE', code: '005', city: 'Berlim', role: 'Território', people: [], accent: '#BAC5CE', href: '#berlim' },
+  { id: 'acores', short: 'AZ', code: '006', city: 'Açores', role: 'Território', people: [], accent: '#033A64', href: '#acores' }
 ]);
 
 window.NUCLEI = NUCLEI;
@@ -85,7 +87,8 @@ function setActiveTerritory(id) {
 }
 
 function highlightHashTarget({ ensurePosition = false } = {}) {
-  const id = decodeURIComponent(window.location.hash.slice(1));
+  const hashId = decodeURIComponent(window.location.hash.slice(1));
+  const id = hashId === 'sao-miguel' ? 'acores' : hashId;
   const target = territorySections.find((section) => section.id === id);
   const stamp = document.querySelector(`[data-stamp-for="${id}"]`);
   if (!target) return;
@@ -137,5 +140,5 @@ window.addEventListener('pageshow', () => {
 }, { once: true });
 
 // O conteúdo institucional permanece semântico no HTML. Esta estrutura concentra
-// metadados e comportamentos repetidos, permitindo incorporar um quinto núcleo sem
+// metadados e comportamentos repetidos, permitindo incorporar um quinto território sem
 // reescrever a navegação, o observador ou o sistema de destaque.

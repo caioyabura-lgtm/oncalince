@@ -1,0 +1,2322 @@
+{
+  "data": "2026-09-10T00:10:42.458878-03:00",
+  "arquivo": "C:\\Users\\Caio\\Documents\\cooperativa\\coproducao_internacional\\oncalince_goethe_web.blend",
+  "blender": "3.6.23",
+  "objetos": [
+    {
+      "nome": "Camera",
+      "tipo": "CAMERA",
+      "oculto_render": false,
+      "escala": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materiais": [],
+      "modificadores": []
+    },
+    {
+      "nome": "EXP_OL_CABECA_boca_superior_bochecha",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 216,
+      "faces": 211,
+      "triangulos": 211
+    },
+    {
+      "nome": "EXP_OL_CABECA_bochecha_esquerda_01",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 229,
+      "faces": 180,
+      "triangulos": 180
+    },
+    {
+      "nome": "EXP_OL_CABECA_bochecha_esquerda_02",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 252,
+      "faces": 252,
+      "triangulos": 252
+    },
+    {
+      "nome": "EXP_OL_CABECA_branco_olho",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_ACENTO"
+      ],
+      "modificadores": [],
+      "vertices": 62,
+      "faces": 60,
+      "triangulos": 60
+    },
+    {
+      "nome": "EXP_OL_CABECA_contorno_olho_esquerdo",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_OLHO"
+      ],
+      "modificadores": [],
+      "vertices": 85,
+      "faces": 83,
+      "triangulos": 83
+    },
+    {
+      "nome": "EXP_OL_CABECA_mandibula",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PADRAO"
+      ],
+      "modificadores": [],
+      "vertices": 133,
+      "faces": 131,
+      "triangulos": 131
+    },
+    {
+      "nome": "EXP_OL_CABECA_nariz",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 170,
+      "faces": 168,
+      "triangulos": 168
+    },
+    {
+      "nome": "EXP_OL_CABECA_olho_expressao",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PELO"
+      ],
+      "modificadores": [],
+      "vertices": 822,
+      "faces": 820,
+      "triangulos": 820
+    },
+    {
+      "nome": "EXP_OL_CABECA_testa_01",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 204,
+      "faces": 202,
+      "triangulos": 202
+    },
+    {
+      "nome": "EXP_OL_CABECA_testa_02",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 168,
+      "faces": 166,
+      "triangulos": 166
+    },
+    {
+      "nome": "EXP_OL_CORPO_barba_bochechas",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PADRAO"
+      ],
+      "modificadores": [],
+      "vertices": 362,
+      "faces": 360,
+      "triangulos": 360
+    },
+    {
+      "nome": "EXP_OL_CORPO_barriga_01",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_OLHO"
+      ],
+      "modificadores": [],
+      "vertices": 327,
+      "faces": 327,
+      "triangulos": 327
+    },
+    {
+      "nome": "EXP_OL_CORPO_barriga_02",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 87,
+      "faces": 85,
+      "triangulos": 85
+    },
+    {
+      "nome": "EXP_OL_CORPO_barriga_inferior",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_ACENTO"
+      ],
+      "modificadores": [],
+      "vertices": 184,
+      "faces": 182,
+      "triangulos": 182
+    },
+    {
+      "nome": "EXP_OL_CORPO_barriga_tronco",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 183,
+      "faces": 181,
+      "triangulos": 181
+    },
+    {
+      "nome": "EXP_OL_CORPO_ombro",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PELO"
+      ],
+      "modificadores": [],
+      "vertices": 290,
+      "faces": 288,
+      "triangulos": 288
+    },
+    {
+      "nome": "EXP_OL_CORPO_peitoral",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 108,
+      "faces": 106,
+      "triangulos": 106
+    },
+    {
+      "nome": "EXP_OL_CORPO_pelo_ombro_costa",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PELO"
+      ],
+      "modificadores": [],
+      "vertices": 481,
+      "faces": 485,
+      "triangulos": 485
+    },
+    {
+      "nome": "EXP_OL_ORELHA_direita_interior",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 72,
+      "faces": 70,
+      "triangulos": 70
+    },
+    {
+      "nome": "EXP_OL_ORELHA_direita_ponta",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 108,
+      "faces": 106,
+      "triangulos": 106
+    },
+    {
+      "nome": "EXP_OL_ORELHA_esquerda",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_ACENTO"
+      ],
+      "modificadores": [],
+      "vertices": 108,
+      "faces": 106,
+      "triangulos": 106
+    },
+    {
+      "nome": "EXP_OL_ORELHA_esquerda_parte_01",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 302,
+      "faces": 300,
+      "triangulos": 300
+    },
+    {
+      "nome": "EXP_OL_ORELHA_esquerda_parte_02",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 108,
+      "faces": 106,
+      "triangulos": 106
+    },
+    {
+      "nome": "EXP_OL_PADRAO_ombro_esquerdo",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PADRAO"
+      ],
+      "modificadores": [],
+      "vertices": 48,
+      "faces": 46,
+      "triangulos": 46
+    },
+    {
+      "nome": "EXP_OL_PADRAO_pelos_01",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PADRAO"
+      ],
+      "modificadores": [],
+      "vertices": 48,
+      "faces": 46,
+      "triangulos": 46
+    },
+    {
+      "nome": "EXP_OL_PADRAO_pelos_02",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PADRAO"
+      ],
+      "modificadores": [],
+      "vertices": 108,
+      "faces": 106,
+      "triangulos": 106
+    },
+    {
+      "nome": "EXP_OL_PADRAO_pelos_03",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PADRAO"
+      ],
+      "modificadores": [],
+      "vertices": 96,
+      "faces": 94,
+      "triangulos": 94
+    },
+    {
+      "nome": "EXP_OL_PADRAO_pelos_04",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PADRAO"
+      ],
+      "modificadores": [],
+      "vertices": 85,
+      "faces": 83,
+      "triangulos": 83
+    },
+    {
+      "nome": "EXP_OL_PADRAO_pelos_05",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PADRAO"
+      ],
+      "modificadores": [],
+      "vertices": 48,
+      "faces": 46,
+      "triangulos": 46
+    },
+    {
+      "nome": "EXP_OL_PATA_articulacao_coxa",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 396,
+      "faces": 398,
+      "triangulos": 398
+    },
+    {
+      "nome": "EXP_OL_PATA_costa_perna",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 495,
+      "faces": 499,
+      "triangulos": 499
+    },
+    {
+      "nome": "EXP_OL_PATA_dianteira_esquerda",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 48,
+      "faces": 46,
+      "triangulos": 46
+    },
+    {
+      "nome": "EXP_OL_PATA_dianteira_esquerda_canela",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PADRAO"
+      ],
+      "modificadores": [],
+      "vertices": 96,
+      "faces": 94,
+      "triangulos": 94
+    },
+    {
+      "nome": "EXP_OL_PATA_dianteiras",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 385,
+      "faces": 383,
+      "triangulos": 383
+    },
+    {
+      "nome": "EXP_OL_PATA_direita_parte",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 528,
+      "faces": 527,
+      "triangulos": 527
+    },
+    {
+      "nome": "EXP_OL_PATA_esquerda_coxa",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 794,
+      "faces": 796,
+      "triangulos": 796
+    },
+    {
+      "nome": "EXP_OL_PATA_esquerda_eixo_coxa_perna",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PELO"
+      ],
+      "modificadores": [],
+      "vertices": 72,
+      "faces": 70,
+      "triangulos": 70
+    },
+    {
+      "nome": "EXP_OL_PATA_esquerda_parte",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 649,
+      "faces": 651,
+      "triangulos": 651
+    },
+    {
+      "nome": "EXP_OL_PATA_traseira_direita_anca",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PELO"
+      ],
+      "modificadores": [],
+      "vertices": 411,
+      "faces": 409,
+      "triangulos": 409
+    },
+    {
+      "nome": "EXP_OL_PATA_traseira_esquerda",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PADRAO"
+      ],
+      "modificadores": [],
+      "vertices": 169,
+      "faces": 167,
+      "triangulos": 167
+    },
+    {
+      "nome": "EXP_OL_RABO_base",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PADRAO"
+      ],
+      "modificadores": [],
+      "vertices": 74,
+      "faces": 72,
+      "triangulos": 72
+    },
+    {
+      "nome": "EXP_OL_RABO_listra",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 72,
+      "faces": 70,
+      "triangulos": 70
+    },
+    {
+      "nome": "EXP_OL_RABO_meio",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_ACENTO"
+      ],
+      "modificadores": [],
+      "vertices": 98,
+      "faces": 96,
+      "triangulos": 96
+    },
+    {
+      "nome": "EXP_OL_RABO_ponta",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PELO"
+      ],
+      "modificadores": [],
+      "vertices": 49,
+      "faces": 47,
+      "triangulos": 47
+    },
+    {
+      "nome": "Light",
+      "tipo": "LIGHT",
+      "oculto_render": false,
+      "escala": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materiais": [],
+      "modificadores": []
+    },
+    {
+      "nome": "OL_CABECA_boca_superior_bochecha",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 216,
+      "faces": 211,
+      "triangulos": 211
+    },
+    {
+      "nome": "OL_CABECA_bochecha_esquerda_01",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 229,
+      "faces": 180,
+      "triangulos": 180
+    },
+    {
+      "nome": "OL_CABECA_bochecha_esquerda_02",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 252,
+      "faces": 252,
+      "triangulos": 252
+    },
+    {
+      "nome": "OL_CABECA_branco_olho",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 62,
+      "faces": 60,
+      "triangulos": 60
+    },
+    {
+      "nome": "OL_CABECA_contorno_olho_esquerdo",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 85,
+      "faces": 83,
+      "triangulos": 83
+    },
+    {
+      "nome": "OL_CABECA_mandibula",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 133,
+      "faces": 131,
+      "triangulos": 131
+    },
+    {
+      "nome": "OL_CABECA_nariz",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 170,
+      "faces": 168,
+      "triangulos": 168
+    },
+    {
+      "nome": "OL_CABECA_olho_expressao",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 822,
+      "faces": 820,
+      "triangulos": 820
+    },
+    {
+      "nome": "OL_CABECA_testa_01",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 204,
+      "faces": 202,
+      "triangulos": 202
+    },
+    {
+      "nome": "OL_CABECA_testa_02",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 168,
+      "faces": 166,
+      "triangulos": 166
+    },
+    {
+      "nome": "OL_CORPO_barba_bochechas",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 362,
+      "faces": 360,
+      "triangulos": 360
+    },
+    {
+      "nome": "OL_CORPO_barriga_01",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 327,
+      "faces": 327,
+      "triangulos": 327
+    },
+    {
+      "nome": "OL_CORPO_barriga_02",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 87,
+      "faces": 85,
+      "triangulos": 85
+    },
+    {
+      "nome": "OL_CORPO_barriga_inferior",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 184,
+      "faces": 182,
+      "triangulos": 182
+    },
+    {
+      "nome": "OL_CORPO_barriga_tronco",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 183,
+      "faces": 181,
+      "triangulos": 181
+    },
+    {
+      "nome": "OL_CORPO_ombro",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 290,
+      "faces": 288,
+      "triangulos": 288
+    },
+    {
+      "nome": "OL_CORPO_peitoral",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 108,
+      "faces": 106,
+      "triangulos": 106
+    },
+    {
+      "nome": "OL_CORPO_pelo_ombro_costa",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 481,
+      "faces": 485,
+      "triangulos": 485
+    },
+    {
+      "nome": "OL_ORELHA_direita_interior",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 72,
+      "faces": 70,
+      "triangulos": 70
+    },
+    {
+      "nome": "OL_ORELHA_direita_ponta",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 108,
+      "faces": 106,
+      "triangulos": 106
+    },
+    {
+      "nome": "OL_ORELHA_esquerda",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 108,
+      "faces": 106,
+      "triangulos": 106
+    },
+    {
+      "nome": "OL_ORELHA_esquerda_parte_01",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 302,
+      "faces": 300,
+      "triangulos": 300
+    },
+    {
+      "nome": "OL_ORELHA_esquerda_parte_02",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 108,
+      "faces": 106,
+      "triangulos": 106
+    },
+    {
+      "nome": "OL_PADRAO_ombro_esquerdo",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 48,
+      "faces": 46,
+      "triangulos": 46
+    },
+    {
+      "nome": "OL_PADRAO_pelos_01",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 48,
+      "faces": 46,
+      "triangulos": 46
+    },
+    {
+      "nome": "OL_PADRAO_pelos_02",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 108,
+      "faces": 106,
+      "triangulos": 106
+    },
+    {
+      "nome": "OL_PADRAO_pelos_03",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 96,
+      "faces": 94,
+      "triangulos": 94
+    },
+    {
+      "nome": "OL_PADRAO_pelos_04",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 85,
+      "faces": 83,
+      "triangulos": 83
+    },
+    {
+      "nome": "OL_PADRAO_pelos_05",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 48,
+      "faces": 46,
+      "triangulos": 46
+    },
+    {
+      "nome": "OL_PATA_articulacao_coxa",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 396,
+      "faces": 398,
+      "triangulos": 398
+    },
+    {
+      "nome": "OL_PATA_costa_perna",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 495,
+      "faces": 499,
+      "triangulos": 499
+    },
+    {
+      "nome": "OL_PATA_dianteira_esquerda",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 48,
+      "faces": 46,
+      "triangulos": 46
+    },
+    {
+      "nome": "OL_PATA_dianteira_esquerda_canela",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 96,
+      "faces": 94,
+      "triangulos": 94
+    },
+    {
+      "nome": "OL_PATA_dianteiras",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 385,
+      "faces": 383,
+      "triangulos": 383
+    },
+    {
+      "nome": "OL_PATA_direita_parte",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 528,
+      "faces": 527,
+      "triangulos": 527
+    },
+    {
+      "nome": "OL_PATA_esquerda_coxa",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 794,
+      "faces": 796,
+      "triangulos": 796
+    },
+    {
+      "nome": "OL_PATA_esquerda_eixo_coxa_perna",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 72,
+      "faces": 70,
+      "triangulos": 70
+    },
+    {
+      "nome": "OL_PATA_esquerda_parte",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 649,
+      "faces": 651,
+      "triangulos": 651
+    },
+    {
+      "nome": "OL_PATA_traseira_direita_anca",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 411,
+      "faces": 409,
+      "triangulos": 409
+    },
+    {
+      "nome": "OL_PATA_traseira_esquerda",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 169,
+      "faces": 167,
+      "triangulos": 167
+    },
+    {
+      "nome": "OL_RABO_base",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 74,
+      "faces": 72,
+      "triangulos": 72
+    },
+    {
+      "nome": "OL_RABO_listra",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 72,
+      "faces": 70,
+      "triangulos": 70
+    },
+    {
+      "nome": "OL_RABO_meio",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 98,
+      "faces": 96,
+      "triangulos": 96
+    },
+    {
+      "nome": "OL_RABO_ponta",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "SVGMat"
+      ],
+      "modificadores": [],
+      "vertices": 49,
+      "faces": 47,
+      "triangulos": 47
+    },
+    {
+      "nome": "WEB_OL_CABECA_boca_superior_bochecha",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_ACENTO"
+      ],
+      "modificadores": [],
+      "vertices": 216,
+      "faces": 211,
+      "triangulos": 211
+    },
+    {
+      "nome": "WEB_OL_CABECA_bochecha_esquerda_01",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 229,
+      "faces": 180,
+      "triangulos": 180
+    },
+    {
+      "nome": "WEB_OL_CABECA_bochecha_esquerda_02",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 252,
+      "faces": 252,
+      "triangulos": 252
+    },
+    {
+      "nome": "WEB_OL_CABECA_branco_olho",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_OLHO"
+      ],
+      "modificadores": [],
+      "vertices": 62,
+      "faces": 60,
+      "triangulos": 60
+    },
+    {
+      "nome": "WEB_OL_CABECA_contorno_olho_esquerdo",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_OLHO"
+      ],
+      "modificadores": [],
+      "vertices": 85,
+      "faces": 83,
+      "triangulos": 83
+    },
+    {
+      "nome": "WEB_OL_CABECA_mandibula",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_ACENTO"
+      ],
+      "modificadores": [],
+      "vertices": 133,
+      "faces": 131,
+      "triangulos": 131
+    },
+    {
+      "nome": "WEB_OL_CABECA_nariz",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_ACENTO"
+      ],
+      "modificadores": [],
+      "vertices": 170,
+      "faces": 168,
+      "triangulos": 168
+    },
+    {
+      "nome": "WEB_OL_CABECA_olho_expressao",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_OLHO"
+      ],
+      "modificadores": [],
+      "vertices": 822,
+      "faces": 820,
+      "triangulos": 820
+    },
+    {
+      "nome": "WEB_OL_CABECA_testa_01",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 204,
+      "faces": 202,
+      "triangulos": 202
+    },
+    {
+      "nome": "WEB_OL_CABECA_testa_02",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 168,
+      "faces": 166,
+      "triangulos": 166
+    },
+    {
+      "nome": "WEB_OL_CORPO_barba_bochechas",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 362,
+      "faces": 360,
+      "triangulos": 360
+    },
+    {
+      "nome": "WEB_OL_CORPO_barriga_01",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 327,
+      "faces": 327,
+      "triangulos": 327
+    },
+    {
+      "nome": "WEB_OL_CORPO_barriga_02",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 87,
+      "faces": 85,
+      "triangulos": 85
+    },
+    {
+      "nome": "WEB_OL_CORPO_barriga_inferior",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 184,
+      "faces": 182,
+      "triangulos": 182
+    },
+    {
+      "nome": "WEB_OL_CORPO_barriga_tronco",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 183,
+      "faces": 181,
+      "triangulos": 181
+    },
+    {
+      "nome": "WEB_OL_CORPO_ombro",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 290,
+      "faces": 288,
+      "triangulos": 288
+    },
+    {
+      "nome": "WEB_OL_CORPO_peitoral",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 108,
+      "faces": 106,
+      "triangulos": 106
+    },
+    {
+      "nome": "WEB_OL_CORPO_pelo_ombro_costa",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PELO"
+      ],
+      "modificadores": [],
+      "vertices": 481,
+      "faces": 485,
+      "triangulos": 485
+    },
+    {
+      "nome": "WEB_OL_ORELHA_direita_interior",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PELO"
+      ],
+      "modificadores": [],
+      "vertices": 72,
+      "faces": 70,
+      "triangulos": 70
+    },
+    {
+      "nome": "WEB_OL_ORELHA_direita_ponta",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PELO"
+      ],
+      "modificadores": [],
+      "vertices": 108,
+      "faces": 106,
+      "triangulos": 106
+    },
+    {
+      "nome": "WEB_OL_ORELHA_esquerda",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PELO"
+      ],
+      "modificadores": [],
+      "vertices": 108,
+      "faces": 106,
+      "triangulos": 106
+    },
+    {
+      "nome": "WEB_OL_ORELHA_esquerda_parte_01",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PELO"
+      ],
+      "modificadores": [],
+      "vertices": 302,
+      "faces": 300,
+      "triangulos": 300
+    },
+    {
+      "nome": "WEB_OL_ORELHA_esquerda_parte_02",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PELO"
+      ],
+      "modificadores": [],
+      "vertices": 108,
+      "faces": 106,
+      "triangulos": 106
+    },
+    {
+      "nome": "WEB_OL_PADRAO_ombro_esquerdo",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PADRAO"
+      ],
+      "modificadores": [],
+      "vertices": 48,
+      "faces": 46,
+      "triangulos": 46
+    },
+    {
+      "nome": "WEB_OL_PADRAO_pelos_01",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PADRAO"
+      ],
+      "modificadores": [],
+      "vertices": 48,
+      "faces": 46,
+      "triangulos": 46
+    },
+    {
+      "nome": "WEB_OL_PADRAO_pelos_02",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PADRAO"
+      ],
+      "modificadores": [],
+      "vertices": 108,
+      "faces": 106,
+      "triangulos": 106
+    },
+    {
+      "nome": "WEB_OL_PADRAO_pelos_03",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PADRAO"
+      ],
+      "modificadores": [],
+      "vertices": 96,
+      "faces": 94,
+      "triangulos": 94
+    },
+    {
+      "nome": "WEB_OL_PADRAO_pelos_04",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PADRAO"
+      ],
+      "modificadores": [],
+      "vertices": 85,
+      "faces": 83,
+      "triangulos": 83
+    },
+    {
+      "nome": "WEB_OL_PADRAO_pelos_05",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_PADRAO"
+      ],
+      "modificadores": [],
+      "vertices": 48,
+      "faces": 46,
+      "triangulos": 46
+    },
+    {
+      "nome": "WEB_OL_PATA_articulacao_coxa",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 396,
+      "faces": 398,
+      "triangulos": 398
+    },
+    {
+      "nome": "WEB_OL_PATA_costa_perna",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 495,
+      "faces": 499,
+      "triangulos": 499
+    },
+    {
+      "nome": "WEB_OL_PATA_dianteira_esquerda",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 48,
+      "faces": 46,
+      "triangulos": 46
+    },
+    {
+      "nome": "WEB_OL_PATA_dianteira_esquerda_canela",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 96,
+      "faces": 94,
+      "triangulos": 94
+    },
+    {
+      "nome": "WEB_OL_PATA_dianteiras",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 385,
+      "faces": 383,
+      "triangulos": 383
+    },
+    {
+      "nome": "WEB_OL_PATA_direita_parte",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 528,
+      "faces": 527,
+      "triangulos": 527
+    },
+    {
+      "nome": "WEB_OL_PATA_esquerda_coxa",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 794,
+      "faces": 796,
+      "triangulos": 796
+    },
+    {
+      "nome": "WEB_OL_PATA_esquerda_eixo_coxa_perna",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 72,
+      "faces": 70,
+      "triangulos": 70
+    },
+    {
+      "nome": "WEB_OL_PATA_esquerda_parte",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 649,
+      "faces": 651,
+      "triangulos": 651
+    },
+    {
+      "nome": "WEB_OL_PATA_traseira_direita_anca",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 411,
+      "faces": 409,
+      "triangulos": 409
+    },
+    {
+      "nome": "WEB_OL_PATA_traseira_esquerda",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 169,
+      "faces": 167,
+      "triangulos": 167
+    },
+    {
+      "nome": "WEB_OL_RABO_base",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 74,
+      "faces": 72,
+      "triangulos": 72
+    },
+    {
+      "nome": "WEB_OL_RABO_listra",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 72,
+      "faces": 70,
+      "triangulos": 70
+    },
+    {
+      "nome": "WEB_OL_RABO_meio",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 98,
+      "faces": 96,
+      "triangulos": 96
+    },
+    {
+      "nome": "WEB_OL_RABO_ponta",
+      "tipo": "CURVE",
+      "oculto_render": false,
+      "escala": [
+        10.436957359313965,
+        10.436957359313965,
+        10.436957359313965
+      ],
+      "materiais": [
+        "MAT_ONCA_BASE"
+      ],
+      "modificadores": [],
+      "vertices": 49,
+      "faces": 47,
+      "triangulos": 47
+    }
+  ],
+  "dependencias": [
+    {
+      "nome": "Render Result",
+      "origem": "VIEWER",
+      "caminho": "None",
+      "embutida": false,
+      "ausente": false
+    }
+  ],
+  "achados": [
+    {
+      "nivel": "medio",
+      "descricao": "GLB anterior ao arquivo Blender; sincronizacao da exportacao precisa ser confirmada."
+    }
+  ],
+  "resumo": {
+    "objetos": 134,
+    "tipos": {
+      "CAMERA": 1,
+      "CURVE": 132,
+      "LIGHT": 1
+    },
+    "materiais": 7,
+    "imagens": 1,
+    "triangulos_avaliados": 29163
+  },
+  "glb": {
+    "bytes": 1120596,
+    "meshes": 132,
+    "nodes": 132,
+    "materiais": 1,
+    "animacoes": 0,
+    "gerador": "Khronos glTF Blender I/O v3.6.28",
+    "validacao": "cabecalho e JSON; nao equivale ao validador completo glTF"
+  },
+  "anterior": {
+    "data": "2026-09-01T11:53:20.707600",
+    "resumo": {
+      "objetos_total": 46,
+      "meshes": 0,
+      "vertices_total": 0,
+      "faces_total": 0,
+      "materiais": 4,
+      "imagens": 2,
+      "colecoes": 9
+    }
+  }
+}

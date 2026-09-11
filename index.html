@@ -1,173 +1,143 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="ONÇA-LINCE is a digital territory for artistic research and international co-production between Brazil, Germany and future partners." data-i18n-content="meta_description">
-  <meta name="theme-color" content="#f1ede3">
-  <meta name="color-scheme" content="light dark">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="ONÇA-LINCE · International Co-Production" data-i18n-content="document_title">
-  <meta property="og:description" content="A digital territory in development for artistic research, spatial media and shared creation." data-i18n-content="meta_description">
-  <title>ONÇA-LINCE · International Co-Production</title>
-  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./css/style.css">
+  <meta name="theme-color" content="#111917">
+  <meta name="description" content="Laboratório de Co-realização Audiovisual — uma rede de pesquisa e criação em desenvolvimento, com horizonte internacional.">
+  <title>Laboratório de Co-realização Audiovisual</title>
+  <link rel="stylesheet" href="styles.css">
   <script type="importmap">
     {
       "imports": {
-        "three": "./js/vendor/three.module.min.js"
+        "three": "https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.161.0/examples/jsm/"
       }
     }
   </script>
-  <script src="./js/main.js" defer></script>
-  <script type="module" src="./js/onca.js"></script>
+  <link rel="stylesheet" href="i18n.css">
+  <script src="i18n.js" defer></script>
+  <link rel="stylesheet" href="public-header.css">
+  <link rel="stylesheet" href="public-footer.css">
 </head>
-<body>
-  <a class="skip-link" href="#main-content" data-i18n="skip_link">Skip to the main territory</a>
-
-  <header class="site-header" data-site-header>
-    <a class="brand" href="#top" data-i18n-aria-label="home_label">
-      <span class="brand-mark" aria-hidden="true">O—L</span>
-      <span>ONÇA-LINCE</span>
-    </a>
-
-    <nav class="site-nav" id="site-nav" data-site-nav data-i18n-aria-label="primary_nav">
-      <a href="#territory" data-i18n="nav_territory">Territory</a>
-      <a href="#process" data-i18n="nav_process">Process</a>
-      <a href="#documents" data-i18n="nav_documents">Documents</a>
-      <a href="#co-production" data-i18n="nav_coproduction">Co-production</a>
-      <a class="login-link" href="./login/" data-i18n="nav_login">Login</a>
-    </nav>
-
-    <div class="header-tools">
-      <div class="language-switcher" data-i18n-aria-label="language_selector" role="group">
-        <button type="button" data-lang="pt" aria-pressed="false">PT</button>
-        <button type="button" data-lang="en" aria-pressed="true">EN</button>
-        <button type="button" data-lang="de" aria-pressed="false">DE</button>
+<body class="home-portal">
+  <div id="preloader" class="portal-preloader" role="status" aria-live="polite" aria-label="Carregando a experiência 3D">
+    <div class="preloader-grid" aria-hidden="true"></div>
+    <div class="preloader-content">
+      <div class="preloader-index" aria-hidden="true">BR—PT / 00.00</div>
+      <p class="preloader-title">
+        <span>Laboratório de</span>
+        <span>Co-realização</span>
+        <span>Audiovisual</span>
+      </p>
+      <div class="preloader-readout">
+        <span>Carregando sistema</span>
+        <strong id="loading-percent">00%</strong>
       </div>
-      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" data-menu-toggle data-i18n-aria-label="open_menu">
-        <span aria-hidden="true"></span>
-        <span aria-hidden="true"></span>
-      </button>
+      <div class="preloader-track" aria-hidden="true">
+        <span id="loading-bar"></span>
+      </div>
     </div>
-  </header>
+  </div>
 
-  <main id="main-content">
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-rule hero-rule-top" aria-hidden="true"></div>
-      <div class="hero-heading">
-        <p class="eyebrow" data-i18n="hero_kicker">International co-production</p>
-        <h1 id="hero-title"><span>ONÇA</span><span>LINCE</span></h1>
-      </div>
+  <main class="portal-stage" aria-label="Portal do Laboratório de Co-realização Audiovisual">
+    <canvas id="lab-earth" aria-label="Globo interativo da cartografia de interesse e articulação do Laboratório no Brasil, em Portugal e na Alemanha"></canvas>
+    <div class="portal-atmosphere" aria-hidden="true"></div>
+    <div class="portal-frame" aria-hidden="true"></div>
 
-      <figure class="onca-stage" id="territory" data-onca-stage data-state="loading" aria-describedby="onca-description">
-        <div class="stage-fallback" aria-hidden="true">
-          <svg viewBox="0 0 720 520" role="presentation" focusable="false">
-            <path d="M85 327C119 192 249 101 391 106c114 4 205 59 253 144-55-46-116-66-181-59-69 8-108 45-169 58-75 16-141 6-209 78Z"/>
-            <path d="M109 352c77-73 161-87 250-82 91 6 167-40 271-11-76 3-122 45-185 71-92 38-206 47-336 22Z"/>
-            <path d="M153 190c62-65 139-99 231-102 81-3 151 17 211 59-63-18-128-17-195 5-78 25-154 35-247 38Z"/>
-            <path d="M205 397c75-9 143-28 207-58 57-27 109-38 162-34-67 17-112 50-169 80-58 30-125 35-200 12Z"/>
-          </svg>
-          <span class="fallback-type">SPATIAL<br>ENGRAVING</span>
-        </div>
-        <canvas id="onca-canvas" aria-hidden="true"></canvas>
-        <div class="stage-grid" aria-hidden="true"></div>
-        <figcaption class="stage-caption">
-          <span id="onca-status" role="status" aria-live="polite">Loading spatial engraving — 0%</span>
-          <span data-i18n="stage_caption">Pointer movement reveals depth</span>
-        </figcaption>
-        <p class="sr-only" id="onca-description" data-i18n="stage_description">A layered black engraving of the ONÇA-LINCE figure. Its graphic front remains legible while subtle camera movement reveals the distance between its planes.</p>
-        <noscript><p class="noscript-note">The spatial model requires JavaScript. The public content and working document remain available below.</p></noscript>
-      </figure>
-
-      <p class="hero-question" data-i18n="hero_question">How do different projects of modernity transform space, body, technology and collective life?</p>
-
-      <a class="territory-cta" href="#co-production">
-        <span data-i18n="hero_cta">Become a German Co-Producer</span>
-        <svg viewBox="0 0 42 42" aria-hidden="true"><path d="M5 21h30M24 10l11 11-11 11"/></svg>
+    <header class="portal-header">
+      <a class="portal-wordmark" href="index.html" aria-label="Laboratório de Co-realização Audiovisual — início">
+        <span class="portal-logo-symbol" aria-hidden="true">
+          <img class="portal-logo-image" src="logo_laboratorio/logo_laboratorio-paleta-home.png" alt="" width="1254" height="1254">
+        </span>
+        <span class="portal-wordmark-text">
+          <span>Laboratório</span>
+          <span>de Co-realização</span>
+          <span>Audiovisual</span>
+        </span>
       </a>
 
-      <div class="hero-meta" aria-hidden="true">
-        <span>WEB ENVIRONMENT / V02</span>
-        <span>01—03</span>
-      </div>
-      <div class="hero-rule hero-rule-bottom" aria-hidden="true"></div>
+      <button class="portal-menu-toggle" type="button" aria-expanded="false" aria-controls="portal-navigation">
+        <span>Menu</span>
+        <span class="menu-lines" aria-hidden="true"></span>
+      </button>
+
+      <nav id="portal-navigation" class="portal-navigation" aria-label="Navegação principal">
+        <a href="quem-somos.html">Quem somos</a>
+        <a href="territorios.html">Territórios</a>
+        
+        <a href="contato.html">Contato</a>
+        <a href="https://www.instagram.com/fablab.acousmonium/" target="_blank" rel="noopener noreferrer" aria-label="Fablab Acousmonium no Instagram, abre em nova aba">Fablab ↗</a>
+        <a class="portal-gabinete-link" href="gabinete_internacional.html">Gabinete internacional</a>
+        <button id="login-open" class="portal-login-open" type="button" aria-haspopup="dialog" aria-expanded="false">Entrar</button>
+      </nav>
+    </header>
+
+    <section class="portal-identity" aria-label="Apresentação">
+      <p class="portal-eyebrow">Uma rede em desenvolvimento, um horizonte internacional.</p>
+      <h1>
+        <span>Laboratório</span>
+        <span>de Co-realização</span>
+        <span>Audiovisual</span>
+      </h1>
+      <nav class="portal-locations" aria-label="Acessar territórios">
+        <a href="territorios.html#lisboa">Lisboa</a><span aria-hidden="true">·</span>
+        <a href="territorios.html#sao-miguel">Açores</a><span aria-hidden="true">·</span>
+        <a href="territorios.html#berlim">Berlim</a><span aria-hidden="true">·</span>
+        <a href="territorios.html#belo-horizonte">Belo Horizonte</a><span aria-hidden="true">·</span>
+        <a href="territorios.html#goiania">Goiânia</a><span aria-hidden="true">·</span>
+        <a href="territorios.html#anapolis">Anápolis</a>
+      </nav>
     </section>
 
-    <section class="process-section section" id="process" aria-labelledby="process-title">
-      <header class="section-intro reveal">
-        <p class="section-index" data-i18n="process_index">01 — A territory in development</p>
-        <h2 id="process-title" data-i18n="process_title">Not a finished work. A shared field in formation.</h2>
-        <p class="section-lead" data-i18n="process_lead">ONÇA-LINCE makes its current structure visible while leaving artistic and productive decisions open to transformation through co-production.</p>
-      </header>
+  
 
-      <div class="process-grid">
-        <article class="process-item reveal">
-          <span>01</span>
-          <h3 data-i18n="process_research_title">Investigation</h3>
-          <p data-i18n="process_research_body">Space, body, technology and collective life are treated as questions, not conclusions.</p>
-        </article>
-        <article class="process-item reveal">
-          <span>02</span>
-          <h3 data-i18n="process_space_title">Spatial engraving</h3>
-          <p data-i18n="process_space_body">The figure remains graphic from the front; its layered construction emerges through movement.</p>
-        </article>
-        <article class="process-item reveal">
-          <span>03</span>
-          <h3 data-i18n="process_shared_title">Shared creation</h3>
-          <p data-i18n="process_shared_body">The infrastructure is precise. The future of the work remains genuinely participatory.</p>
-        </article>
-      </div>
+    <p id="interaction-hint" class="interaction-hint">
+      <span class="desktop-hint">Arraste para explorar</span>
+      <span class="mobile-hint">Toque e arraste</span>
+    </p>
 
-      <div class="pipeline reveal" role="img" data-i18n-aria-label="pipeline_label">
-        <span>SVG</span><i>→</i><span>CURVES</span><i>→</i><span>ONCA_SOURCE</span><i>→</i><span>ONCA_WEB</span><i>→</i><span>DEPTH</span><i>→</i><span>GLB</span><i>→</i><span>THREE.JS</span>
-      </div>
-    </section>
+    <div class="portal-process" aria-label="Ciclo do laboratório">
+      <span>pesquisa</span><i aria-hidden="true">→</i>
+      <span>laboratório</span><i aria-hidden="true">→</i>
+      <span>obras</span><i aria-hidden="true">→</i>
+      <span>circulação</span>
+    </div>
 
-    <section class="documents-section section" id="documents" aria-labelledby="documents-title">
-      <header class="documents-heading reveal">
-        <p class="section-index" data-i18n="documents_index">02 — Process memory</p>
-        <div>
-          <h2 id="documents-title">Working<br>Documents</h2>
-          <p data-i18n="documents_lead">Documents are published as coordinates in an evolving process—not as definitive versions of the work.</p>
-        </div>
-      </header>
+    <div id="node-tooltip" class="node-tooltip" role="status" aria-live="polite" aria-hidden="true">
+      <span class="tooltip-coordinate"></span>
+      <strong></strong>
+      <p></p>
+      <span class="tooltip-action">Explorar território ↗</span>
+    </div>
 
-      <ol class="document-list reveal">
-        <li>
-          <a class="document-entry" href="./documents/working-document-01.pdf" target="_blank" rel="noopener" data-i18n-aria-label="document_01_label">
-            <span class="document-number">01</span>
-            <span class="document-name">
-              <strong>Initial Project Framework</strong>
-              <small data-i18n="document_version">Working Document / Version 01</small>
-            </span>
-            <span class="document-format">PDF · Working Document</span>
-            <span class="document-open" data-i18n="document_open">View document ↗</span>
-          </a>
-        </li>
-      </ol>
-    </section>
-
-    <section class="coproduction-section section" id="co-production" aria-labelledby="coproduction-title">
-      <div class="coproduction-index" aria-hidden="true">03</div>
-      <div class="coproduction-content reveal">
-        <p class="section-index" data-i18n="coproduction_index">03 — An open position</p>
-        <h2 id="coproduction-title" data-i18n="coproduction_title">A place is being kept open in the work.</h2>
-        <p class="coproduction-lead" data-i18n="coproduction_lead">The German co-producer is invited to enter before the artistic, spatial and technological language is closed.</p>
-        <p data-i18n="coproduction_body">ONÇA-LINCE offers an initial framework for dialogue. Participation begins by transforming that framework—not by endorsing a completed proposal.</p>
-        <a class="coproduction-cta" href="mailto:projeto@cooperativa.art?subject=ON%C3%87A-LINCE%20%E2%80%94%20German%20Co-Production" data-i18n-aria-label="coproduction_cta_label">
-          <span data-i18n="hero_cta">Become a German Co-Producer</span>
-          <svg viewBox="0 0 42 42" aria-hidden="true"><path d="M5 21h30M24 10l11 11-11 11"/></svg>
-        </a>
-        <p class="coproduction-note" data-i18n="coproduction_note">Entry into the co-production territory · opens your email application</p>
-      </div>
-    </section>
+    <p id="earth-fallback" class="earth-fallback" hidden>
+      Visualização 3D indisponível neste dispositivo. A navegação permanece acessível.
+    </p>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-mark" aria-hidden="true">O—L</div>
-    <p><span data-i18n="footer_credit_lead">Web environment developed by</span><br>Caio Rodrigues · Fab Lab Acousmonium</p>
-    <p class="footer-state" data-i18n="footer_state">Environment in development</p>
-  </footer>
+
+  <div id="login-modal" class="login-layer" hidden>
+    <div class="login-backdrop" data-login-close aria-hidden="true"></div>
+    <section class="login-panel" role="dialog" aria-modal="true" aria-labelledby="login-title" tabindex="-1">
+      <button class="login-close" type="button" data-login-close aria-label="Fechar acesso ao painel">×</button>
+      <p class="login-kicker">Área interna · equipe do laboratório</p>
+      <h2 id="login-title">Acessar o painel</h2>
+      <form id="login-form" novalidate>
+        <label for="login-email">E-mail</label>
+        <input id="login-email" name="email" type="email" autocomplete="username" inputmode="email" required>
+
+        <label for="login-password">Senha</label>
+        <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+
+        <p id="login-error" class="login-error" role="alert" aria-live="assertive"></p>
+        <button class="login-submit" type="submit">Acessar painel</button>
+      </form>
+      <p class="login-note">Acesso demonstrativo. A autenticação segura será integrada em uma etapa futura.</p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+  <script type="module" src="lab-earth.js"></script>
 </body>
 </html>
